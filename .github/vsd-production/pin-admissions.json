@@ -205,6 +205,15 @@
       "publicHtmlSha256": "b4150102dc29d7ff8e4d956b2c984d743033fab598036150031294ffd55cb6d4",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-algarve-sans-voiture-train-c",
+      "admittedAt": "2026-11-30T17:07:23.268512+00:00",
+      "articleSha256": "7ffd3450c73e91f5be9e9c31caec81e8371fc6da55174ba22c1fab29d56e53b2",
+      "imageSha256": "f5f02ea2b51adb90b8dc681911e60478b26f84b91c51527dfa50ac331b2222db",
+      "publicHtmlSha256": "f5ba3e4426e53f351520a855eae29c91b6e120f42cbeda33ecadb5d197e019d8",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

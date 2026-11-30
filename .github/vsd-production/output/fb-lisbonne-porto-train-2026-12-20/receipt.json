@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "fb-lisbonne-porto-train-2026-12-20",
+  "status": "rendered_not_published",
+  "fingerprint": "d7fe4970974baf3f5fb76a1a9dca3d8d41f1018490d6d3a59ebfd09a2108c1c1",
+  "createdAt": "2026-11-30T17:07:19.290197Z",
+  "renderFinishedAt": "2026-11-30T17:07:20.607377Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "facebook",
+  "publishAt": "2026-12-20T17:00:00Z",
+  "reviewValidUntil": "2026-12-30T17:05:56Z",
+  "sourceCheckedOn": "2026-11-30",
+  "targetUrl": "https://voyagesansdetour.fr/portugal/lisbonne-porto-train/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/portugal/lisbonne-porto-train/"
+  ],
+  "photos": {
+    "train-alfa-oriente": {
+      "licence": "CC0",
+      "author": "Bunks",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alfa-Pendular_im_Gare_Oriente.jpg"
+    },
+    "train-alfa-aqueduc": {
+      "licence": "CC BY 2.0",
+      "author": "Nicky Boogaard from Hardinxveld-Giessendam, Netherlands",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:CP_AlfaPendular_storming_through_Campolide_railway_station_(47548338771).jpg"
+    },
+    "train-alfa-interieur": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Aleksi Kinnunen",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alfa_Pendular_new_interior_1st_class.jpg"
+    },
+    "train-alfa-pendular": {
+      "licence": "CC0",
+      "author": "LuisFerreira4x4",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alfa_Pendular_New_Livery.jpg"
+    },
+    "train-alfa-220": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Sambasoccer27",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%A3%D9%84%D9%81%D8%A7_%D8%A8%D9%86%D8%AF%D9%84%D8%A7%D8%B1_220_%D9%83_%D8%B3.jpg"
+    },
+    "train-campanha": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Steven Lek",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Porto_Campanh%C3%A3_train_station_2017.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "a0d9240e93dfc081a21661b96c04923dff574bbade1f764bac049485e96491e2",
+      "bytes": 177141
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "22a6ba77e822dce2c036d35b0f3ce4f4080e6c78a41e55dc61afc0cd37c7d5e1",
+      "bytes": 2706
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "a843b55bbc40033e78f7eef1246792df51703be6ad083211bbc2e8e72e003f9a",
+      "bytes": 759
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "af64c09d740d564eaa9508de6da689941d8cb74d36f824f94aec3bb280ef7546",
+      "bytes": 6834
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "37f531199e0241d97b259c220f8c66acdad64baee8d3abbbf7b3083f3b160baa",
+      "bytes": 280242
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "e6afa3c101da7bd3e6fcd0cd84ab27dfb3978ac49a751649ca66272118868190",
+      "bytes": 328073
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "516c932f70126470cb510c5988add9d0812311868276a9d88ac8f270523e04ad",
+      "bytes": 234042
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "91377c01a640f5974dce2a2552cb8cd0ff3d3fb252f2b224d136a6f47eadd7fa",
+      "bytes": 267047
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "4e9433d2e479a8ef3b6dcb29d63297e6d12e8e20a48194021cf086fa33906593",
+      "bytes": 178393
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "3386efc7872dfca519f1bf4896b7056f2c9d84410ff065449ef54efdb3b08b5a",
+      "bytes": 228591
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 0.963,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batchId": "fb-lisbonne-porto-train-2026-12-20-v1",
+  "items": [
+    {
+      "contentId": "vsd-production:facebook:fb-lisbonne-porto-train-2026-12-20:photo-v1",
+      "deduplicationKey": "vsd-production:facebook:fb-lisbonne-porto-train-2026-12-20:photo-v1",
+      "title": "Lisbonne–Porto en train : 4 repères",
+      "dueAt": "2026-12-20T17:00:00Z",
+      "payload": {
+        "schemaVersion": 1,
+        "channel": "facebook",
+        "kind": "photos",
+        "text": "🚆 Lisbonne–Porto en train : 35,70 € en Alfa Pendular, jusqu’à −65 % en Promo\n\n💶 35,70 € : Alfa Pendular Lisbonne → Porto-Campanhã en Turística (49,90 € en Conforto)\n📍 −65 % : le billet Promo maximal, acheté 8 jours ou plus avant le départ\n⏱️ ≈ 3 h de trajet en Alfa Pendular entre Santa Apolónia et Campanhã\n📍 38,3 % des Alfa Pendular à l’heure (à 5 minutes près) en 2025\n\n🔗 Tous les prix, horaires et l’itinéraire dans le guide complet :\nhttps://voyagesansdetour.fr/portugal/lisbonne-porto-train/\n\nPhotos libres (Wikimedia Commons) — crédits : https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/credits.txt\n\n#Portugal #VoyagePortugal #VoyageEnTrain #VoyageSansDetour\n",
+        "aiGenerated": false,
+        "assets": [
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-01.jpg",
+            "sha256": "37f531199e0241d97b259c220f8c66acdad64baee8d3abbbf7b3083f3b160baa",
+            "mimeType": "image/jpeg",
+            "altText": "Un Alfa Pendular à quai à la gare d’Oriente, à Lisbonne."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-02.jpg",
+            "sha256": "e6afa3c101da7bd3e6fcd0cd84ab27dfb3978ac49a751649ca66272118868190",
+            "mimeType": "image/jpeg",
+            "altText": "Un Alfa Pendular passe sous l’aqueduc des Eaux Libres, à la gare de Campolide, à Lisbonne."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-03.jpg",
+            "sha256": "516c932f70126470cb510c5988add9d0812311868276a9d88ac8f270523e04ad",
+            "mimeType": "image/jpeg",
+            "altText": "L’intérieur d’une voiture de première classe d’Alfa Pendular."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-04.jpg",
+            "sha256": "91377c01a640f5974dce2a2552cb8cd0ff3d3fb252f2b224d136a6f47eadd7fa",
+            "mimeType": "image/jpeg",
+            "altText": "Un train Alfa Pendular de CP à quai."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-05.jpg",
+            "sha256": "4e9433d2e479a8ef3b6dcb29d63297e6d12e8e20a48194021cf086fa33906593",
+            "mimeType": "image/jpeg",
+            "altText": "L’écran d’une voiture d’Alfa Pendular : 220 km/h, 10 h 22, 21 °C à bord."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-06.jpg",
+            "sha256": "3386efc7872dfca519f1bf4896b7056f2c9d84410ff065449ef54efdb3b08b5a",
+            "mimeType": "image/jpeg",
+            "altText": "La façade de la gare de Porto-Campanhã."
+          }
+        ]
+      },
+      "review": {
+        "schemaVersion": 1,
+        "contentId": "vsd-production:facebook:fb-lisbonne-porto-train-2026-12-20:photo-v1",
+        "approved": true,
+        "reviewedAt": "2026-11-30T17:07:23Z",
+        "validUntil": "2026-12-30T17:05:56Z",
+        "payloadRevision": "cc88a4068804e4cd899324cc9fed20060b1835e4a8a1a0c4b08a7716b042a345",
+        "checks": {
+          "editorialApproved": true,
+          "rightsApproved": true,
+          "creditsPreserved": true,
+          "disclosurePreserved": true,
+          "formatRequirementsVerified": true,
+          "requiresPaidCall": false,
+          "sources": {
+            "status": "verified",
+            "observedAt": "2026-11-30T17:05:56Z",
+            "validUntil": "2026-12-30T17:05:56Z"
+          },
+          "syntheticPerson": false,
+          "providerSyntheticSettingVerified": false
+        },
+        "media": {
+          "required": true,
+          "url": null,
+          "sha256": null,
+          "items": [
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-01.jpg",
+              "sha256": "37f531199e0241d97b259c220f8c66acdad64baee8d3abbbf7b3083f3b160baa",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-02.jpg",
+              "sha256": "e6afa3c101da7bd3e6fcd0cd84ab27dfb3978ac49a751649ca66272118868190",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-03.jpg",
+              "sha256": "516c932f70126470cb510c5988add9d0812311868276a9d88ac8f270523e04ad",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-04.jpg",
+              "sha256": "91377c01a640f5974dce2a2552cb8cd0ff3d3fb252f2b224d136a6f47eadd7fa",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-05.jpg",
+              "sha256": "4e9433d2e479a8ef3b6dcb29d63297e6d12e8e20a48194021cf086fa33906593",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/scene-06.jpg",
+              "sha256": "3386efc7872dfca519f1bf4896b7056f2c9d84410ff065449ef54efdb3b08b5a",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-11-30T17:07:23Z",
+              "validUntil": "2026-12-30T17:05:56Z"
+            }
+          ]
+        },
+        "destination": {
+          "url": "https://voyagesansdetour.fr/portugal/lisbonne-porto-train/",
+          "status": "verified",
+          "observedAt": "2026-11-30T17:07:23Z",
+          "validUntil": "2026-12-30T17:05:56Z"
+        },
+        "monetization": {
+          "containsAffiliateLinks": false,
+          "partnerApproved": false,
+          "linksVerified": false,
+          "disclosurePreserved": false
+        },
+        "formatCapability": {
+          "status": "verified",
+          "observedAt": "2026-11-30T17:07:23Z",
+          "validUntil": "2026-12-30T17:05:56Z",
+          "automaticPublishing": true,
+          "verificationMethod": "official_documentation",
+          "sourceUrls": [
+            "https://support.buffer.com/en-us/articles/using-facebook-with-buffer-jY1AM9fz2G",
+            "https://developers.buffer.com/types/FacebookPostMetadataInput.html",
+            "https://developers.buffer.com/guides/posts-and-scheduling.html"
+          ]
+        },
+        "evidence": {
+          "status": "rendered_local_bytes_verified_public_deploy_pending",
+          "format": "photo_carousel",
+          "rendererContractVersion": 3,
+          "receiptSha256": "461ac570a8a765854b72679318bfed3be3411714845be9419e17aef43de8633c",
+          "scenarioFingerprint": "d7fe4970974baf3f5fb76a1a9dca3d8d41f1018490d6d3a59ebfd09a2108c1c1",
+          "sourceCheckedOn": "2026-11-30",
+          "sourceUrls": [
+            "https://voyagesansdetour.fr/portugal/lisbonne-porto-train/"
+          ],
+          "creditsUrl": "https://voyagesansdetour.fr/social-media/production/fb-lisbonne-porto-train-2026-12-20/credits.txt",
+          "voice": null,
+          "music": null,
+          "note": "Les octets publics sont à contrôler après déploiement avec social_stock.py --verify-public. Un créneau prévu n'est pas une réservation Buffer."
+        }
+      }
+    }
+  ]
+}

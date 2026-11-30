@@ -2851,6 +2851,85 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "fb-lisbonne-porto-train-2026-12-20",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "37f531199e0241d97b259c220f8c66acdad64baee8d3abbbf7b3083f3b160baa",
+          "bytes": 280242
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "e6afa3c101da7bd3e6fcd0cd84ab27dfb3978ac49a751649ca66272118868190",
+          "bytes": 328073
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "516c932f70126470cb510c5988add9d0812311868276a9d88ac8f270523e04ad",
+          "bytes": 234042
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "91377c01a640f5974dce2a2552cb8cd0ff3d3fb252f2b224d136a6f47eadd7fa",
+          "bytes": 267047
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "4e9433d2e479a8ef3b6dcb29d63297e6d12e8e20a48194021cf086fa33906593",
+          "bytes": 178393
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "3386efc7872dfca519f1bf4896b7056f2c9d84410ff065449ef54efdb3b08b5a",
+          "bytes": 228591
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "22a6ba77e822dce2c036d35b0f3ce4f4080e6c78a41e55dc61afc0cd37c7d5e1",
+          "bytes": 2706
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-algarve-sans-voiture-train-c",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 398906,
+          "sha256": "f5f02ea2b51adb90b8dc681911e60478b26f84b91c51527dfa50ac331b2222db"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 336,
+          "sha256": "9ab581e926cb2ad5094d590e808f64bd807158469f04b9a1c5d6655987738890"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

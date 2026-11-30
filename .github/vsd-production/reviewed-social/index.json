@@ -711,6 +711,15 @@
       "itemIds": [
         "vsd-production:tiktok:ig-lisbonne-3-jours-sans-voiture-2026-12-18:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-lisbonne-porto-train-2026-12-20-v1.json",
+      "fileSha256": "6d649a6240beae7df366efc49bd7006cb5365dc3460ac4add33bb43bfe919eca",
+      "batchId": "fb-lisbonne-porto-train-2026-12-20-v1",
+      "batchSha256": "4c89e6d6e085e24d0263d9bc80f7e5ea6efd1fb75a1e3575f97616db4fd0b647",
+      "itemIds": [
+        "vsd-production:facebook:fb-lisbonne-porto-train-2026-12-20:photo-v1"
+      ]
     }
   ],
   "retirements": [

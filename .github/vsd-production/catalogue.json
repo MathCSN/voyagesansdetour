@@ -318,6 +318,12 @@
       "notBefore": "2026-11-28T14:20:33Z",
       "file": "scenarios/ig-lisbonne-3-jours-sans-voiture-2026-12-18.json",
       "sha256": "0f864f9953114685ef3018123b0f98d89492755395cf6e78433494043e6ebb50"
+    },
+    {
+      "contentId": "fb-lisbonne-porto-train-2026-12-20",
+      "notBefore": "2026-11-30T17:05:56Z",
+      "file": "scenarios/fb-lisbonne-porto-train-2026-12-20.json",
+      "sha256": "af64c09d740d564eaa9508de6da689941d8cb74d36f824f94aec3bb280ef7546"
     }
   ]
 }
