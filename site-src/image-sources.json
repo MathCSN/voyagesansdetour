@@ -1289,6 +1289,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "alt_fr": "L’eau turquoise de la plage Hermosa Caleta, à Isla Mujeres.",
       "credit_fr": "Bernard DUPONT / Wikimedia Commons — CC BY-SA 2.0."
+    },
+    {
+      "id": "sri-lanka-pont-ella",
+      "file": "photos/sri-lanka-pont-ella.jpg",
+      "width": 1600,
+      "height": 966,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nine_arch_bridge,_Ella,_Sri_lanka.jpg",
+      "author": "Ishan shanuka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Le pont aux neuf arches, près d’Ella, au milieu de la forêt.",
+      "credit_fr": "Ishan shanuka / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "sri-lanka-sigiriya",
+      "file": "photos/sri-lanka-sigiriya.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sigiriya.jpg",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Le rocher du Lion de Sigiriya au-dessus de la jungle.",
+      "credit_fr": "Bernard Gagnon / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "sri-lanka-galle",
+      "file": "photos/sri-lanka-galle.jpg",
+      "width": 1600,
+      "height": 1156,
+      "source_page": "https://commons.wikimedia.org/wiki/File:GALLE_FORT_AND_LIGHTHOUSE_GALLE_SRI_LANKA_JAN2013_(8510167078).jpg",
+      "author": "calflier001",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_fr": "Le phare et les remparts du fort de Galle.",
+      "credit_fr": "calflier001 / Wikimedia Commons — CC BY-SA 2.0."
     }
   ]
 }

@@ -356,6 +356,20 @@
           "slug": "yucatan-itineraire-10-jours"
         }
       ]
+    },
+    "sri-lanka-itineraire-2-semaines": {
+      "title": "Sri Lanka en 2 semaines : itinéraire en train et prix 2026",
+      "description": "Kandy–Ella en 6 h 08 de train, Colombo–Ella à 2 000 LKR, ETA gratuite 30 jours pour les Français : l’itinéraire de 14 jours au Sri Lanka.",
+      "faq": [
+        {
+          "question": "Faut-il un visa pour le Sri Lanka quand on est français ?",
+          "answer": "Une autorisation de voyage électronique (ETA) de 30 jours est obligatoire avant l’arrivée, mais elle est gratuite pour les Français depuis le 25 mai 2026, avec deux entrées permises dans les 30 jours."
+        },
+        {
+          "question": "Combien coûte le train de Colombo à Ella ?",
+          "answer": "2 000 LKR en 2e classe réservée, 1 500 LKR en 3e classe réservée et 3 000 LKR en voiture d’observation ou en 1re classe (relevé Seat61, page mise à jour le 10 juin 2026)."
+        }
+      ]
     }
   }
 }
