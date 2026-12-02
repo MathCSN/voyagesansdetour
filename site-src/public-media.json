@@ -2930,6 +2930,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-new-york-noel",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 466836,
+          "sha256": "6aa2c6468c3e243ed03f8768a28fa9a6397173551ebe5b03b402cce856a0e593"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 395,
+          "sha256": "440166af226806a506efa70d964245f9c6aec51f18d7e82b2134c7d0825f6e6a"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

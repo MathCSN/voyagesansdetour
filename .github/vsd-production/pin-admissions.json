@@ -214,6 +214,15 @@
       "publicHtmlSha256": "f5ba3e4426e53f351520a855eae29c91b6e120f42cbeda33ecadb5d197e019d8",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-new-york-noel",
+      "admittedAt": "2026-12-02T00:01:43.269223+00:00",
+      "articleSha256": "5c8608e9c5d4f149d711512526374f084ee7fd036323418dce70f8ce20a9c9df",
+      "imageSha256": "6aa2c6468c3e243ed03f8768a28fa9a6397173551ebe5b03b402cce856a0e593",
+      "publicHtmlSha256": "5a68d7afff9cb8f13df88cf40749fca7171d970a8c67e179722cdb50d23c88fa",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

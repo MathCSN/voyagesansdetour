@@ -176,6 +176,15 @@
           "mediaId": "pin-mexique-quand-partir",
           "width": 1000,
           "height": 1500
+        },
+        {
+          "id": "pin-new-york-noel",
+          "title": "New York à Noël : que faire et que voir, avec les prix",
+          "description": "Noël 2026 à New York : sapin allumé le 2 décembre, patinoire gratuite à Bryant Park, Rockefeller dès 22 $, Rockettes dès 50 $ et métro à 3 $. 📌 Enregistrez ce guide pour préparer votre voyage aux États-Unis. Photo : Anthony Quintano from Mount Laurel, United States — CC BY 2.0. Crédits : https://voyagesansdetour.fr/social-media/production/pin-new-york-noel/credits.txt",
+          "linkPath": "/etats-unis/new-york-noel/",
+          "mediaId": "pin-new-york-noel",
+          "width": 1000,
+          "height": 1500
         }
       ]
     }
