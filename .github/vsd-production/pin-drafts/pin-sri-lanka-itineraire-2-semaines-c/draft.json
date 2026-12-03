@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-sri-lanka-itineraire-2-semaines-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Sri Lanka en 2 semaines : itinéraire en train de Colombo à Ella et Galle, prix en roupies",
+  "pinTitle": "Sri Lanka en 2 semaines : le phare et les remparts du fort de Galle",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/sri-lanka/sri-lanka-itineraire-2-semaines/",
+  "articleSha256": "1f154dcc82d301d5d4d6002477b2d4351aabb8a240b017d4b68ebfc4cc003ca8",
+  "imageSha256": "1a72f0f29d89f697b70363e88944c923663c5448feeb0a1f1f36c23a0778f9ab",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "sri-lanka-galle",
+    "author": "calflier001",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GALLE_FORT_AND_LIGHTHOUSE_GALLE_SRI_LANKA_JAN2013_(8510167078).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt_fr": "Le phare et les remparts du fort de Galle."
+  }
+}
