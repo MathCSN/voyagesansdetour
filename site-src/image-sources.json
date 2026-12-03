@@ -1325,6 +1325,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "alt_fr": "Le phare et les remparts du fort de Galle.",
       "credit_fr": "calflier001 / Wikimedia Commons — CC BY-SA 2.0."
+    },
+    {
+      "id": "bangkok-chao-phraya",
+      "file": "photos/bangkok-chao-phraya.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Long_motorboat_on_the_Chao_Phraya_River_in_Bangkok.jpg",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Un bateau sur le fleuve Chao Phraya, à Bangkok.",
+      "credit_fr": "Grendelkhan / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "bangkok-bts",
+      "file": "photos/bangkok-bts.jpg",
+      "width": 1600,
+      "height": 1054,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bangkok_Skytrain_BTS_3.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Le métro aérien BTS au-dessus d’une avenue de Bangkok.",
+      "credit_fr": "kallerna / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "bangkok-wat-pho",
+      "file": "photos/bangkok-wat-pho.jpg",
+      "width": 1600,
+      "height": 1060,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_05.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Le Bouddha couché du temple Wat Pho, à Bangkok.",
+      "credit_fr": "Diego Delso / Wikimedia Commons — CC BY-SA 3.0."
     }
   ]
 }

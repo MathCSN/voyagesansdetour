@@ -370,6 +370,30 @@
           "answer": "2 000 LKR en 2e classe réservée, 1 500 LKR en 3e classe réservée et 3 000 LKR en voiture d’observation ou en 1re classe (relevé Seat61, page mise à jour le 10 juin 2026)."
         }
       ]
+    },
+    "bangkok-ou-dormir-quartiers": {
+      "title": "Où dormir à Bangkok : quartiers, BTS, MRT, bateaux 2026",
+      "description": "Siam, Sukhumvit, Silom ou le fleuve : le bon quartier de Bangkok, avec le train de l’aéroport à 45 baht, le MRT de 17 à 44 baht et le bateau à 18 baht.",
+      "faq": [
+        {
+          "question": "Quel est le meilleur quartier pour dormir à Bangkok ?",
+          "answer": "Siam pour une première visite : c’est le pôle de correspondance du BTS, avec les centres commerciaux Siam Center, Siam Paragon et MBK à proximité (Wikivoyage)."
+        },
+        {
+          "question": "Combien coûte le train de l’aéroport de Bangkok au centre ?",
+          "answer": "45 baht de Suvarnabhumi à Phaya Thai en 26 minutes, et 35 baht jusqu’à Makkasan en 22 minutes (Seat61, page mise à jour le 1er octobre 2026)."
+        }
+      ],
+      "links": [
+        {
+          "phrase": "notre guide de la Thaïlande en 2 semaines",
+          "slug": "thailande-itineraire-2-semaines"
+        },
+        {
+          "phrase": "quand partir en Thaïlande",
+          "slug": "thailande-quand-partir"
+        }
+      ]
     }
   }
 }
