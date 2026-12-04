@@ -720,6 +720,24 @@
       "itemIds": [
         "vsd-production:facebook:fb-lisbonne-porto-train-2026-12-20:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-lisbonne-3-jours-sans-voiture-2026-12-24-v1.json",
+      "fileSha256": "a4a25c53beb5cd2966dcd9d5311c093057c420b41f13d0ae9800eba3ee5c10cf",
+      "batchId": "fb-lisbonne-3-jours-sans-voiture-2026-12-24-v1",
+      "batchSha256": "260cdff6b8c92cb6eb88e8720b53d612b2f376f7d436643ef46c0f28533456ed",
+      "itemIds": [
+        "vsd-production:facebook:fb-lisbonne-3-jours-sans-voiture-2026-12-24:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/igc-thailande-quand-partir-2026-12-24-v1.json",
+      "fileSha256": "ad95fd9902fc955ca6bd95bc963d47d3504f9012c7ff2f5bf009193049450ff5",
+      "batchId": "igc-thailande-quand-partir-2026-12-24-v1",
+      "batchSha256": "bd3cc453caff72dc5174f009a9b4aec28b132e1fc3fe3b516466501f36c9259a",
+      "itemIds": [
+        "vsd-production:instagram:igc-thailande-quand-partir-2026-12-24:photo-v1"
+      ]
     }
   ],
   "retirements": [

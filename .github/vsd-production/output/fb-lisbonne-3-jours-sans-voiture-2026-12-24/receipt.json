@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "fb-lisbonne-3-jours-sans-voiture-2026-12-24",
+  "status": "rendered_not_published",
+  "fingerprint": "126580431bf038be1fccec27b0d6e134ac91a004a8fe3a1b4ff9a85b916d3c23",
+  "createdAt": "2026-12-04T06:06:44.181896Z",
+  "renderFinishedAt": "2026-12-04T06:06:45.498577Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "facebook",
+  "publishAt": "2026-12-24T17:00:00Z",
+  "reviewValidUntil": "2027-01-03T06:05:04Z",
+  "sourceCheckedOn": "2026-12-04",
+  "targetUrl": "https://voyagesansdetour.fr/portugal/lisbonne-3-jours-sans-voiture/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/portugal/lisbonne-3-jours-sans-voiture/"
+  ],
+  "photos": {
+    "lisbonne-jeronimos": {
+      "licence": "CC BY-SA 4.0",
+      "author": "NorbertNagel",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimos_Monastery_in_Bel%C3%A9m_-_Lisbon_-_Portugal_-_02.jpg"
+    },
+    "lisbonne-cacilhas-ferry": {
+      "licence": "CC BY 2.0",
+      "author": "Pedro Simões from Lisboa, Portugal",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cacilheiro.jpg"
+    },
+    "lisbonne": {
+      "licence": "CC BY-SA 4.0",
+      "author": "SIryn",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:City_view_of_Lisbon_with_Castelo_de_S%C3%A3o_Jorge.jpg"
+    },
+    "lisbonne-tram28-rue": {
+      "licence": "CC BY 2.0",
+      "author": "Shadowgate from Novara, ITALY",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tram_28_(34791358090).jpg"
+    },
+    "lisbonne-arc-rua-augusta-tram": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Ingo Mehling",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Arco_da_Victoria_-_0.jpg"
+    },
+    "lisbonne-alfama-toits": {
+      "licence": "CC BY 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lisbon_Alfama_Sao_Vicente_Pantheon_from_Sao_Jorge_Castle,_20250604_1714_9404.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "9639683858a4e8189cdd9b9b4597dc7f55d5e588ed14b533836fb87291f0187d",
+      "bytes": 180758
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "5930a7c6157fb274e08281f5c226fe9c2d1d2a50c27a50d5caa2c4a1bd401b56",
+      "bytes": 2699
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "c52633c06bcd1d5616b99da29e7933b0492b1fde5e4c150b912d9824dae763b7",
+      "bytes": 827
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "3bf45e9ddd470758fea961dda2ccfc7cdf2b57bd33ca842f3ba6f5a236d7dd9c",
+      "bytes": 6940
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "d7347d01b2b890a9f2259c352d0071368f37001079957a1c0083894f5fdbcd9b",
+      "bytes": 341607
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "4da436e32261bef33cbd4f40cc9ccba5810e45267ea678089ba87b8b61791c7e",
+      "bytes": 207968
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "2404888e93ac0134399acc255340e8f398a6f1e8e0e1ce99f71425add0ae7f81",
+      "bytes": 311099
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "fb511acfd8ce9949aaaf389af6b18b9be08f02df18659c010f80f10d57618da0",
+      "bytes": 335065
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "f46c84002db268a299f733d94cb8607585156557a4d5c4b4a0ebedc298c6eef5",
+      "bytes": 268951
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "c2196ef2c3ff556fe6d95fd84438c2ddb96772edf79c5d8f60db478e0c1ff7fa",
+      "bytes": 280578
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 0.96,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

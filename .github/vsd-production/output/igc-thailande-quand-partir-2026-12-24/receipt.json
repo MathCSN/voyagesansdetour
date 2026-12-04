@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "igc-thailande-quand-partir-2026-12-24",
+  "status": "rendered_not_published",
+  "fingerprint": "c032a572ccfb4510d9120a4981c935830bb62b4b1c39e9a1cd5c3900faf195b5",
+  "createdAt": "2026-12-04T06:06:45.600028Z",
+  "renderFinishedAt": "2026-12-04T06:06:46.901074Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "instagram",
+  "publishAt": "2026-12-24T08:00:00Z",
+  "reviewValidUntil": "2027-01-03T06:05:04Z",
+  "sourceCheckedOn": "2026-12-04",
+  "targetUrl": "https://voyagesansdetour.fr/thailande/thailande-quand-partir/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/thailande/thailande-quand-partir/"
+  ],
+  "photos": {
+    "thailande-railay": {
+      "licence": "CC BY-SA 3.0",
+      "author": "kallerna",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Railay_Beach_5.jpg"
+    },
+    "thailande-bangkok-grand-palais": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Bjørn Erik Pedersen",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_roof_of_a_building_at_the_Grand_Palace,_Bangkok,_sunrise,_2017.jpg"
+    },
+    "thailande-phuket-promthep": {
+      "licence": "CC BY 2.0",
+      "author": "edwin.11",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Laem_Phromthep_in_Phuket_(5733631022).jpg"
+    },
+    "thailande-koh-samui": {
+      "licence": "CC BY 4.0",
+      "author": "© Vyacheslav Argenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Beach,_Thailand.jpg"
+    },
+    "thailande-koh-samui-coral-cove": {
+      "licence": "CC BY 2.0",
+      "author": "Fabio Achilli from Milano, Italy",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Coral_Cove_Beach_(6217274045).jpg"
+    },
+    "thailande-chiang-mai-doi-suthep": {
+      "licence": "CC BY 4.0",
+      "author": "Philip Nalangan",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Doi_Suthep_Temple_Chiang_Mai_Thailand.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "d6273385b154e8a19f38ee493f145b35e86b95e794ddc86cf40d369ee1f554fc",
+      "bytes": 165855
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "6b38ecac4ba7bcad3a3ec868ea832e42188e36fa0f9259eb0e00d80669996022",
+      "bytes": 2637
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "779fc9746f1f71e435561eeaab4fa2cae54fdfd9e184361355d57bd3839a479b",
+      "bytes": 874
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "b8af43fe9aea247168ec3f2e8e6001a42de4db95dc71fa484d0382f7879ce2d8",
+      "bytes": 7349
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "9d3e78251e65579ba19db54fa0049b6438a140c48137763246b7cc8978cd1020",
+      "bytes": 207700
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "0988f476019b2bde1bbfa3e6fcc1e380c0e96fbdd7d1629a15e0bafebaf4e1f9",
+      "bytes": 186185
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "6f6b3a8983a97074c46749abf61f500b009f1b5dbbe87182ed53ec27205de5ef",
+      "bytes": 269525
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "ee67076f3a53abcda9765bd9fbccaaa34128463079eb117d7142ae91267f2f8d",
+      "bytes": 211473
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "f6bbc20d928c51fd670843e525631b18aa67a86db55f56de4aee2a39b901be08",
+      "bytes": 434897
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "85e7df1cc696b873b02a288f54b77214e7d2af84bb53d6087acf5e336a6b8fda",
+      "bytes": 257799
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 0.951,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

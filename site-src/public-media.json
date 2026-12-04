@@ -2957,6 +2957,137 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "fb-lisbonne-3-jours-sans-voiture-2026-12-24",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "d7347d01b2b890a9f2259c352d0071368f37001079957a1c0083894f5fdbcd9b",
+          "bytes": 341607
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "4da436e32261bef33cbd4f40cc9ccba5810e45267ea678089ba87b8b61791c7e",
+          "bytes": 207968
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "2404888e93ac0134399acc255340e8f398a6f1e8e0e1ce99f71425add0ae7f81",
+          "bytes": 311099
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "fb511acfd8ce9949aaaf389af6b18b9be08f02df18659c010f80f10d57618da0",
+          "bytes": 335065
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "f46c84002db268a299f733d94cb8607585156557a4d5c4b4a0ebedc298c6eef5",
+          "bytes": 268951
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "c2196ef2c3ff556fe6d95fd84438c2ddb96772edf79c5d8f60db478e0c1ff7fa",
+          "bytes": 280578
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "5930a7c6157fb274e08281f5c226fe9c2d1d2a50c27a50d5caa2c4a1bd401b56",
+          "bytes": 2699
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "igc-thailande-quand-partir-2026-12-24",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "9d3e78251e65579ba19db54fa0049b6438a140c48137763246b7cc8978cd1020",
+          "bytes": 207700
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "0988f476019b2bde1bbfa3e6fcc1e380c0e96fbdd7d1629a15e0bafebaf4e1f9",
+          "bytes": 186185
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "6f6b3a8983a97074c46749abf61f500b009f1b5dbbe87182ed53ec27205de5ef",
+          "bytes": 269525
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "ee67076f3a53abcda9765bd9fbccaaa34128463079eb117d7142ae91267f2f8d",
+          "bytes": 211473
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "f6bbc20d928c51fd670843e525631b18aa67a86db55f56de4aee2a39b901be08",
+          "bytes": 434897
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "85e7df1cc696b873b02a288f54b77214e7d2af84bb53d6087acf5e336a6b8fda",
+          "bytes": 257799
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "6b38ecac4ba7bcad3a3ec868ea832e42188e36fa0f9259eb0e00d80669996022",
+          "bytes": 2637
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-guimaraes-une-journee-sans-voiture-c",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 513447,
+          "sha256": "b1e3a4d1d0ed622e288f894f665a4a7a214cbe8db2ee2a32df92c74e354dfb2c"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 350,
+          "sha256": "e6e0b962eb8884e92520efbb67b0c280cc4f0155f1623d58377858da29729574"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

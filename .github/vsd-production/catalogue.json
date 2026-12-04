@@ -324,6 +324,18 @@
       "notBefore": "2026-11-30T17:05:56Z",
       "file": "scenarios/fb-lisbonne-porto-train-2026-12-20.json",
       "sha256": "af64c09d740d564eaa9508de6da689941d8cb74d36f824f94aec3bb280ef7546"
+    },
+    {
+      "contentId": "fb-lisbonne-3-jours-sans-voiture-2026-12-24",
+      "notBefore": "2026-12-04T06:05:04Z",
+      "file": "scenarios/fb-lisbonne-3-jours-sans-voiture-2026-12-24.json",
+      "sha256": "3bf45e9ddd470758fea961dda2ccfc7cdf2b57bd33ca842f3ba6f5a236d7dd9c"
+    },
+    {
+      "contentId": "igc-thailande-quand-partir-2026-12-24",
+      "notBefore": "2026-12-04T06:05:04Z",
+      "file": "scenarios/igc-thailande-quand-partir-2026-12-24.json",
+      "sha256": "b8af43fe9aea247168ec3f2e8e6001a42de4db95dc71fa484d0382f7879ce2d8"
     }
   ]
 }

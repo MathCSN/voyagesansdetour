@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-bangkok-ou-dormir-quartiers",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à Bangkok : quel quartier choisir près du BTS, du MRT et du fleuve, avec les tarifs des transports",
+  "pinTitle": "Où dormir à Bangkok : quartier par quartier",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/thailande/bangkok-ou-dormir-quartiers/",
+  "articleSha256": "50811ab01ca34ba52366199ff0d14ef7c6eddbbc0fa897e3307f8c8d2c67f784",
+  "imageSha256": "81e1e0d428a113420d859b3455ecead567780fda764f5e22f85f166c5cb76a80",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "bangkok-chao-phraya",
+    "author": "Grendelkhan",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Long_motorboat_on_the_Chao_Phraya_River_in_Bangkok.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt_fr": "Un bateau sur le fleuve Chao Phraya, à Bangkok."
+  }
+}
