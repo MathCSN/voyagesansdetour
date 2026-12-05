@@ -3088,6 +3088,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-bangkok-ou-dormir-quartiers",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 382325,
+          "sha256": "81e1e0d428a113420d859b3455ecead567780fda764f5e22f85f166c5cb76a80"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 361,
+          "sha256": "e98048dd1fbc1f1c2d677466aad38ae3e198cd049471115ad9b7a6d23fec74fc"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

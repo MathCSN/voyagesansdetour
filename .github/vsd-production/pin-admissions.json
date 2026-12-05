@@ -232,6 +232,15 @@
       "publicHtmlSha256": "e840628ef60f896f14be6ef322d58014a1749c334a9e306758903f292d316479",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-bangkok-ou-dormir-quartiers",
+      "admittedAt": "2026-12-05T14:33:31.262213+00:00",
+      "articleSha256": "50811ab01ca34ba52366199ff0d14ef7c6eddbbc0fa897e3307f8c8d2c67f784",
+      "imageSha256": "81e1e0d428a113420d859b3455ecead567780fda764f5e22f85f166c5cb76a80",
+      "publicHtmlSha256": "9a521f47989f292a892d4f0c9e251d1112c5725be74123fd355993a7b2552d32",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

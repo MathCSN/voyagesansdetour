@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-norvege-fjords-train",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Les fjords de Norvège en train : d’Oslo à Bergen par Flåm, avec la durée, les tarifs et le bateau sur le Nærøyfjord",
+  "pinTitle": "Fjords de Norvège en train : itinéraire, prix et conseils",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/norvege/norvege-fjords-train/",
+  "articleSha256": "8a0245b666243e555f211f6019e91f46ce8a62b709a05bec400906b127c5d35b",
+  "imageSha256": "74032ed1374a889ebea4fca98973e59290084a0f148d1523b575aa869b638401",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "norvege-flam",
+    "author": "W. Bulach",
+    "source_page": "https://commons.wikimedia.org/wiki/File:.00_1230_Fl%C3%A5msbana_und_Bahnhof_von_Fl%C3%A5m,_Norwegen.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt_fr": "Le train de la Flåmsbana en gare de Flåm."
+  }
+}

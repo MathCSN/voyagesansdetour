@@ -195,6 +195,15 @@
           "mediaId": "pin-new-york-noel",
           "width": 1000,
           "height": 1500
+        },
+        {
+          "id": "pin-bangkok-ou-dormir-quartiers",
+          "title": "Où dormir à Bangkok : quartier par quartier",
+          "description": "Siam, Sukhumvit, Silom, le fleuve ou Khao San : le quartier de Bangkok qui correspond à votre séjour, avec les tarifs du BTS, du MRT, du métro de l’aéroport et des bateaux. 📌 Enregistrez ce guide pour préparer votre voyage en Thaïlande. Photo : Grendelkhan — CC BY-SA 3.0. Crédits : https://voyagesansdetour.fr/social-media/production/pin-bangkok-ou-dormir-quartiers/credits.txt",
+          "linkPath": "/thailande/bangkok-ou-dormir-quartiers/",
+          "mediaId": "pin-bangkok-ou-dormir-quartiers",
+          "width": 1000,
+          "height": 1500
         }
       ]
     }
