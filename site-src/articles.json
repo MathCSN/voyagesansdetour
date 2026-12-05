@@ -7365,5 +7365,365 @@
         "url": "https://www.transitbangkok.com/bts.html"
       }
     ]
+  },
+  {
+    "related": [
+      "laponie-budget-rovaniemi",
+      "andalousie-train-seville-cordoue-grenade",
+      "cinque-terre-sans-voiture"
+    ],
+    "sourcesCheckedOn": "2026-12-05",
+    "publishedOn": "2026-12-05",
+    "updatedOn": "2026-12-05",
+    "slug": "norvege-fjords-train",
+    "title": "Les fjords de Norvège en train : d’Oslo à Bergen par Flåm, avec la durée, les tarifs et le bateau sur le Nærøyfjord",
+    "shortTitle": "Fjords de Norvège en train",
+    "destination": "Norvège",
+    "country": "norvege",
+    "continent": "europe",
+    "category": "Itinéraires",
+    "cover": "norvege-flam",
+    "description": "Oslo–Bergen par la ligne de montagne, le petit train de Flåm et le bateau sur le Nærøyfjord : l’itinéraire en 3 jours, les durées, les tarifs et les dates de service relevés en décembre 2026.",
+    "readMinutes": 8,
+    "summary": "Les fjords de Norvège se font en train : la ligne Oslo–Bergen (environ 7 heures, jusqu’à 1 222 m à Finse), le train de Flåm (20 km, 20 tunnels, billet adulte dès 399 NOK) et le bateau sur le Nærøyfjord. Voici l’itinéraire en 3 jours, avec les tarifs et les horaires relevés en décembre 2026, et le forfait « Norway in a Nutshell » à 2 698 NOK comparé à la version libre.",
+    "keyFacts": [
+      {
+        "value": "≈ 7 h",
+        "label": "Oslo–Bergen en train direct, sans changement (Vy) ; un train de nuit existe aussi"
+      },
+      {
+        "value": "1 222 m",
+        "label": "l’altitude de la gare de Finse, la plus haute du réseau norvégien, sur la ligne ouverte le 27 novembre 1909"
+      },
+      {
+        "value": "≈ 1 h",
+        "label": "Myrdal–Flåm sur 20,2 km, avec 20 tunnels et une pente maximale de 1 sur 18 : environ 865 m de dénivelé"
+      },
+      {
+        "value": "dès 399 NOK",
+        "label": "le billet adulte simple du train de Flåm (Vy) ; moitié prix de 6 à 17 ans, vélo 280 NOK"
+      },
+      {
+        "value": "2 698 NOK",
+        "label": "le forfait « Norway in a Nutshell » au départ de Bergen, 1 204 NOK pour un enfant de moins de 16 ans"
+      },
+      {
+        "value": "dès 249 NOK",
+        "label": "le tarif Lowfare Oslo–Bergen, en nombre limité ; le plein tarif dépasse 900 NOK (Seat61)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : trois trajets, un seul fil, la voie ferrée",
+        "paragraphs": [
+          "Les fjords de Norvège se font sans voiture, en trois morceaux. D’abord la ligne de Bergen (Bergensbanen), un train direct d’environ 7 heures entre Oslo et Bergen, qui monte au-dessus de 1 200 m sur un plateau sans arbres. Ensuite, à la gare de Myrdal, le petit train de Flåm : 20 km pour descendre jusqu’au fjord. Enfin le bateau du Nærøyfjord jusqu’à Gudvangen, puis le bus jusqu’à Voss et le train jusqu’à Bergen.",
+          "Le résumé : trois jours suffisent. Jour 1, Oslo–Myrdal–Flåm et nuit au bord du fjord. Jour 2, bateau, bus et train jusqu’à Bergen. Jour 3, Bergen. Si vous n’avez qu’une journée, le forfait « Norway in a Nutshell » fait la boucle depuis Bergen en 12 heures.",
+          "Tous les prix de ce guide sont en couronnes norvégiennes (NOK), avec leur source et leur date de relevé. Le train Oslo–Bergen n’a pas de prix unique : il va de 249 NOK à plus de 900 NOK selon l’avance et la souplesse du billet.",
+          "Pour une autre escapade nordique en hiver, notre budget pour la Laponie finlandaise donne les prix de Rovaniemi."
+        ],
+        "tip": "Réservez le train Oslo–Bergen le plus tôt possible : le tarif Lowfare à partir de 249 NOK est en nombre limité et se vend vite, alors que le plein tarif dépasse 900 NOK (Seat61, page du 21 novembre 2026)."
+      },
+      {
+        "id": "bergensbanen",
+        "title": "Oslo–Bergen : la ligne qui monte à 1 222 m",
+        "image": "norvege-finse",
+        "paragraphs": [
+          "La ligne de Bergen a ouvert le 27 novembre 1909. Elle compte 182 tunnels et 21 arrêts d’après Visit Bergen, qui la décrit comme la voie ferrée la plus haute d’Europe du Nord. Son point culminant, à 1 237 m, se trouve près de Finse, dont la gare est à 1 222 m ; le tunnel de Finse mesure 10,3 km (Wikipédia). Le voyage dure environ 7 heures, sans changement (Vy, décembre 2026).",
+          "Sur la photo, une fraise à neige est exposée devant le Rallarmuseet, le musée du chemin de fer de Finse : à plus de 1 200 m, la neige fait partie du métier.",
+          "Visit Bergen compte cinq trains par jour, quatre en hiver, plus un train de nuit. Les horaires du service qui commence le 13 décembre 2026 sont valables jusqu’au 11 décembre 2027 (Seat61).",
+          "Où s’asseoir : de nombreux voyageurs préfèrent le côté gauche pour le plateau de Hardangervidda en allant d’Oslo vers Bergen, et le côté droit entre Voss et Bergen (Visit Bergen). La réservation de place est gratuite avec les billets simples, Plus et Famille (Vy) ; Seat61 conseille de réserver directement chez Vy pour choisir sa place. À bord : voiture-café et wifi, parfois coupé dans les tunnels. Les billets Plus et Komfort incluent thé et café (Seat61)."
+        ],
+        "table": {
+          "headers": [
+            "Gare de la ligne de Bergen",
+            "Altitude",
+            "Repère"
+          ],
+          "rows": [
+            [
+              "Gol",
+              "207 m",
+              "gare de départ de la montée"
+            ],
+            [
+              "Geilo",
+              "794 m",
+              "au pied du plateau"
+            ],
+            [
+              "Haugastøl",
+              "988 m",
+              "la ligne traverse le plateau de Hardangervidda"
+            ],
+            [
+              "Hallingskeid",
+              "1 110 m",
+              "avant Finse"
+            ],
+            [
+              "Finse",
+              "1 222 m",
+              "musée du rail ; le point culminant de la ligne, 1 237 m, est tout près"
+            ],
+            [
+              "Myrdal",
+              "≈ 865 m",
+              "correspondance pour Flåm"
+            ],
+            [
+              "Mjølfjell",
+              "627 m",
+              "descente vers Voss"
+            ],
+            [
+              "Voss",
+              "57 m",
+              "bus de Gudvangen, train pour Bergen"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "nuit",
+        "title": "Train de jour ou train de nuit",
+        "paragraphs": [
+          "Le train de nuit relie aussi Oslo et Bergen et fait gagner une journée, mais on traverse le plateau dans le noir (Seat61). Vy propose trois formules : le Sleeper, un compartiment privé de 2 lits avec lavabo et réveil ; le PlusNight, un siège entièrement inclinable dans une cabine individuelle ; et le Rest, un compartiment privé de 6 couchettes (Vy, décembre 2026).",
+          "Seat61 conseille un schéma simple : le trajet aller de jour pour la montagne, le retour de nuit pour ne pas perdre une journée. Pour le train de nuit en Sleeper, l’enregistrement se fait d’abord à la voiture-café.",
+          "Le prix dépend de la date, de l’heure et de l’avance, et les billets aller-retour valent le double de l’aller simple. Les plus de 67 ans paient la moitié du plein tarif (pas du Lowfare), les enfants de 4 à 15 ans la moitié du prix, les moins de 4 ans voyagent gratuitement (Seat61)."
+        ]
+      },
+      {
+        "id": "myrdal-flam",
+        "title": "Myrdal–Flåm : 20 km, 20 tunnels, 865 m de descente",
+        "image": "norvege-flam",
+        "paragraphs": [
+          "À Myrdal, on change de train. Le train de Flåm (Flåmsbana) descend sur 20,2 km en environ 1 heure, avec 20 tunnels creusés pour la plupart à la main et une pente maximale de 5,5 %, soit 1 sur 18. Le dénivelé est de 864 m selon Norway’s Best et de 866 m selon Wikipédia : c’est l’une des voies ferrées les plus raides du monde sur voie normale. Un tunnel en fer à cheval tourne sur lui-même dans la montagne ; le plus long, celui de Nåli, mesure 1 341 m (Wikipédia).",
+          "Le chantier a commencé en 1924, le dernier tunnel a été percé en 1935 et les premiers trains de voyageurs ont roulé le 10 février 1941. La traction est électrique depuis le 25 novembre 1944. Environ 547 000 voyageurs l’ont empruntée en 2010 (Wikipédia).",
+          "Le train marque un arrêt à la cascade de Kjosfossen (Fjord Tours). Il roule tous les jours de l’année et correspond à la plupart des trains de jour de la ligne de Bergen. Seat61 compte 4 départs par jour en hiver et environ 10 en été.",
+          "Le billet adulte simple commence à 399 NOK ; de 6 à 17 ans, le prix est de moitié ; un vélo coûte 280 NOK et doit être réservé à l’achat ; les chiens voyagent gratuitement (Vy, décembre 2026)."
+        ],
+        "table": {
+          "headers": [
+            "Station du train de Flåm",
+            "Distance de Myrdal",
+            "Altitude"
+          ],
+          "rows": [
+            [
+              "Myrdal",
+              "0 km",
+              "≈ 865 m"
+            ],
+            [
+              "Vatnahalsen",
+              "1,1 km",
+              "811 m"
+            ],
+            [
+              "Kjosfossen",
+              "4,4 km",
+              "670 m"
+            ],
+            [
+              "Berekvam",
+              "10,5 km",
+              "344 m"
+            ],
+            [
+              "Dalsbotn",
+              "13,9 km",
+              "199 m"
+            ],
+            [
+              "Flåm",
+              "20,2 km",
+              "2 m"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "naeroyfjord",
+        "title": "Le Nærøyfjord en bateau, puis Voss et Bergen",
+        "image": "norvege-naeroyfjord",
+        "paragraphs": [
+          "De Flåm, un bateau écologique remonte le Nærøyfjord jusqu’à Gudvangen : Visit Bergen le décrit comme le bras de fjord le plus étroit d’Europe. À Gudvangen, un bus traverse la vallée de Nærøydalen, entre falaises, cascades et fermes, jusqu’à Voss, où l’on reprend le train de la ligne de Bergen pour la dernière étape (Fjord Tours, Visit Bergen). Voss est à 57 m d’altitude : on y est redescendu depuis le plateau.",
+          "Ces étapes (train, bateau, bus, train) forment le « Norway in a Nutshell », vendu par Fjord Tours au départ de Bergen dans l’autre sens : Bergen–Voss en train, bus dans la vallée, croisière sur le fjord, puis train de Flåm. Une nuit à Flåm ou à Gudvangen peut s’ajouter pour ne pas tout faire en un jour."
+        ]
+      },
+      {
+        "id": "forfait",
+        "title": "Forfait ou à votre rythme : le « Norway in a Nutshell »",
+        "paragraphs": [
+          "Le forfait « Norway in a Nutshell » de Fjord Tours coûte 2 698 NOK par adulte et 1 204 NOK par enfant de moins de 16 ans (Visit Bergen et Visit Norway, relevé du 5 décembre 2026). Il comprend les billets de train, de bus et de croisière, avec un itinéraire à suivre seul et les documents de voyage. On mange sur place, à Flåm.",
+          "On part de la gare de Bergen vers 8 h ; le retour a lieu entre 18 h et 21 h selon la saison, soit environ 12 heures de voyage. Les départs ont lieu chaque jour du 2 janvier au 23 décembre 2026, puis du 26 au 30 décembre 2026 et du 1er au 31 janvier 2027 ; pas de départ les 24, 25 et 31 décembre (Visit Norway).",
+          "Le forfait vaut pour qui n’a qu’un jour. Avec trois jours, achetez chaque billet séparément : vous dormez à Flåm, vous évitez la journée de 12 heures, et le train de Flåm commence à 399 NOK."
+        ],
+        "table": {
+          "headers": [
+            "Formule",
+            "Prix adulte",
+            "Durée",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Forfait Norway in a Nutshell, au départ de Bergen",
+              "2 698 NOK",
+              "≈ 12 h, départ vers 8 h, retour 18 h à 21 h",
+              "Visit Bergen, 5 déc. 2026"
+            ],
+            [
+              "Train de Flåm seul, aller simple",
+              "dès 399 NOK",
+              "≈ 1 h",
+              "Vy, déc. 2026"
+            ],
+            [
+              "Oslo–Bergen, Lowfare",
+              "dès 249 NOK",
+              "≈ 7 h",
+              "Seat61, 21 nov. 2026"
+            ],
+            [
+              "Oslo–Bergen, plein tarif",
+              "plus de 900 NOK",
+              "≈ 7 h",
+              "Seat61, 21 nov. 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "saisons",
+        "title": "Été, hiver et fêtes de fin d’année : ce qui change",
+        "paragraphs": [
+          "Les trains de la ligne de Bergen roulent toute l’année : cinq par jour, quatre en hiver (Visit Bergen). Le train de Flåm circule aussi tous les jours, avec environ 10 départs en été et 4 en hiver (Seat61) : en hiver, la correspondance à Myrdal se planifie donc à l’avance.",
+          "Le forfait Nutshell part de Bergen du 2 janvier au 23 décembre 2026, puis du 26 au 30 décembre ; il ne part pas les 24, 25 et 31 décembre, et reprend du 1er au 31 janvier 2027 (Visit Norway). Si vous voyagez entre Noël et le Nouvel An, comptez sur les trains réguliers de Vy plutôt que sur le forfait.",
+          "Sur le plateau, la neige et le froid font partie du voyage : la gare de Finse est à 1 222 m, et son musée expose les engins qui déneigent la voie."
+        ]
+      },
+      {
+        "id": "bergen",
+        "title": "Bergen : la fin du voyage",
+        "image": "norvege-bergen-bryggen",
+        "paragraphs": [
+          "Le train de la ligne de Bergen s’arrête à Bergen, la ville de départ du forfait Nutshell. Sur la photo, les façades de bois colorées de Bryggen, le quartier du port.",
+          "Pour rentrer à Oslo, deux choix : le train de jour, qui montre le plateau dans l’autre sens, ou le train de nuit, qui fait gagner une journée (Vy, Seat61)."
+        ]
+      },
+      {
+        "id": "programme",
+        "title": "L’itinéraire en 3 jours",
+        "paragraphs": [
+          "Jour 1 : Oslo–Myrdal par la ligne de Bergen, changement à Myrdal, puis le train de Flåm (environ 1 heure, dès 399 NOK). Nuit à Flåm.",
+          "Jour 2 : bateau de Flåm à Gudvangen sur le Nærøyfjord, bus dans la vallée de Nærøydalen jusqu’à Voss, puis le train de Voss à Bergen. Nuit à Bergen.",
+          "Jour 3 : Bergen et Bryggen, puis le train de retour vers Oslo (environ 7 heures, dès 249 NOK en Lowfare) ou le train de nuit."
+        ],
+        "table": {
+          "headers": [
+            "Jour",
+            "Étape",
+            "Moyen",
+            "Repère"
+          ],
+          "rows": [
+            [
+              "1",
+              "Oslo → Myrdal",
+              "train de la ligne de Bergen",
+              "Oslo–Bergen ≈ 7 h, Myrdal à ≈ 865 m"
+            ],
+            [
+              "1",
+              "Myrdal → Flåm",
+              "train de Flåm, 20,2 km",
+              "≈ 1 h, dès 399 NOK"
+            ],
+            [
+              "2",
+              "Flåm → Gudvangen",
+              "bateau sur le Nærøyfjord",
+              "bras de fjord le plus étroit d’Europe"
+            ],
+            [
+              "2",
+              "Gudvangen → Voss",
+              "bus dans la vallée de Nærøydalen",
+              "falaises et cascades"
+            ],
+            [
+              "2",
+              "Voss → Bergen",
+              "train de la ligne de Bergen",
+              "dernière étape"
+            ],
+            [
+              "3",
+              "Bergen → Oslo",
+              "train direct ou train de nuit",
+              "≈ 7 h, dès 249 NOK"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien de temps dure le train Oslo–Bergen ?",
+        "answer": "Environ 7 heures, en train direct, sans changement (Vy, décembre 2026)."
+      },
+      {
+        "question": "Combien coûte le train de Flåm ?",
+        "answer": "Le billet adulte simple commence à 399 NOK ; le tarif enfant de 6 à 17 ans est de moitié, et un vélo coûte 280 NOK (Vy, décembre 2026)."
+      },
+      {
+        "question": "Combien coûte le Norway in a Nutshell ?",
+        "answer": "2 698 NOK par adulte et 1 204 NOK par enfant de moins de 16 ans, en environ 12 heures au départ de Bergen (Visit Bergen, 5 décembre 2026)."
+      },
+      {
+        "question": "Le train de Flåm roule-t-il en hiver ?",
+        "answer": "Oui, tous les jours de l’année, avec 4 départs par jour en hiver et environ 10 en été (Norway’s Best, Seat61)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vy — Oslo–Bergen (durée, réservation, train de nuit ; lu le 5 décembre 2026)",
+        "url": "https://www.vy.no/en/traffic-and-routes/oslo-to-bergen"
+      },
+      {
+        "label": "Vy — Le train de Flåm (tarifs, durée ; lu le 5 décembre 2026)",
+        "url": "https://www.vy.no/en/train/routes/the-flam-railway"
+      },
+      {
+        "label": "Visit Bergen — Bergensbanen, Oslo–Bergen en train (tunnels, arrêts, Finse ; lu le 5 décembre 2026)",
+        "url": "https://en.visitbergen.com/visitor-information/travel-information/getting-here/bergensbanen-oslo-to-bergen-by-train"
+      },
+      {
+        "label": "Visit Bergen — Norway in a Nutshell (prix, durée ; lu le 5 décembre 2026)",
+        "url": "https://en.visitbergen.com/things-to-do/dont-miss/norway-in-a-nutshell"
+      },
+      {
+        "label": "Visit Norway — Norway in a Nutshell (dates des départs ; lu le 5 décembre 2026)",
+        "url": "https://www.visitnorway.com/listings/norge-i-et-n%C3%B8tteskall%C2%AE/15382/"
+      },
+      {
+        "label": "Norway’s Best — Le train de Flåm (20 km, 20 tunnels, pente ; lu le 5 décembre 2026)",
+        "url": "https://norwaysbest.com/en/flam-railway/"
+      },
+      {
+        "label": "Seat61 — Trains en Norvège (tarifs Vy, page mise à jour le 21 novembre 2026, lue le 5 décembre 2026)",
+        "url": "https://www.seat61.com/Norway.htm"
+      },
+      {
+        "label": "Wikipédia — Bergen Line (ouverture 1909, altitudes des gares, tunnel de Finse)",
+        "url": "https://en.wikipedia.org/wiki/Bergen_Line"
+      },
+      {
+        "label": "Wikipédia — Flåm Line (chantier, tunnels, gares, trafic)",
+        "url": "https://en.wikipedia.org/wiki/Fl%C3%A5m_Line"
+      }
+    ]
   }
 ]

@@ -1361,6 +1361,54 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "alt_fr": "Le Bouddha couché du temple Wat Pho, à Bangkok.",
       "credit_fr": "Diego Delso / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "norvege-flam",
+      "file": "photos/norvege-flam.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:.00_1230_Fl%C3%A5msbana_und_Bahnhof_von_Fl%C3%A5m,_Norwegen.jpg",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Le train de la Flåmsbana en gare de Flåm.",
+      "credit_fr": "W. Bulach / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "norvege-naeroyfjord",
+      "file": "photos/norvege-naeroyfjord.jpg",
+      "width": 1600,
+      "height": 1064,
+      "source_page": "https://commons.wikimedia.org/wiki/File:N%C3%A6r%C3%B8yfjord_(Kaupanger_-_Gudvangen)_-_panoramio.jpg",
+      "author": "qwesy qwesy",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_fr": "Le Nærøyfjord, entre ses falaises.",
+      "credit_fr": "qwesy qwesy / Wikimedia Commons — CC BY 3.0."
+    },
+    {
+      "id": "norvege-finse",
+      "file": "photos/norvege-finse.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:250707-7142_-_DiR1_501_-_Finse.jpg",
+      "author": "Bahnfreund21",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_fr": "Une fraise à neige devant le musée du rail de Finse, à plus de 1 200 m d’altitude.",
+      "credit_fr": "Bahnfreund21 / Wikimedia Commons — CC0."
+    },
+    {
+      "id": "norvege-bergen-bryggen",
+      "file": "photos/norvege-bergen-bryggen.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fassaden_in_Bryggen,_Bergen_N.jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Les maisons de bois colorées de Bryggen, à Bergen.",
+      "credit_fr": "JoachimKohler-HB / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }

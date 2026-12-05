@@ -394,6 +394,30 @@
           "slug": "thailande-quand-partir"
         }
       ]
+    },
+    "norvege-fjords-train": {
+      "title": "Fjords de Norvège en train : Oslo–Bergen et Flåm 2026",
+      "description": "Oslo–Bergen en 7 h, train de Flåm dès 399 NOK, bateau sur le Nærøyfjord : l’itinéraire en 3 jours, avec les tarifs et horaires relevés en décembre 2026.",
+      "faq": [
+        {
+          "question": "Combien de temps dure le train Oslo–Bergen ?",
+          "answer": "Environ 7 heures, en train direct, sans changement (Vy, décembre 2026)."
+        },
+        {
+          "question": "Combien coûte le train de Flåm ?",
+          "answer": "Le billet adulte simple commence à 399 NOK ; le tarif enfant de 6 à 17 ans est de moitié, et un vélo coûte 280 NOK (Vy, décembre 2026)."
+        },
+        {
+          "question": "Combien coûte le Norway in a Nutshell ?",
+          "answer": "2 698 NOK par adulte et 1 204 NOK par enfant de moins de 16 ans, en environ 12 heures au départ de Bergen (Visit Bergen, 5 décembre 2026)."
+        }
+      ],
+      "links": [
+        {
+          "phrase": "budget pour la Laponie finlandaise",
+          "slug": "laponie-budget-rovaniemi"
+        }
+      ]
     }
   }
 }

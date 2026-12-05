@@ -42,6 +42,12 @@
       "path": null,
       "place": "Belém"
     },
+    "bergen|norvege": {
+      "checkedOn": "2026-12-05",
+      "country": "Norvège",
+      "path": "bergen-l1132",
+      "place": "Bergen"
+    },
     "centre|vietnam": {
       "checkedOn": "2026-11-25",
       "country": "Vietnam",
@@ -119,6 +125,12 @@
       "country": "Portugal",
       "path": "faro-l1238",
       "place": "Faro"
+    },
+    "flam|norvege": {
+      "checkedOn": "2026-12-05",
+      "country": "Norvège",
+      "path": "flam-l108502",
+      "place": "Flåm"
     },
     "gaia|portugal": {
       "checkedOn": "2026-11-23",
@@ -199,7 +211,7 @@
       "place": "Luís"
     },
     "majorelle|maroc": {
-      "checkedOn": "2026-11-05",
+      "checkedOn": "2026-12-05",
       "country": "Maroc",
       "path": null,
       "place": "Majorelle"
@@ -234,6 +246,12 @@
       "path": "monteverde-l2135",
       "place": "Monteverde"
     },
+    "n-r-yfjord|norvege": {
+      "checkedOn": "2026-12-05",
+      "country": "Norvège",
+      "path": null,
+      "place": "Nærøyfjord"
+    },
     "nara|japon": {
       "checkedOn": "2026-10-24",
       "country": "Japon",
@@ -263,6 +281,12 @@
       "country": "Vietnam",
       "path": null,
       "place": "Nord"
+    },
+    "norvege|norvege": {
+      "checkedOn": "2026-12-05",
+      "country": "Norvège",
+      "path": null,
+      "place": "Norvège"
     },
     "paco|portugal": {
       "checkedOn": "2026-11-11",
