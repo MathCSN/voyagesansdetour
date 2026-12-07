@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-07",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/portugal/porto-3-jours-sans-voiture/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Porto en 3 jours sans voiture : métro sur le pont Luís I, caves de Gaia et Atlantique",
+      "retrievedAt": "2026-12-07T17:15:22Z",
+      "snapshot": {
+        "file": "auto/fb-porto-3-jours-sans-voiture-2026-12-27/guide.txt",
+        "sha256": "a4377731ce39d19aa0d20857a2e38dd5021bb6dffcffa72bf7f44ae7befe5e24"
+      }
+    }
+  }
+}

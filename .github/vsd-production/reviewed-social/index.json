@@ -738,6 +738,24 @@
       "itemIds": [
         "vsd-production:instagram:igc-thailande-quand-partir-2026-12-24:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-porto-3-jours-sans-voiture-2026-12-27-v1.json",
+      "fileSha256": "16ded8eb754a9936c4a5f3e99e421d7c403122c9d3483fe293566371b7502b4a",
+      "batchId": "fb-porto-3-jours-sans-voiture-2026-12-27-v1",
+      "batchSha256": "224c0d1b974f8b3e03c173dab5870cc2f89554f4eb6ed3a0b19a01d6d495f556",
+      "itemIds": [
+        "vsd-production:facebook:fb-porto-3-jours-sans-voiture-2026-12-27:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-vietnam-itineraire-15-jours-2026-12-17-2-v1.json",
+      "fileSha256": "790c38a5a03c9fbea7c18c512def82277024b0f81385012613a63b57e92a4f26",
+      "batchId": "fb-vietnam-itineraire-15-jours-2026-12-17-2-v1",
+      "batchSha256": "9fdc2c693fdba3f9857ba2151697d1b01a2bfcf917affff2e46cd02f8103ddf4",
+      "itemIds": [
+        "vsd-production:facebook:fb-vietnam-itineraire-15-jours-2026-12-17-2:photo-v1"
+      ]
     }
   ],
   "retirements": [
@@ -1038,6 +1056,17 @@
       "retiredAt": "2026-11-15T15:20:34Z",
       "reason": "review_of_pull_request_57",
       "evidence": "Contre-relecture de la PR 57 (15/11/2026), garde-fou production.photos_of_another_place avec les contrôles REVIEW_57_FROM : « plan 7 shows the subject of plan 3 again over laponie-village-pere-noel-hiver ». Le bureau du Père Noël (plan 3, Commons « Santa Claus Village.jpg ») et le village du Père Noël sous la neige (fin) montrent le même village, même flèche du bureau : un même sujet deux fois dans un post."
+    },
+    {
+      "batchId": "fb-vietnam-itineraire-15-jours-2026-12-17-v1",
+      "batchSha256": "3dd28e96afdead1e1fc50a955f9427b4763ea443a77a6750f1a233b9cf895017",
+      "fileSha256": "37403dfd03d04b2e5af8806d9f63182a77fedf6df59518bc5ba97e9552c42702",
+      "itemIds": [
+        "vsd-production:facebook:fb-vietnam-itineraire-15-jours-2026-12-17:photo-v1"
+      ],
+      "retiredAt": "2026-12-07T17:15:21Z",
+      "reason": "figure_no_longer_in_guide",
+      "evidence": "Relecture du 07/12/2026 : https://voyagesansdetour.fr/vietnam/vietnam-itineraire-15-jours/ ne donne plus 1 des 5 citations du post, chiffre compris. « 120 000 ₫ le billet de la vieille ville de Hội An, valable pour 5 sites sur 22 (≈ 4,30 €) » (ne se lit plus : 22)."
     }
   ]
 }

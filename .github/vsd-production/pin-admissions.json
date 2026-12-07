@@ -241,6 +241,15 @@
       "publicHtmlSha256": "9a521f47989f292a892d4f0c9e251d1112c5725be74123fd355993a7b2552d32",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-lisbonne-ou-porto-c",
+      "admittedAt": "2026-12-07T17:16:51.086199+00:00",
+      "articleSha256": "e0104a594be7d01dcf2913f76c1deb039e0a587c4ba870d17607e60e1d96ecec",
+      "imageSha256": "d427708b7fc35b11f89f37e4df70812df4a77133c7f4d329a14bc3727327189d",
+      "publicHtmlSha256": "d21c8a4eaf40c43096bed7dc2453e56c249a1d3e48b8e9fefc5ea46a20ce8cb8",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

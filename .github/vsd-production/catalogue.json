@@ -336,6 +336,18 @@
       "notBefore": "2026-12-04T06:05:04Z",
       "file": "scenarios/igc-thailande-quand-partir-2026-12-24.json",
       "sha256": "b8af43fe9aea247168ec3f2e8e6001a42de4db95dc71fa484d0382f7879ce2d8"
+    },
+    {
+      "contentId": "fb-porto-3-jours-sans-voiture-2026-12-27",
+      "notBefore": "2026-12-07T17:15:22Z",
+      "file": "scenarios/fb-porto-3-jours-sans-voiture-2026-12-27.json",
+      "sha256": "1f40fb9242612c0526889e5963c2c0526f03a8f04d6269f569dc85b681f1c57b"
+    },
+    {
+      "contentId": "fb-vietnam-itineraire-15-jours-2026-12-17-2",
+      "notBefore": "2026-12-07T17:15:22Z",
+      "file": "scenarios/fb-vietnam-itineraire-15-jours-2026-12-17-2.json",
+      "sha256": "af390a67cb58273386cd9b2a785a78cc7610a66c9ca6e9258f338351dd0b8c9c"
     }
   ]
 }
