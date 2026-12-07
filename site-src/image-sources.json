@@ -1409,6 +1409,78 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "Les maisons de bois colorées de Bryggen, à Bergen.",
       "credit_fr": "JoachimKohler-HB / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "tokyo-shinjuku-nuit",
+      "file": "photos/tokyo-shinjuku-nuit.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Les enseignes lumineuses de Kabukichō, à Shinjuku, la nuit.",
+      "credit_fr": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "tokyo-asakusa-sensoji",
+      "file": "photos/tokyo-asakusa-sensoji.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Senso-ji_Temple_@_Asakusa_(14019477806).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_fr": "Le temple Sensō-ji, à Asakusa.",
+      "credit_fr": "Guilhem Vellut from Annecy, France / Wikimedia Commons — CC BY 2.0."
+    },
+    {
+      "id": "tokyo-ginza",
+      "file": "photos/tokyo-ginza.jpg",
+      "width": 1600,
+      "height": 1082,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Une rue de Ginza à la tombée de la nuit, à Tokyo.",
+      "credit_fr": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "tokyo-shibuya-croisement",
+      "file": "photos/tokyo-shibuya-croisement.jpg",
+      "width": 1600,
+      "height": 967,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_20240822_0931_5358.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_fr": "Le carrefour de Shibuya, à Tokyo.",
+      "credit_fr": "Jakub Hałun / Wikimedia Commons — CC BY 4.0."
+    },
+    {
+      "id": "tokyo-ueno-parc",
+      "file": "photos/tokyo-ueno-parc.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pink_swanboat_hosting_a_real_bird_on_its_head,_on_Shinobazu_Pond,_Ueno_Park,_Tokyo.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "L’étang Shinobazu, dans le parc d’Ueno, à Tokyo.",
+      "credit_fr": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "tokyo-gare-tokyo",
+      "file": "photos/tokyo-gare-tokyo.jpg",
+      "width": 1600,
+      "height": 900,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Photographer_taking_a_group_photograph_of_smiling_students_in_front_of_the_Tokyo_station,_Marunouchi,_Japan.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "La gare de Tokyo, côté Marunouchi.",
+      "credit_fr": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }

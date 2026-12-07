@@ -418,6 +418,30 @@
           "slug": "laponie-budget-rovaniemi"
         }
       ]
+    },
+    "tokyo-ou-dormir-quartiers": {
+      "title": "Où dormir à Tokyo : quartiers, trains Narita, pass 2026",
+      "description": "Shinjuku, Shibuya, Asakusa ou Ueno : le bon quartier de Tokyo, avec le Narita Express à 3 330 ¥, le Skyliner à 2 470 ¥ et le pass métro à 1 000 ¥.",
+      "faq": [
+        {
+          "question": "Dans quel quartier dormir à Tokyo pour une première visite ?",
+          "answer": "À Shinjuku : sa gare, la plus fréquentée du monde selon Wikivoyage, relie la ligne Yamanote, le Narita Express et le métro, et le quartier compte hôtels de luxe, gratte-ciel et le quartier nocturne de Kabukichō."
+        },
+        {
+          "question": "Combien coûte le Narita Express pour aller à Tokyo ?",
+          "answer": "3 140 ¥ jusqu’à la gare de Tokyo et 3 330 ¥ jusqu’à Shinagawa, Shibuya ou Shinjuku, en places ordinaires (JR East, 7 décembre 2026). Le trajet jusqu’à la gare de Tokyo dure environ 59 minutes."
+        }
+      ],
+      "links": [
+        {
+          "phrase": "itinéraire du Japon en 2 semaines",
+          "slug": "japon-itineraire-2-semaines"
+        },
+        {
+          "phrase": "notre budget Japon sur 2 semaines",
+          "slug": "japon-budget-2-semaines"
+        }
+      ]
     }
   }
 }

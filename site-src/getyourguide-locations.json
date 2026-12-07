@@ -24,6 +24,12 @@
       "path": null,
       "place": "Arenal"
     },
+    "asakusa|japon": {
+      "checkedOn": "2026-12-07",
+      "country": "Japon",
+      "path": null,
+      "place": "Asakusa"
+    },
     "atlantique|portugal": {
       "checkedOn": "2026-11-23",
       "country": "Portugal",
@@ -359,6 +365,18 @@
       "country": "Espagne",
       "path": "seville-l48",
       "place": "Séville"
+    },
+    "shibuya|japon": {
+      "checkedOn": "2026-12-07",
+      "country": "Japon",
+      "path": null,
+      "place": "Shibuya"
+    },
+    "shinjuku|japon": {
+      "checkedOn": "2026-12-07",
+      "country": "Japon",
+      "path": null,
+      "place": "Shinjuku"
     },
     "sintra|portugal": {
       "checkedOn": "2026-10-24",
