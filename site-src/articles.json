@@ -854,7 +854,7 @@
       "porto-3-jours-sans-voiture",
       "lisbonne-3-jours-sans-voiture"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "updatedOn": "2026-11-12"
   },
   {
@@ -2412,7 +2412,7 @@
       "lisbonne-3-jours-sans-voiture",
       "lisbonne-porto-train"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "publishedOn": "2026-10-24",
     "updatedOn": "2026-10-24"
   },
@@ -2467,7 +2467,7 @@
         "id": "card",
         "title": "La Cinque Terre Card : laquelle acheter",
         "paragraphs": [
-          "La Treno Card comprend les trains régionaux en 2e classe de La Spezia à Levanto, les bus des villages, le sentier côtier, la Via dell’Amore et les toilettes des gares. Du 2 novembre au 31 décembre 2026, elle coûte 17,30 € la journée et 29 € les deux jours, de 12 à 69 ans. En pleine saison, du 14 mars au 1er novembre 2026, son prix dépendait de la catégorie du jour : 22 € un jour A, 29,50 € un jour B, 35 € un jour C, et de 36,50 à 61 € pour deux jours.",
+          "La Treno Card comprend les trains régionaux en 2e classe de La Spezia à Levanto, les bus des villages, le sentier côtier, la Via dell’Amore et les toilettes des gares. Du 2 novembre au 31 décembre 2026, elle coûte 17,30 € la journée et 29 € les deux jours, de 12 à 69 ans. En pleine saison, du 14 mars au 1er novembre 2026, son prix dépendait de la catégorie du jour : 22 € un jour A, 29,50 € un jour B, 35 € un jour C, et de 36,50 à 61 € pour deux jours. Les 19 et 20 décembre 2026, aucun train ne circule pendant 48 heures entre Corniglia et La Spezia (Parc national des Cinque Terre, site de la Card).",
           "Elle est nominative, se présente avec une pièce d’identité, et sa date se change une fois, au moins 24 heures avant. Si vous marchez sans prendre le train, la Trekking Card coûte 10 € (15 € les jours d’affluence). Sans carte, le billet de train simple vaut 5, 8 ou 10 € selon le jour, et seulement 5 € après 19 h 30."
         ],
         "table": {
@@ -2618,7 +2618,7 @@
       "andalousie-train-seville-cordoue-grenade",
       "lisbonne-porto-train"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "publishedOn": "2026-10-24",
     "updatedOn": "2026-11-12"
   },
@@ -2835,7 +2835,7 @@
       "andalousie-train-seville-cordoue-grenade",
       "algarve-sans-voiture-train"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "publishedOn": "2026-10-24",
     "updatedOn": "2026-11-12"
   },
@@ -2983,7 +2983,7 @@
       "aeroport-porto-centre-ville",
       "lisbonne-ou-porto"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "publishedOn": "2026-10-24",
     "updatedOn": "2026-11-12"
   },
@@ -4361,9 +4361,9 @@
       "japon-itineraire-2-semaines",
       "costa-rica-itineraire-2-semaines"
     ],
-    "sourcesCheckedOn": "2026-10-24",
+    "sourcesCheckedOn": "2026-12-07",
     "publishedOn": "2026-10-24",
-    "updatedOn": "2026-11-19",
+    "updatedOn": "2026-12-07",
     "slug": "vietnam-itineraire-15-jours",
     "title": "Vietnam en 15 jours : de Hanoï à Hô-Chi-Minh-Ville en train, étape par étape (itinéraire 2026)",
     "shortTitle": "Le Vietnam en 15 jours",
@@ -4398,7 +4398,7 @@
       },
       {
         "value": "120 000 ₫",
-        "label": "le billet de la vieille ville de Hội An, valable pour 5 sites sur 22 (≈ 4,30 €)"
+        "label": "le billet de la vieille ville de Hội An : 5 monuments au choix, valable 3 jours (≈ 4,30 €)"
       }
     ],
     "sections": [
@@ -4483,7 +4483,7 @@
         "title": "Jours 8 à 10 — Hội An, les lanternes et la plage",
         "paragraphs": [
           "Le SE1 quitte Hué à 9 h 40 et arrive à Đà Nẵng à 12 h 12, 2 h 32 de voie ferrée, avec la côte en vue. Hội An est à 35 km au sud de Đà Nẵng : on y va en taxi ou en voiture avec chauffeur.",
-          "L’entrée de la vieille ville est un billet unique à 120 000 ₫ pour un adulte étranger (≈ 4,30 €) : il donne accès à 5 sites parmi les 22 sites patrimoniaux (maisons anciennes, pont japonais, salles de réunion). Les enfants de moins d’un mètre sont gratuits. Des sources locales signalent un nouveau droit de 20 000 ₫ par site depuis août 2026 : vérifiez-le au guichet.",
+          "L’entrée de la vieille ville est un billet unique à 120 000 ₫ pour un adulte étranger (≈ 4,30 €) : il donne accès à la vieille ville, au pont japonais ou au temple Quan Công, à un musée et à trois autres monuments au choix (maisons anciennes, salles de réunion), pendant 3 jours. Le tarif à 80 000 ₫ ne compte que trois monuments. Source : centre du patrimoine de Hội An, annonce de janvier 2026.",
           "Hội An se visite le soir, quand les lanternes s’allument, et tôt le matin, avant les groupes. Octobre et novembre sont les mois où la ville est le plus souvent inondée : on y vient plutôt de février à mai."
         ]
       },
@@ -4531,7 +4531,7 @@
       },
       {
         "question": "Combien coûtent les entrées de Hué et de Hội An ?",
-        "answer": "La cité impériale de Hué coûte 200 000 ₫, chaque tombeau 150 000 ₫, et le billet de Hội An 120 000 ₫ pour 5 sites parmi 22. Vérifiez au guichet : un nouveau droit local est annoncé pour Hội An."
+        "answer": "La cité impériale de Hué coûte 200 000 ₫, chaque tombeau 150 000 ₫, et le billet de Hội An 120 000 ₫ pour 5 monuments au choix, valable 3 jours."
       },
       {
         "question": "Quelle est la meilleure période pour ce trajet ?",
@@ -4578,6 +4578,10 @@
       {
         "label": "Banque centrale européenne — Taux de référence du 23 octobre 2026",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      {
+        "label": "Centre du patrimoine de Hội An — annonce de visite 2026",
+        "url": "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html"
       }
     ]
   },
