@@ -1457,7 +1457,7 @@
       9,
       10
     ],
-    "priority": 54,
+    "priority": 60,
     "demand": {
       "googleSuggest": 32,
       "googleTrends": 86,
@@ -2372,7 +2372,7 @@
       11,
       12
     ],
-    "priority": 44,
+    "priority": 20,
     "demand": {
       "googleSuggest": 43,
       "googleTrends": 17,
@@ -2518,7 +2518,7 @@
       11,
       12
     ],
-    "priority": 42,
+    "priority": 50,
     "demand": {
       "googleSuggest": 32,
       "googleTrends": 46,
@@ -2587,7 +2587,7 @@
       11,
       12
     ],
-    "priority": 42,
+    "priority": 48,
     "demand": {
       "googleSuggest": 34,
       "googleTrends": 60,
@@ -5285,7 +5285,7 @@
       3,
       4
     ],
-    "priority": 58,
+    "priority": 60,
     "sources": [
       {
         "label": "Wikivoyage — Maldives",
@@ -6803,6 +6803,472 @@
       "ljubljana",
       "postojna",
       "vintgar",
+      "°c",
+      "euros"
+    ]
+  },
+  {
+    "slug": "corse-road-trip-10-jours",
+    "destination": "Corse",
+    "country": "france",
+    "continent": "europe",
+    "type": "road-trip",
+    "question": "Quel road trip de 10 jours en Corse : Bastia, Cap Corse, Calvi, calanques de Piana, Ajaccio, Bonifacio, avec les distances, les routes de montagne et les traversées en ferry ?",
+    "travelMonths": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "priority": 44,
+    "sources": [
+      {
+        "label": "Wikivoyage — Corse",
+        "url": "https://fr.wikivoyage.org/wiki/Corse"
+      },
+      {
+        "label": "Wikipédia — Corse",
+        "url": "https://fr.wikipedia.org/wiki/Corse"
+      },
+      {
+        "label": "Visit Corsica — site officiel du tourisme",
+        "url": "https://www.visit-corsica.com/"
+      }
+    ],
+    "photos": [
+      {
+        "id": "corse-calanques-de-piana",
+        "query": "Calanques de Piana",
+        "must": [
+          "piana"
+        ],
+        "alt": "Les calanques de Piana, en Corse."
+      },
+      {
+        "id": "corse-bonifacio",
+        "query": "Bonifacio falaises",
+        "must": [
+          "bonifacio"
+        ],
+        "alt": "Les falaises de Bonifacio, en Corse."
+      },
+      {
+        "id": "corse-calvi",
+        "query": "Calvi citadelle",
+        "must": [
+          "calvi"
+        ],
+        "alt": "La citadelle de Calvi, en Corse."
+      },
+      {
+        "id": "corse-cap-corse",
+        "query": "Cap Corse Nonza",
+        "must": [
+          "nonza",
+          "cap corse"
+        ],
+        "alt": "Le village de Nonza, sur le Cap Corse."
+      }
+    ],
+    "keywords": [
+      "km",
+      "heures",
+      "ferry",
+      "bonifacio",
+      "calvi",
+      "piana",
+      "ajaccio",
+      "bastia",
+      "°c",
+      "euros"
+    ]
+  },
+  {
+    "slug": "suisse-glacier-express-train",
+    "destination": "Suisse",
+    "country": "suisse",
+    "continent": "europe",
+    "type": "itineraire",
+    "question": "Glacier Express en Suisse : horaires, durée Zermatt–Saint-Moritz, prix, réservation obligatoire, places panoramiques et alternative avec les trains régionaux ?",
+    "travelMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "priority": 42,
+    "sources": [
+      {
+        "label": "Glacier Express — site officiel",
+        "url": "https://www.glacierexpress.ch/fr/"
+      },
+      {
+        "label": "Seat61 — Train en Suisse",
+        "url": "https://www.seat61.com/Switzerland.htm"
+      },
+      {
+        "label": "Wikivoyage — Glacier Express",
+        "url": "https://fr.wikivoyage.org/wiki/Glacier_Express"
+      }
+    ],
+    "photos": [
+      {
+        "id": "suisse-viaduc-landwasser",
+        "query": "Landwasser Viaduct Glacier Express",
+        "must": [
+          "landwasser"
+        ],
+        "alt": "Le viaduc du Landwasser, sur la ligne de la Rhétique."
+      },
+      {
+        "id": "suisse-cervin",
+        "query": "Matterhorn Zermatt",
+        "must": [
+          "matterhorn",
+          "zermatt",
+          "cervin"
+        ],
+        "alt": "Le Cervin, au-dessus de Zermatt."
+      },
+      {
+        "id": "suisse-saint-moritz",
+        "query": "St. Moritz lake",
+        "must": [
+          "moritz"
+        ],
+        "alt": "Saint-Moritz et son lac, en Engadine."
+      },
+      {
+        "id": "suisse-oberalp",
+        "query": "Oberalp Pass train",
+        "must": [
+          "oberalp"
+        ],
+        "alt": "Le col de l'Oberalp, sur le parcours."
+      }
+    ],
+    "keywords": [
+      "h",
+      "heures",
+      "chf",
+      "francs",
+      "réservation",
+      "zermatt",
+      "saint-moritz",
+      "coire",
+      "viaduc",
+      "km"
+    ]
+  },
+  {
+    "slug": "tunisie-quand-partir",
+    "destination": "Tunisie",
+    "country": "tunisie",
+    "continent": "afrique",
+    "type": "quand-partir",
+    "question": "Quand partir en Tunisie : températures de la mer et du désert, meilleurs mois pour Tunis, Djerba, Hammamet et le Sahara, et mois à éviter à cause de la chaleur ?",
+    "travelMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "priority": 40,
+    "sources": [
+      {
+        "label": "Wikivoyage — Tunisie",
+        "url": "https://fr.wikivoyage.org/wiki/Tunisie"
+      },
+      {
+        "label": "Wikipédia — Tourisme en Tunisie",
+        "url": "https://fr.wikipedia.org/wiki/Tourisme_en_Tunisie"
+      }
+    ],
+    "photos": [
+      {
+        "id": "tunisie-sidi-bou-said",
+        "query": "Sidi Bou Said",
+        "must": [
+          "sidi bou"
+        ],
+        "alt": "Les maisons blanches et bleues de Sidi Bou Saïd."
+      },
+      {
+        "id": "tunisie-djerba",
+        "query": "Djerba Houmt Souk",
+        "must": [
+          "djerba",
+          "houmt"
+        ],
+        "alt": "Le souk de Houmt Souk, sur l'île de Djerba."
+      },
+      {
+        "id": "tunisie-el-jem",
+        "query": "Amphitheatre El Djem",
+        "must": [
+          "jem",
+          "djem"
+        ],
+        "alt": "L'amphithéâtre d'El Jem."
+      },
+      {
+        "id": "tunisie-douz",
+        "query": "Douz Sahara dunes",
+        "must": [
+          "douz"
+        ],
+        "alt": "Les dunes de Douz, aux portes du Sahara."
+      }
+    ],
+    "keywords": [
+      "°c",
+      "mm",
+      "mois",
+      "mer",
+      "djerba",
+      "tunis",
+      "hammamet",
+      "douz",
+      "chaleur",
+      "saison"
+    ]
+  },
+  {
+    "slug": "laos-itineraire-10-jours",
+    "destination": "Laos",
+    "country": "laos",
+    "continent": "asie",
+    "type": "itineraire",
+    "question": "Quel itinéraire de 10 jours au Laos : Vientiane, Vang Vieng, Luang Prabang et les chutes de Kuang Si, avec le train à grande vitesse, les durées et les prix ?",
+    "travelMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "priority": 42,
+    "sources": [
+      {
+        "label": "Wikivoyage — Laos",
+        "url": "https://fr.wikivoyage.org/wiki/Laos"
+      },
+      {
+        "label": "Wikipédia — Tourisme au Laos",
+        "url": "https://fr.wikipedia.org/wiki/Tourisme_au_Laos"
+      },
+      {
+        "label": "Seat61 — Train au Laos",
+        "url": "https://www.seat61.com/Laos.htm"
+      }
+    ],
+    "photos": [
+      {
+        "id": "laos-kuang-si",
+        "query": "Kuang Si Falls",
+        "must": [
+          "kuang"
+        ],
+        "alt": "Les chutes de Kuang Si, près de Luang Prabang."
+      },
+      {
+        "id": "laos-luang-prabang",
+        "query": "Luang Prabang Wat Xieng Thong",
+        "must": [
+          "luang prabang",
+          "xieng"
+        ],
+        "alt": "Le Wat Xieng Thong, à Luang Prabang."
+      },
+      {
+        "id": "laos-vang-vieng",
+        "query": "Vang Vieng karst Nam Song",
+        "must": [
+          "vang vieng"
+        ],
+        "alt": "Les pitons karstiques de Vang Vieng."
+      },
+      {
+        "id": "laos-pha-that-luang",
+        "query": "Pha That Luang Vientiane",
+        "must": [
+          "that luang",
+          "vientiane"
+        ],
+        "alt": "Le Pha That Luang, à Vientiane."
+      }
+    ],
+    "keywords": [
+      "km",
+      "heures",
+      "kip",
+      "train",
+      "vientiane",
+      "vang vieng",
+      "luang prabang",
+      "°c",
+      "euros"
+    ]
+  },
+  {
+    "slug": "equateur-galapagos-itineraire",
+    "destination": "Équateur",
+    "country": "equateur",
+    "continent": "amerique-du-sud",
+    "type": "itineraire",
+    "question": "Quel itinéraire de deux semaines en Équateur : Quito, Cotopaxi, Baños, puis les Galápagos (Santa Cruz, Isabela, San Cristóbal), avec les vols, la taxe du parc et les mois ?",
+    "travelMonths": [
+      12,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "priority": 36,
+    "sources": [
+      {
+        "label": "Wikivoyage — Équateur",
+        "url": "https://fr.wikivoyage.org/wiki/%C3%89quateur"
+      },
+      {
+        "label": "Ecuador Travel — site officiel du tourisme",
+        "url": "https://www.ecuador.travel/"
+      },
+      {
+        "label": "Galápagos — Parc national, site officiel",
+        "url": "https://www.galapagos.gob.ec/"
+      }
+    ],
+    "photos": [
+      {
+        "id": "equateur-quito",
+        "query": "Quito historic centre",
+        "must": [
+          "quito"
+        ],
+        "alt": "Le centre historique de Quito."
+      },
+      {
+        "id": "equateur-cotopaxi",
+        "query": "Cotopaxi volcano",
+        "must": [
+          "cotopaxi"
+        ],
+        "alt": "Le volcan Cotopaxi, au sud de Quito."
+      },
+      {
+        "id": "equateur-galapagos-tortue",
+        "query": "Galapagos giant tortoise",
+        "must": [
+          "galapagos",
+          "tortoise"
+        ],
+        "alt": "Une tortue géante des Galápagos."
+      },
+      {
+        "id": "equateur-banos",
+        "query": "Baños de Agua Santa Pailón del Diablo",
+        "must": [
+          "ba",
+          "pail"
+        ],
+        "alt": "La cascade du Pailón del Diablo, près de Baños."
+      }
+    ],
+    "keywords": [
+      "km",
+      "heures",
+      "dollars",
+      "galápagos",
+      "quito",
+      "cotopaxi",
+      "isabela",
+      "santa cruz",
+      "°c",
+      "vol"
+    ]
+  },
+  {
+    "slug": "hanoi-ou-dormir-quartiers",
+    "destination": "Hanoï",
+    "country": "vietnam",
+    "continent": "asie",
+    "type": "ou-dormir",
+    "question": "Où dormir à Hanoï : vieux quartier, quartier français, lac de l'Ouest ou Ba Dinh, avec les prix des chambres, le bruit, l'accès depuis l'aéroport et les trajets à pied ?",
+    "travelMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "priority": 55,
+    "sources": [
+      {
+        "label": "Wikivoyage — Hanoi",
+        "url": "https://fr.wikivoyage.org/wiki/Hanoi"
+      },
+      {
+        "label": "Vietnam Tourism — site officiel",
+        "url": "https://vietnam.travel/"
+      },
+      {
+        "label": "Seat61 — Train au Vietnam",
+        "url": "https://www.seat61.com/Vietnam.htm"
+      }
+    ],
+    "photos": [
+      {
+        "id": "hanoi-vieux-quartier",
+        "query": "Hanoi Old Quarter",
+        "must": [
+          "hanoi",
+          "old quarter"
+        ],
+        "alt": "Le vieux quartier de Hanoï."
+      },
+      {
+        "id": "hanoi-lac-hoan-kiem",
+        "query": "Hoan Kiem Lake Hanoi",
+        "must": [
+          "hoan kiem"
+        ],
+        "alt": "Le lac Hoan Kiem, au cœur de Hanoï."
+      },
+      {
+        "id": "hanoi-temple-litterature",
+        "query": "Temple of Literature Hanoi",
+        "must": [
+          "literature"
+        ],
+        "alt": "Le temple de la Littérature, à Hanoï."
+      },
+      {
+        "id": "hanoi-train-street",
+        "query": "Hanoi Train Street",
+        "must": [
+          "train"
+        ],
+        "alt": "La rue du train, à Hanoï."
+      }
+    ],
+    "keywords": [
+      "km",
+      "minutes",
+      "vnd",
+      "dong",
+      "vieux quartier",
+      "hoan kiem",
+      "ba dinh",
+      "tay ho",
       "°c",
       "euros"
     ]
