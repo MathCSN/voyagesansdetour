@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-tokyo-ou-dormir-quartiers-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à Tokyo : Shinjuku, Shibuya, Asakusa, Ginza ou Ueno, avec les tarifs des trains de l’aéroport",
+  "pinTitle": "Où dormir à Tokyo : le carrefour de Shibuya, à Tokyo",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/japon/tokyo-ou-dormir-quartiers/",
+  "articleSha256": "e128b81b124c297767740bffda0b3844686cc34af69d240805ace0e62ba4f661",
+  "imageSha256": "816b03561a85e8410e6035cf10c0e2ce37fa0e54eee9477fc6d9d7f4f7a740ab",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "tokyo-shibuya-croisement",
+    "author": "Jakub Hałun",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Tokyo,_20240822_0931_5358.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt_fr": "Le carrefour de Shibuya, à Tokyo."
+  }
+}

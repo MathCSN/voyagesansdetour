@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-tokyo-ou-dormir-quartiers",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à Tokyo : Shinjuku, Shibuya, Asakusa, Ginza ou Ueno, avec les tarifs des trains de l’aéroport",
+  "pinTitle": "Où dormir à Tokyo : quartier par quartier",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/japon/tokyo-ou-dormir-quartiers/",
+  "articleSha256": "e128b81b124c297767740bffda0b3844686cc34af69d240805ace0e62ba4f661",
+  "imageSha256": "85f45a14aabc9cb40d104ff919735739490a1699d1a57d98aceb25aac58fe661",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "tokyo-shinjuku-nuit",
+    "author": "Basile Morin",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt_fr": "Les enseignes lumineuses de Kabukichō, à Shinjuku, la nuit."
+  }
+}

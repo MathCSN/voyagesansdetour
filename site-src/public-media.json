@@ -3246,6 +3246,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-norvege-fjords-train",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 366643,
+          "sha256": "74032ed1374a889ebea4fca98973e59290084a0f148d1523b575aa869b638401"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 368,
+          "sha256": "e93b6ffbf9f6cb6a54ef4806659bde690b20685d9e12b3843ff74a6267cb30c8"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

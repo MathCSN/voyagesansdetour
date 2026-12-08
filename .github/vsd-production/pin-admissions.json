@@ -250,6 +250,15 @@
       "publicHtmlSha256": "d21c8a4eaf40c43096bed7dc2453e56c249a1d3e48b8e9fefc5ea46a20ce8cb8",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-norvege-fjords-train",
+      "admittedAt": "2026-12-08T17:16:57.640342+00:00",
+      "articleSha256": "8a0245b666243e555f211f6019e91f46ce8a62b709a05bec400906b127c5d35b",
+      "imageSha256": "74032ed1374a889ebea4fca98973e59290084a0f148d1523b575aa869b638401",
+      "publicHtmlSha256": "6db66067fe6fc986559c33a80a869b18416f254512ccf8b23d103911dc43423d",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

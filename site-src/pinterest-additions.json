@@ -214,6 +214,15 @@
           "mediaId": "pin-bangkok-ou-dormir-quartiers",
           "width": 1000,
           "height": 1500
+        },
+        {
+          "id": "pin-norvege-fjords-train",
+          "title": "Fjords de Norvège en train : itinéraire, prix et conseils",
+          "description": "Oslo–Bergen par la ligne de montagne, le petit train de Flåm et le bateau sur le Nærøyfjord : l’itinéraire en 3 jours, les durées, les tarifs et les dates de service relevés en décembre 2026. 📌 Enregistrez ce guide pour préparer votre voyage en Norvège. Photo : W. Bulach — CC BY-SA 4.0. Crédits : https://voyagesansdetour.fr/social-media/production/pin-norvege-fjords-train/credits.txt",
+          "linkPath": "/norvege/norvege-fjords-train/",
+          "mediaId": "pin-norvege-fjords-train",
+          "width": 1000,
+          "height": 1500
         }
       ]
     }
