@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-10",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/maroc/marrakech-3-jours/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Marrakech en 3 jours : médina, Majorelle, palais et une escapade, sans se faire plumer",
+      "retrievedAt": "2026-12-10T21:02:39Z",
+      "snapshot": {
+        "file": "auto/igc-marrakech-3-jours-2026-12-31/guide.txt",
+        "sha256": "7d3ef9b2a22454ec6a53060b17737e44383eb7d0c2d139944dc62c6cff6098bd"
+      }
+    }
+  }
+}

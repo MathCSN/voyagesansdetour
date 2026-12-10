@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "igc-marrakech-3-jours-2026-12-31",
+  "status": "rendered_not_published",
+  "fingerprint": "5f0e7437370e8ec35b22fa84656ed0dde86a7a02c7d3dd20ebd684659f6ab711",
+  "createdAt": "2026-12-10T21:05:13.942064Z",
+  "renderFinishedAt": "2026-12-10T21:05:15.885891Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "instagram",
+  "publishAt": "2026-12-31T08:00:00Z",
+  "reviewValidUntil": "2027-01-09T21:02:39Z",
+  "sourceCheckedOn": "2026-12-10",
+  "targetUrl": "https://voyagesansdetour.fr/maroc/marrakech-3-jours/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/maroc/marrakech-3-jours/"
+  ],
+  "photos": {
+    "marrakech-place-jemaa-el-fna": {
+      "licence": "CC BY 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg"
+    },
+    "marrakech-majorelle": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Viault",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_jardin_des_majorelle_16.JPG"
+    },
+    "marrakech-bahia": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Val Traveler",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahia_Palace_large_court.jpg"
+    },
+    "marrakech-souks-medina": {
+      "licence": "CC BY-SA 2.0",
+      "author": "Dan Lundberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Souks_Marrakesh.jpeg"
+    },
+    "marrakech-ouzoud-cascades": {
+      "licence": "CC BY 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ouzoud_Falls,_Morocco,_20250126_1354_7463.jpg"
+    },
+    "marrakech-koutoubia-bassin": {
+      "licence": "CC BY 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kutubiyya_Mosque,_Marrakesh,_Morocco,_20250124_1838_7030.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "fd789c8ba37edbdeedbbcd2cdbfb3c89fb44f7cc384906095a69aaa23f44e009",
+      "bytes": 208956
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "e19f886cf1510607f2ef607041e8aaf77ad1ce7485ba49141b9216b72c1cf664",
+      "bytes": 2572
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "de89303c8c6cfa8c695f9e336e5d73fa5279d515622f843608954589ca5bff45",
+      "bytes": 912
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "714f1c4d5f14e93104b0ac03f766e2ecc43a6addb2f9056f1c6d7d1cf212ae5b",
+      "bytes": 7493
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "c397ee032edee26a6fb3b39ae7cba001a9c88102bba9d084d8390a2fa3fee829",
+      "bytes": 250411
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "6c8d7c53b7c050144087a39ecc33ea9b708fead3c9d3dc191d632fbb13ca7347",
+      "bytes": 301010
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "15aa26e08c871ea373d26654d79ba5bb79b775ddde5bd6044d75d9d9dc0c269b",
+      "bytes": 328368
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "0ce4dfdf5db326c64d72f0ea59b49e4ec809be9056259be94b5c3bdf25db0637",
+      "bytes": 372742
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "c18fb5ea7e4f600b70ed904fd52f16251a9bc1474621220059feb1f4fbebc98a",
+      "bytes": 417086
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "1912634427c61694c04be0d215ded5223d4a6cd76deb740d456cbb49c82fc344",
+      "bytes": 362802
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 1.495,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

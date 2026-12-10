@@ -3273,6 +3273,137 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "fb-lisbonne-ou-porto-2026-12-31",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "dd4d76ec2a273290539ca8691456467f0b9cb8fa422f245c206717f4d0f6e613",
+          "bytes": 336568
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "2ad759f7c0f076febc6ae45e87044dc0b807392f5fd4b7edb55dc77798cc53cd",
+          "bytes": 278754
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "b1afc1652002f928bbd70affb6778f50f2917babe4044a5041b162272a973a8e",
+          "bytes": 268299
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "ac36f3e13f0cc6722a4a06f2c358435fff6be2bff943eab8b20865206f6e8eb6",
+          "bytes": 322025
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "a62832dfc0c3b897f3e45bc596c3c23cee41ac37b72ab0fd7302bd05c0b13938",
+          "bytes": 335637
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "cd417a6d28951235cc6db3e16ac19149110b7192d0b915e6969a4f270a47cc00",
+          "bytes": 323979
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "9f1591b9ffca0330196350ae7d9e9f86888da8799cfc25f7cfb04681ba56eb75",
+          "bytes": 2645
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "igc-marrakech-3-jours-2026-12-31",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "c397ee032edee26a6fb3b39ae7cba001a9c88102bba9d084d8390a2fa3fee829",
+          "bytes": 250411
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "6c8d7c53b7c050144087a39ecc33ea9b708fead3c9d3dc191d632fbb13ca7347",
+          "bytes": 301010
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "15aa26e08c871ea373d26654d79ba5bb79b775ddde5bd6044d75d9d9dc0c269b",
+          "bytes": 328368
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "0ce4dfdf5db326c64d72f0ea59b49e4ec809be9056259be94b5c3bdf25db0637",
+          "bytes": 372742
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "c18fb5ea7e4f600b70ed904fd52f16251a9bc1474621220059feb1f4fbebc98a",
+          "bytes": 417086
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "1912634427c61694c04be0d215ded5223d4a6cd76deb740d456cbb49c82fc344",
+          "bytes": 362802
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "e19f886cf1510607f2ef607041e8aaf77ad1ce7485ba49141b9216b72c1cf664",
+          "bytes": 2572
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-lisbonne-porto-train-c",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 320441,
+          "sha256": "0491f30837f3b934ddd7166f67db4e2d089157deee32a926d93b17112bee0d30"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 349,
+          "sha256": "a7da8b80600e99867f8b7b117ae1581bde6599031687896ff99119e2069b3862"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

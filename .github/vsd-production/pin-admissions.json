@@ -259,6 +259,15 @@
       "publicHtmlSha256": "6db66067fe6fc986559c33a80a869b18416f254512ccf8b23d103911dc43423d",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-lisbonne-porto-train-c",
+      "admittedAt": "2026-12-10T21:05:19.010400+00:00",
+      "articleSha256": "09b3076b98418a846b1df5edf8f5d3925e345b4af34db8e3d831e473454824f9",
+      "imageSha256": "0491f30837f3b934ddd7166f67db4e2d089157deee32a926d93b17112bee0d30",
+      "publicHtmlSha256": "9277d41411cdc0e41bcb95239abf32a3131e003b7c35e62655418ca5ed5d0db5",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

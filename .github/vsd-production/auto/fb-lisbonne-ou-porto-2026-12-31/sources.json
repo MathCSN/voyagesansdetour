@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-10",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/portugal/lisbonne-ou-porto/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Lisbonne ou Porto : laquelle choisir pour un premier séjour sans voiture ?",
+      "retrievedAt": "2026-12-10T21:02:39Z",
+      "snapshot": {
+        "file": "auto/fb-lisbonne-ou-porto-2026-12-31/guide.txt",
+        "sha256": "e2e361d5f6ec063454e02a92b75abd39cb3d4df690b7c824200eba1403b293fd"
+      }
+    }
+  }
+}

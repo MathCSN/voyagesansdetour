@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "fb-lisbonne-ou-porto-2026-12-31",
+  "status": "rendered_not_published",
+  "fingerprint": "5b017fdaf36394d3096178255e82c7556b44d5ba82665bb744486e0347014ca1",
+  "createdAt": "2026-12-10T21:05:11.889010Z",
+  "renderFinishedAt": "2026-12-10T21:05:13.796157Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "facebook",
+  "publishAt": "2026-12-31T17:00:00Z",
+  "reviewValidUntil": "2027-01-09T21:02:39Z",
+  "sourceCheckedOn": "2026-12-10",
+  "targetUrl": "https://voyagesansdetour.fr/portugal/lisbonne-ou-porto/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/portugal/lisbonne-ou-porto/"
+  ],
+  "photos": {
+    "lisbonne-miradouro": {
+      "licence": "CC BY-SA 3.0",
+      "author": "Filipe Rocha",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Miradouro_Nossa_Senhora_do_Monte_II.jpg"
+    },
+    "porto": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Daniel VILLAFRUELA",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Porto-Panorama_de_Ribeira-Rabelos-20120910.jpg"
+    },
+    "train-alfa-pendular": {
+      "licence": "CC0",
+      "author": "LuisFerreira4x4",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alfa_Pendular_New_Livery.jpg"
+    },
+    "porto-sao-bento": {
+      "licence": "CC BY-SA 3.0",
+      "author": "Diego Delso",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_tren_S%C3%A3o_Bento,_Oporto,_Portugal,_2012-05-09,_DD_07.JPG"
+    },
+    "lisbonne-tram28-rue": {
+      "licence": "CC BY 2.0",
+      "author": "Shadowgate from Novara, ITALY",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tram_28_(34791358090).jpg"
+    },
+    "lisbonne": {
+      "licence": "CC BY-SA 4.0",
+      "author": "SIryn",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:City_view_of_Lisbon_with_Castelo_de_S%C3%A3o_Jorge.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "41320c6f6dd7e96efab0f69ad4e300f55bb7a426ff75c020fcbc1bcb8df06a93",
+      "bytes": 200752
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "9f1591b9ffca0330196350ae7d9e9f86888da8799cfc25f7cfb04681ba56eb75",
+      "bytes": 2645
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "f733c83f1c00afaa21a059672ce21838a104d72502db28df1fcb12cea4a0d1c1",
+      "bytes": 716
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "d87e7708edfc2c0b1ddfe339b1dad8a4023f42dffdc6fee65422fa4678066028",
+      "bytes": 6786
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "dd4d76ec2a273290539ca8691456467f0b9cb8fa422f245c206717f4d0f6e613",
+      "bytes": 336568
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "2ad759f7c0f076febc6ae45e87044dc0b807392f5fd4b7edb55dc77798cc53cd",
+      "bytes": 278754
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "b1afc1652002f928bbd70affb6778f50f2917babe4044a5041b162272a973a8e",
+      "bytes": 268299
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "ac36f3e13f0cc6722a4a06f2c358435fff6be2bff943eab8b20865206f6e8eb6",
+      "bytes": 322025
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "a62832dfc0c3b897f3e45bc596c3c23cee41ac37b72ab0fd7302bd05c0b13938",
+      "bytes": 335637
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "cd417a6d28951235cc6db3e16ac19149110b7192d0b915e6969a4f270a47cc00",
+      "bytes": 323979
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 1.455,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

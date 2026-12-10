@@ -756,6 +756,24 @@
       "itemIds": [
         "vsd-production:facebook:fb-vietnam-itineraire-15-jours-2026-12-17-2:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-lisbonne-ou-porto-2026-12-31-v1.json",
+      "fileSha256": "5fd3406b2870f8c47a10aefa6a40b8dd6543c722d694541e65acf5e9cdbcdc1b",
+      "batchId": "fb-lisbonne-ou-porto-2026-12-31-v1",
+      "batchSha256": "65ed39766e9fcfd8933e58750667abeeba006257bbf325846ec4e15add29070c",
+      "itemIds": [
+        "vsd-production:facebook:fb-lisbonne-ou-porto-2026-12-31:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/igc-marrakech-3-jours-2026-12-31-v1.json",
+      "fileSha256": "4fc9b6dae85127f3996fb729d21cbb73d158e9cb7950de231fc9348757f657f1",
+      "batchId": "igc-marrakech-3-jours-2026-12-31-v1",
+      "batchSha256": "1c8f36715a059542cf3d6b5719f8964e9f4f0ad784605ce834c46e54489659f5",
+      "itemIds": [
+        "vsd-production:instagram:igc-marrakech-3-jours-2026-12-31:photo-v1"
+      ]
     }
   ],
   "retirements": [

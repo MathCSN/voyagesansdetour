@@ -348,6 +348,18 @@
       "notBefore": "2026-12-07T17:15:22Z",
       "file": "scenarios/fb-vietnam-itineraire-15-jours-2026-12-17-2.json",
       "sha256": "af390a67cb58273386cd9b2a785a78cc7610a66c9ca6e9258f338351dd0b8c9c"
+    },
+    {
+      "contentId": "fb-lisbonne-ou-porto-2026-12-31",
+      "notBefore": "2026-12-10T21:02:39Z",
+      "file": "scenarios/fb-lisbonne-ou-porto-2026-12-31.json",
+      "sha256": "d87e7708edfc2c0b1ddfe339b1dad8a4023f42dffdc6fee65422fa4678066028"
+    },
+    {
+      "contentId": "igc-marrakech-3-jours-2026-12-31",
+      "notBefore": "2026-12-10T21:02:39Z",
+      "file": "scenarios/igc-marrakech-3-jours-2026-12-31.json",
+      "sha256": "714f1c4d5f14e93104b0ac03f766e2ecc43a6addb2f9056f1c6d7d1cf212ae5b"
     }
   ]
 }
