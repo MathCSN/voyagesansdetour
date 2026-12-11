@@ -3404,6 +3404,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-sri-lanka-itineraire-2-semaines",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 681470,
+          "sha256": "7ca496636b94e968383b0d6ab0f72cdcebaf084ae4a1a37dc6c82701b8fdcb15"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 346,
+          "sha256": "761c34d20a18730569d84b04350a110545c7d6bd1ad7a25dada6621e308e5e8c"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }
