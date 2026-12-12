@@ -1481,6 +1481,66 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "La gare de Tokyo, côté Marunouchi.",
       "credit_fr": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "bali-rizieres-tegallalang",
+      "file": "photos/bali-rizieres-tegallalang.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+      "author": "© Vyacheslav Argenberg / https://www.vascoplanet.com/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_fr": "Les rizières en terrasses de Tegallalang, près d’Ubud.",
+      "credit_fr": "© Vyacheslav Argenberg / https://www.vascoplanet.com/ / Wikimedia Commons — CC BY 4.0."
+    },
+    {
+      "id": "bali-uluwatu",
+      "file": "photos/bali-uluwatu.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg",
+      "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Le temple d’Uluwatu au bord des falaises du sud de Bali.",
+      "credit_fr": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "bali-ulun-danu",
+      "file": "photos/bali-ulun-danu.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg",
+      "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Le temple Ulun Danu Beratan sur son lac.",
+      "credit_fr": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "bali-nusa-penida-kelingking",
+      "file": "photos/bali-nusa-penida-kelingking.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(T-Rex_Bay)_of_Nusa_Penida,_Bali_(2025)_-_img_08.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_fr": "La plage de Kelingking, sur l’île de Nusa Penida.",
+      "credit_fr": "Chainwit. / Wikimedia Commons — CC BY 4.0."
+    },
+    {
+      "id": "bali-mont-batur",
+      "file": "photos/bali-mont-batur.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Mt_Batur,_Bali.jpg",
+      "author": "Olderthangoogle",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Le volcan Batur et son lac, vus depuis la crête, dans le nord-est de Bali.",
+      "credit_fr": "Olderthangoogle / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }

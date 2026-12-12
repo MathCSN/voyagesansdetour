@@ -442,6 +442,20 @@
           "slug": "japon-budget-2-semaines"
         }
       ]
+    },
+    "bali-quand-partir": {
+      "title": "Quand partir à Bali : pluie et soleil mois par mois",
+      "description": "Août ne reçoit que 16 mm de pluie à Bali, janvier 388 mm : le bon mois selon la pluie, la chaleur et le soleil, relevés 1991-2020.",
+      "faq": [
+        {
+          "question": "Quel est le meilleur mois pour partir à Bali ?",
+          "answer": "Août : 16 mm de pluie en moyenne, 1,9 jour de pluie et 277 h de soleil, le mois le plus sec. Octobre est le plus ensoleillé, avec 281 h et 4,8 jours de pluie."
+        },
+        {
+          "question": "Quand est la saison des pluies à Bali ?",
+          "answer": "De décembre à mars : 1 200 mm sur les quatre mois, soit 69 % de la pluie de l’année, avec un pic en janvier (388 mm, 18,8 jours de pluie)."
+        }
+      ]
     }
   }
 }

@@ -36,6 +36,12 @@
       "path": null,
       "place": "Atlantique"
     },
+    "bali|indonesie": {
+      "checkedOn": "2026-12-12",
+      "country": "Indonésie",
+      "path": "bali-l347",
+      "place": "Bali"
+    },
     "bangkok|thailande": {
       "checkedOn": "2026-10-24",
       "country": "Thaïlande",
@@ -175,7 +181,7 @@
       "place": "Japon"
     },
     "koh-samui|thailande": {
-      "checkedOn": "2026-11-12",
+      "checkedOn": "2026-12-12",
       "country": "Thaïlande",
       "path": null,
       "place": "Koh Samui"
@@ -277,7 +283,7 @@
       "place": "Noël"
     },
     "nord|thailande": {
-      "checkedOn": "2026-11-12",
+      "checkedOn": "2026-12-12",
       "country": "Thaïlande",
       "path": null,
       "place": "Nord"
@@ -343,7 +349,7 @@
       "place": "Rockefeller Center"
     },
     "rockettes|etats-unis": {
-      "checkedOn": "2026-11-12",
+      "checkedOn": "2026-12-12",
       "country": "États-Unis",
       "path": null,
       "place": "Rockettes"
