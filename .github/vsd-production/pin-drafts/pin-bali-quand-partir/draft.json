@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-bali-quand-partir",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+  "pinTitle": "Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+  "articleSha256": "c1b0772f841ba986e2bd84e61f21294275f2a4499187845bb6306522f33d27aa",
+  "imageSha256": "c4d758b59a7a517a318585a51c5f12636b15515a132a4a9c52253afc9b67c645",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "bali-rizieres-tegallalang",
+    "author": "© Vyacheslav Argenberg / https://www.vascoplanet.com/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt_fr": "Les rizières en terrasses de Tegallalang, près d’Ubud."
+  }
+}

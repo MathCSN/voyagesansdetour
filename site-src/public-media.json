@@ -3431,6 +3431,37 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "ig-bali-quand-partir-2026-12-20",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "f0289715fd7e0ae8101f16af491ec2e82b847e6810765c72bfcd1981a59ea025",
+          "bytes": 7696089
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "e2cd979b7845e5a763c33adcbdd0a2e4dcdb26cfc71574d0cf4b154cae29a29b",
+          "bytes": 636275
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "fd46bd156ae9b298d15160c5966d7ea44dd16e0e83583678016db3fad6f9997e",
+          "bytes": 3180
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
     }
   ]
 }

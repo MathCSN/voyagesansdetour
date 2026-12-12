@@ -360,6 +360,12 @@
       "notBefore": "2026-12-10T21:02:39Z",
       "file": "scenarios/igc-marrakech-3-jours-2026-12-31.json",
       "sha256": "714f1c4d5f14e93104b0ac03f766e2ecc43a6addb2f9056f1c6d7d1cf212ae5b"
+    },
+    {
+      "contentId": "ig-bali-quand-partir-2026-12-20",
+      "notBefore": "2026-12-12T20:54:03Z",
+      "file": "scenarios/ig-bali-quand-partir-2026-12-20.json",
+      "sha256": "cb27915c5246bee9e086656af6ee4e324946b0928ca085e5651022a4472b8971"
     }
   ]
 }

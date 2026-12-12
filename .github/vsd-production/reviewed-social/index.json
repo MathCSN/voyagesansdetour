@@ -774,6 +774,24 @@
       "itemIds": [
         "vsd-production:instagram:igc-marrakech-3-jours-2026-12-31:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-bali-quand-partir-2026-12-20-v1.json",
+      "fileSha256": "1f93bcefbcea5f956944a412c16c11f947663eb0ce8d292737fc9694f5705165",
+      "batchId": "ig-bali-quand-partir-2026-12-20-v1",
+      "batchSha256": "c4413e60e4ee39f097923ebcda14e852dbac651a1ffc7dc510283d12b061340f",
+      "itemIds": [
+        "vsd-production:instagram:ig-bali-quand-partir-2026-12-20:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-bali-quand-partir-2026-12-20-tiktok-v1.json",
+      "fileSha256": "3b07d575ba07e9b6a05b240159d2344c8c04c13803f3aa7dfd1df668e26c8f97",
+      "batchId": "ig-bali-quand-partir-2026-12-20-tiktok-v1",
+      "batchSha256": "648e453914624d039809619f9aae662c361b6f6f7cc06a9454a5c212d049ff9f",
+      "itemIds": [
+        "vsd-production:tiktok:ig-bali-quand-partir-2026-12-20:photo-v1"
+      ]
     }
   ],
   "retirements": [

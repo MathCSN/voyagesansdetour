@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "batchId": "ig-bali-quand-partir-2026-12-20-v1",
+  "items": [
+    {
+      "contentId": "vsd-production:instagram:ig-bali-quand-partir-2026-12-20:photo-v1",
+      "deduplicationKey": "vsd-production:instagram:ig-bali-quand-partir-2026-12-20:photo-v1",
+      "title": "Quand partir à Bali : les chiffres à connaître",
+      "dueAt": "2026-12-20T20:00:00Z",
+      "payload": {
+        "schemaVersion": 1,
+        "channel": "instagram",
+        "kind": "reel",
+        "text": "🤔 Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois\n\n📍 16 mm de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31\n📍 388 mm de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie\n📍 69 % de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)\n⏱️ 281 h de soleil en octobre, le mois le plus ensoleillé ; 186 h seulement en décembre\n📍 Juin à septembre : les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie\n\n📌 Enregistrez ce reel pour votre voyage. 🔗 Prix, horaires et détails : le guide complet est en lien dans la bio.\n\nPhotos libres (Wikimedia Commons) et musique de Kevin MacLeod (CC BY 4.0) — crédits : https://voyagesansdetour.fr/social-media/production/ig-bali-quand-partir-2026-12-20/credits.txt\n\n#Bali #Indonesie #VoyageIndonesie #IdeeVoyage #VoyageSansDetour\n",
+        "aiGenerated": false,
+        "assets": [
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/ig-bali-quand-partir-2026-12-20/reel.mp4",
+            "sha256": "f0289715fd7e0ae8101f16af491ec2e82b847e6810765c72bfcd1981a59ea025",
+            "mimeType": "video/mp4"
+          }
+        ]
+      },
+      "review": {
+        "schemaVersion": 1,
+        "contentId": "vsd-production:instagram:ig-bali-quand-partir-2026-12-20:photo-v1",
+        "approved": true,
+        "reviewedAt": "2026-12-12T20:56:22Z",
+        "validUntil": "2027-01-11T20:54:03Z",
+        "payloadRevision": "31ccc31528b81dfe62fdc4ef38d5459ade0f8a40171df920a91d7632642200bd",
+        "checks": {
+          "editorialApproved": true,
+          "rightsApproved": true,
+          "creditsPreserved": true,
+          "disclosurePreserved": true,
+          "formatRequirementsVerified": true,
+          "requiresPaidCall": false,
+          "sources": {
+            "status": "verified",
+            "observedAt": "2026-12-12T20:54:03Z",
+            "validUntil": "2027-01-11T20:54:03Z"
+          },
+          "syntheticPerson": false,
+          "providerSyntheticSettingVerified": false
+        },
+        "media": {
+          "url": "https://voyagesansdetour.fr/social-media/production/ig-bali-quand-partir-2026-12-20/reel.mp4",
+          "mimeType": "video/mp4",
+          "sha256": "f0289715fd7e0ae8101f16af491ec2e82b847e6810765c72bfcd1981a59ea025",
+          "required": true,
+          "status": "verified",
+          "observedAt": "2026-12-12T20:56:22Z",
+          "validUntil": "2027-01-11T20:54:03Z"
+        },
+        "destination": {
+          "url": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+          "status": "verified",
+          "observedAt": "2026-12-12T20:56:22Z",
+          "validUntil": "2027-01-11T20:54:03Z"
+        },
+        "monetization": {
+          "containsAffiliateLinks": false,
+          "partnerApproved": false,
+          "linksVerified": false,
+          "disclosurePreserved": false
+        },
+        "formatCapability": {
+          "status": "verified",
+          "observedAt": "2026-12-12T20:56:22Z",
+          "validUntil": "2027-01-11T20:54:03Z",
+          "automaticPublishing": true,
+          "verificationMethod": "official_documentation",
+          "sourceUrls": [
+            "https://support.buffer.com/en-us/articles/sharing-videos-through-buffer-LOe2p2rnAI",
+            "https://developers.buffer.com/types/InstagramPostMetadataInput.html",
+            "https://developers.buffer.com/guides/posts-and-scheduling.html"
+          ]
+        },
+        "evidence": {
+          "status": "rendered_local_bytes_verified_public_deploy_pending",
+          "format": "photo_reel",
+          "rendererContractVersion": 4,
+          "receiptSha256": "7263e306b3ee1883edbc1e2c77179e01b9d1a1e48798afbb42374c3d1b8bc2b0",
+          "scenarioFingerprint": "84073b10e8d02ec11c890ffd9ca2b825c45be0228eb3494b08574b7ab0a15c00",
+          "sourceCheckedOn": "2026-12-12",
+          "sourceUrls": [
+            "https://voyagesansdetour.fr/indonesie/bali-quand-partir/"
+          ],
+          "creditsUrl": "https://voyagesansdetour.fr/social-media/production/ig-bali-quand-partir-2026-12-20/credits.txt",
+          "voice": null,
+          "music": "Almost Bliss",
+          "note": "Les octets publics sont à contrôler après déploiement avec social_stock.py --verify-public. Un créneau prévu n'est pas une réservation Buffer."
+        }
+      }
+    }
+  ]
+}

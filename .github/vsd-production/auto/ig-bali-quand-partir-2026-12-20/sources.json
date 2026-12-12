@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-12",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+      "retrievedAt": "2026-12-12T20:54:03Z",
+      "snapshot": {
+        "file": "auto/ig-bali-quand-partir-2026-12-20/guide.txt",
+        "sha256": "adca820cc8a4edce9e95129ea30e637cbfc78c8d0d841177f3fc066048425fc7"
+      }
+    }
+  }
+}

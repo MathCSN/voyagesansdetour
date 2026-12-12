@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-bali-quand-partir-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+  "pinTitle": "Quand partir à Bali : le temple Ulun Danu Beratan sur son lac",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+  "articleSha256": "c1b0772f841ba986e2bd84e61f21294275f2a4499187845bb6306522f33d27aa",
+  "imageSha256": "680bc17a1c84117266e44c9bb4248818b651e00eebf9a5d9b7346c37461ede4d",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "bali-ulun-danu",
+    "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt_fr": "Le temple Ulun Danu Beratan sur son lac."
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 3,
+  "id": "ig-bali-quand-partir-2026-12-20",
+  "kind": "reel",
+  "channel": "instagram",
+  "format": "liste",
+  "destination": "Bali",
+  "title": "Quand partir à Bali : les chiffres à connaître",
+  "targetUrl": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+  "publishAt": "2026-12-20T20:00:00Z",
+  "review": {
+    "status": "reviewed_for_render",
+    "checkedAt": "2026-12-12T20:54:03Z",
+    "validUntil": "2027-01-11T20:54:03Z",
+    "method": "Généré automatiquement (auto_social.py) depuis la page publiée du guide relevée le 12/12/2026 : chaque chiffre, étape ou ligne de tableau est cité mot pour mot ; photos et vidéos réelles sous licence libre, aucune image ni vidéo générée par IA ; garde-fous de production.py passés avant la mise en file."
+  },
+  "sources": {
+    "file": "auto/ig-bali-quand-partir-2026-12-20/sources.json",
+    "sha256": "8416569ba98d6f9f7f55d24eb187a87d87792b0b9a578a855baeec043ee5d2c4"
+  },
+  "photos": {
+    "file": "auto/ig-bali-quand-partir-2026-12-20/photos.json",
+    "sha256": "91f14b7520f61e4fd824dcde8e5fa5cb9d10325f617a5dbd34bd0a19caffcc47"
+  },
+  "caption": {
+    "hook": "🤔 Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+    "lines": [
+      "📍 16 mm de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31",
+      "📍 388 mm de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie",
+      "📍 69 % de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)",
+      "⏱️ 281 h de soleil en octobre, le mois le plus ensoleillé ; 186 h seulement en décembre",
+      "📍 Juin à septembre : les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie"
+    ],
+    "cta": "📌 Enregistrez ce reel pour votre voyage. 🔗 Prix, horaires et détails : le guide complet est en lien dans la bio.",
+    "hashtags": [
+      "#Bali",
+      "#Indonesie",
+      "#VoyageIndonesie",
+      "#IdeeVoyage",
+      "#VoyageSansDetour"
+    ]
+  },
+  "scenes": [
+    {
+      "photo": "bali-rizieres-tegallalang",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "hook",
+      "kicker": "Indonésie · Bali",
+      "headline": [
+        "Quand partir",
+        "à Bali",
+        "*4 chiffres à connaître*"
+      ],
+      "seconds": 2.2,
+      "detail": "Saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "Les rizières en terrasses de Tegallalang, près d’Ubud."
+    },
+    {
+      "photo": "bali-ulun-danu",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Bali",
+      "headline": [
+        "*16 mm*"
+      ],
+      "seconds": 3.0,
+      "detail": "de pluie en août, le mois le plus sec",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "16 mm de pluie en août, le mois le plus sec"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "badge": "1/4",
+      "alt": "Le temple Ulun Danu Beratan sur son lac."
+    },
+    {
+      "photo": "bali-nusa-penida-kelingking",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Bali",
+      "headline": [
+        "*388 mm*"
+      ],
+      "seconds": 3.3,
+      "detail": "de pluie en janvier, le mois le plus arrosé",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "388 mm de pluie en janvier, le mois le plus arrosé"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "badge": "2/4",
+      "alt": "La plage de Kelingking, sur l’île de Nusa Penida."
+    },
+    {
+      "photo": "bali-mont-batur",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Bali",
+      "headline": [
+        "*69 %*"
+      ],
+      "seconds": 3.5,
+      "detail": "de la pluie de l’année tombe de décembre à mars",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "69 % de la pluie de l’année tombe de décembre à mars"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "badge": "3/4",
+      "alt": "Le volcan Batur et son lac, vus depuis la crête, dans le nord-est de Bali."
+    },
+    {
+      "photo": "bali-f5eb204c",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Bali",
+      "headline": [
+        "*281 h*"
+      ],
+      "seconds": 3.5,
+      "detail": "de soleil en octobre, le mois le plus ensoleillé",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "281 h de soleil en octobre, le mois le plus ensoleillé"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "badge": "4/4",
+      "alt": "Bali (Indonésie)."
+    },
+    {
+      "photo": "bali-uluwatu",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "cta",
+      "kicker": "Le guide complet",
+      "headline": [
+        "Quand partir",
+        "à Bali"
+      ],
+      "seconds": 2.4,
+      "note": "Enregistrez cette vidéo pour votre voyage",
+      "button": "voyagesansdetour.fr",
+      "alt": "Le temple d’Uluwatu au bord des falaises du sud de Bali."
+    }
+  ],
+  "musicStart": 0,
+  "assets": {
+    "regular": {
+      "file": "assets/dmsans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+    },
+    "bold": {
+      "file": "assets/dmsans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+    },
+    "serif": {
+      "file": "assets/playfair.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/playfairdisplay-OFL.txt",
+        "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+      },
+      "sha256": "adefc53e7b3d483f1fa5e85edd82b7689ca79db25a1f6786bd7949cdcfeec601"
+    },
+    "fallbackRegular": {
+      "file": "assets/notosans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823"
+    },
+    "fallbackBold": {
+      "file": "assets/notosans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913"
+    },
+    "music": {
+      "file": "assets/almost-bliss.mp3",
+      "sha256": "731e191cef927e43d352bd099ac63cd6ea54a6a84deec3cba77fb59e6903754c",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commercialUseAllowed": true,
+      "title": "Almost Bliss",
+      "author": "Kevin MacLeod",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900015",
+      "provenance": {
+        "file": "evidence/almost-bliss-provenance.json",
+        "sha256": "2d2303c1a70fed68560808853466c997870cd8156737d96ca287a4332a5cd04d"
+      }
+    }
+  }
+}
