@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "fb-bali-quand-partir-2027-01-03",
+  "status": "rendered_not_published",
+  "fingerprint": "9495fdc8be8266f6fa8fad0c83bef6402d14ba33b1536eb63b98fb93b450f13f",
+  "createdAt": "2026-12-13T20:05:34.961824Z",
+  "renderFinishedAt": "2026-12-13T20:05:36.948249Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "facebook",
+  "publishAt": "2027-01-03T17:00:00Z",
+  "reviewValidUntil": "2027-01-12T20:04:24Z",
+  "sourceCheckedOn": "2026-12-13",
+  "targetUrl": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/indonesie/bali-quand-partir/"
+  ],
+  "photos": {
+    "bali-rizieres-tegallalang": {
+      "licence": "CC BY 4.0",
+      "author": "© Vyacheslav Argenberg / https://www.vascoplanet.com/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rice_terraces,_Bali.jpg"
+    },
+    "bali-uluwatu": {
+      "licence": "CC BY-SA 3.0",
+      "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg"
+    },
+    "bali-nusa-penida-kelingking": {
+      "licence": "CC BY 4.0",
+      "author": "Chainwit.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(T-Rex_Bay)_of_Nusa_Penida,_Bali_(2025)_-_img_08.jpg"
+    },
+    "bali-mont-batur": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Olderthangoogle",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Mt_Batur,_Bali.jpg"
+    },
+    "bali-f5eb204c": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset,_Kuta,_Bali,_Indonesia,_20220825_1755_0879.jpg"
+    },
+    "bali-ulun-danu": {
+      "licence": "CC BY-SA 3.0",
+      "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "e43320f3f601c00808f0ea55c6b162ff1e1699f55f94ad5b9df53dad68eaa5e0",
+      "bytes": 173899
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "a0cacd37ec65980c1e838286f4c21009fb9bc4371dc16ae65b8d518be87fa470",
+      "bytes": 2803
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "22b7d0f307d56a15c070a70c98da92617cfff6852c09087e3e8b9b42c563cbdd",
+      "bytes": 818
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "b8afd3162e322d037294813db8227bc22a5ec5b4a74f2a7d153bfc3816be697e",
+      "bytes": 6882
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "64d3f267ec1b5684b09c54181f6289706ffc2241a5f6a03420237aa14f084d34",
+      "bytes": 430990
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "89ee4281f71804e9721b97deaee3e8f7283d614000b6ec993dbd0127ba58c6ed",
+      "bytes": 363669
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "db80a7a5820247abb17667edf3816708f1ef5b62418a3c7f5c7576b54042e26f",
+      "bytes": 281609
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "ae1c3cbd15d575b810f7a21c839027f3e6cbf24932c9263e7167bb48f1cb347b",
+      "bytes": 162155
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "07b8b88d92725493a2ab9c4fa39de520826e1b6ee7d17bc897375755122f9c71",
+      "bytes": 263378
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "f50df2b7c6d6a758964dd26bbe6089bb04eb40c1756a33d685e6cced07cfd7b3",
+      "bytes": 278768
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 1.512,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

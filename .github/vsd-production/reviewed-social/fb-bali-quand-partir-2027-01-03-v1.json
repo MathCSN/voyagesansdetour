@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batchId": "fb-bali-quand-partir-2027-01-03-v1",
+  "items": [
+    {
+      "contentId": "vsd-production:facebook:fb-bali-quand-partir-2027-01-03:photo-v1",
+      "deduplicationKey": "vsd-production:facebook:fb-bali-quand-partir-2027-01-03:photo-v1",
+      "title": "Quand partir à Bali : 4 repères",
+      "dueAt": "2027-01-03T17:00:00Z",
+      "payload": {
+        "schemaVersion": 1,
+        "channel": "facebook",
+        "kind": "photos",
+        "text": "🤔 Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois\n\n📍 Juin à septembre : les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie\n📍 16 mm de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31\n📍 388 mm de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie\n📍 69 % de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)\n\n🔗 La meilleure période pour partir, et pourquoi, dans le guide complet :\nhttps://voyagesansdetour.fr/indonesie/bali-quand-partir/\n\nPhotos libres (Wikimedia Commons) — crédits : https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/credits.txt\n\n#Bali #Indonesie #VoyageIndonesie #IdeeVoyage #VoyageSansDetour\n",
+        "aiGenerated": false,
+        "assets": [
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-01.jpg",
+            "sha256": "64d3f267ec1b5684b09c54181f6289706ffc2241a5f6a03420237aa14f084d34",
+            "mimeType": "image/jpeg",
+            "altText": "Les rizières en terrasses de Tegallalang, près d’Ubud."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-02.jpg",
+            "sha256": "89ee4281f71804e9721b97deaee3e8f7283d614000b6ec993dbd0127ba58c6ed",
+            "mimeType": "image/jpeg",
+            "altText": "Le temple d’Uluwatu au bord des falaises du sud de Bali."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-03.jpg",
+            "sha256": "db80a7a5820247abb17667edf3816708f1ef5b62418a3c7f5c7576b54042e26f",
+            "mimeType": "image/jpeg",
+            "altText": "La plage de Kelingking, sur l’île de Nusa Penida."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-04.jpg",
+            "sha256": "ae1c3cbd15d575b810f7a21c839027f3e6cbf24932c9263e7167bb48f1cb347b",
+            "mimeType": "image/jpeg",
+            "altText": "Le volcan Batur et son lac, vus depuis la crête, dans le nord-est de Bali."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-05.jpg",
+            "sha256": "07b8b88d92725493a2ab9c4fa39de520826e1b6ee7d17bc897375755122f9c71",
+            "mimeType": "image/jpeg",
+            "altText": "Bali (Indonésie)."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-06.jpg",
+            "sha256": "f50df2b7c6d6a758964dd26bbe6089bb04eb40c1756a33d685e6cced07cfd7b3",
+            "mimeType": "image/jpeg",
+            "altText": "Le temple Ulun Danu Beratan sur son lac."
+          }
+        ]
+      },
+      "review": {
+        "schemaVersion": 1,
+        "contentId": "vsd-production:facebook:fb-bali-quand-partir-2027-01-03:photo-v1",
+        "approved": true,
+        "reviewedAt": "2026-12-13T20:05:39Z",
+        "validUntil": "2027-01-12T20:04:24Z",
+        "payloadRevision": "3dd3181733242f33d5ebd98971deedd1ddaa94e071db3c2bb6051997c07c79dd",
+        "checks": {
+          "editorialApproved": true,
+          "rightsApproved": true,
+          "creditsPreserved": true,
+          "disclosurePreserved": true,
+          "formatRequirementsVerified": true,
+          "requiresPaidCall": false,
+          "sources": {
+            "status": "verified",
+            "observedAt": "2026-12-13T20:04:24Z",
+            "validUntil": "2027-01-12T20:04:24Z"
+          },
+          "syntheticPerson": false,
+          "providerSyntheticSettingVerified": false
+        },
+        "media": {
+          "required": true,
+          "url": null,
+          "sha256": null,
+          "items": [
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-01.jpg",
+              "sha256": "64d3f267ec1b5684b09c54181f6289706ffc2241a5f6a03420237aa14f084d34",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-02.jpg",
+              "sha256": "89ee4281f71804e9721b97deaee3e8f7283d614000b6ec993dbd0127ba58c6ed",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-03.jpg",
+              "sha256": "db80a7a5820247abb17667edf3816708f1ef5b62418a3c7f5c7576b54042e26f",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-04.jpg",
+              "sha256": "ae1c3cbd15d575b810f7a21c839027f3e6cbf24932c9263e7167bb48f1cb347b",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-05.jpg",
+              "sha256": "07b8b88d92725493a2ab9c4fa39de520826e1b6ee7d17bc897375755122f9c71",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/scene-06.jpg",
+              "sha256": "f50df2b7c6d6a758964dd26bbe6089bb04eb40c1756a33d685e6cced07cfd7b3",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-13T20:05:39Z",
+              "validUntil": "2027-01-12T20:04:24Z"
+            }
+          ]
+        },
+        "destination": {
+          "url": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+          "status": "verified",
+          "observedAt": "2026-12-13T20:05:39Z",
+          "validUntil": "2027-01-12T20:04:24Z"
+        },
+        "monetization": {
+          "containsAffiliateLinks": false,
+          "partnerApproved": false,
+          "linksVerified": false,
+          "disclosurePreserved": false
+        },
+        "formatCapability": {
+          "status": "verified",
+          "observedAt": "2026-12-13T20:05:39Z",
+          "validUntil": "2027-01-12T20:04:24Z",
+          "automaticPublishing": true,
+          "verificationMethod": "official_documentation",
+          "sourceUrls": [
+            "https://support.buffer.com/en-us/articles/using-facebook-with-buffer-jY1AM9fz2G",
+            "https://developers.buffer.com/types/FacebookPostMetadataInput.html",
+            "https://developers.buffer.com/guides/posts-and-scheduling.html"
+          ]
+        },
+        "evidence": {
+          "status": "rendered_local_bytes_verified_public_deploy_pending",
+          "format": "photo_carousel",
+          "rendererContractVersion": 3,
+          "receiptSha256": "4d3df8c99389ce8f2754d8ccfa448f4870d50064c19c55f2dd3951c3171aadc8",
+          "scenarioFingerprint": "9495fdc8be8266f6fa8fad0c83bef6402d14ba33b1536eb63b98fb93b450f13f",
+          "sourceCheckedOn": "2026-12-13",
+          "sourceUrls": [
+            "https://voyagesansdetour.fr/indonesie/bali-quand-partir/"
+          ],
+          "creditsUrl": "https://voyagesansdetour.fr/social-media/production/fb-bali-quand-partir-2027-01-03/credits.txt",
+          "voice": null,
+          "music": null,
+          "note": "Les octets publics sont à contrôler après déploiement avec social_stock.py --verify-public. Un créneau prévu n'est pas une réservation Buffer."
+        }
+      }
+    }
+  ]
+}

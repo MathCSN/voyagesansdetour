@@ -366,6 +366,12 @@
       "notBefore": "2026-12-12T20:54:03Z",
       "file": "scenarios/ig-bali-quand-partir-2026-12-20.json",
       "sha256": "cb27915c5246bee9e086656af6ee4e324946b0928ca085e5651022a4472b8971"
+    },
+    {
+      "contentId": "fb-bali-quand-partir-2027-01-03",
+      "notBefore": "2026-12-13T20:04:24Z",
+      "file": "scenarios/fb-bali-quand-partir-2027-01-03.json",
+      "sha256": "b8afd3162e322d037294813db8227bc22a5ec5b4a74f2a7d153bfc3816be697e"
     }
   ]
 }

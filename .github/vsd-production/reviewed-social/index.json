@@ -792,6 +792,15 @@
       "itemIds": [
         "vsd-production:tiktok:ig-bali-quand-partir-2026-12-20:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-bali-quand-partir-2027-01-03-v1.json",
+      "fileSha256": "08e1fccb97f6eb1403cfd766d0fcf83da41560c00fd305df2fa6214e3e1e33c7",
+      "batchId": "fb-bali-quand-partir-2027-01-03-v1",
+      "batchSha256": "ace32c98ce958e456cf84dd13634d8b974f661f6bc55281b66a5098796362ae5",
+      "itemIds": [
+        "vsd-production:facebook:fb-bali-quand-partir-2027-01-03:photo-v1"
+      ]
     }
   ],
   "retirements": [

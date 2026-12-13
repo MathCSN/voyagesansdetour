@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 2,
+  "id": "fb-bali-quand-partir-2027-01-03",
+  "kind": "carousel",
+  "channel": "facebook",
+  "destination": "Bali",
+  "title": "Quand partir à Bali : 4 repères",
+  "targetUrl": "https://voyagesansdetour.fr/indonesie/bali-quand-partir/",
+  "publishAt": "2027-01-03T17:00:00Z",
+  "review": {
+    "status": "reviewed_for_render",
+    "checkedAt": "2026-12-13T20:04:24Z",
+    "validUntil": "2027-01-12T20:04:24Z",
+    "method": "Généré automatiquement (auto_social.py) depuis la page publiée du guide relevée le 13/12/2026 : chaque chiffre est cité mot pour mot ; photos réelles sous licence libre (Wikimedia Commons), aucune image générée par IA ; garde-fous de production.py passés avant la mise en file."
+  },
+  "sources": {
+    "file": "auto/fb-bali-quand-partir-2027-01-03/sources.json",
+    "sha256": "dd705dede4a86d2f4e9a157ce3a3b7e5ef144467e2f7163a476eec6fecbd2bf5"
+  },
+  "photos": {
+    "file": "auto/fb-bali-quand-partir-2027-01-03/photos.json",
+    "sha256": "91f14b7520f61e4fd824dcde8e5fa5cb9d10325f617a5dbd34bd0a19caffcc47"
+  },
+  "caption": {
+    "hook": "🤔 Quand partir à Bali : saison sèche de juin à septembre, mousson de décembre à mars, mois par mois",
+    "lines": [
+      "📍 Juin à septembre : les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie",
+      "📍 16 mm de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31",
+      "📍 388 mm de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie",
+      "📍 69 % de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)"
+    ],
+    "cta": "🔗 La meilleure période pour partir, et pourquoi, dans le guide complet :",
+    "hashtags": [
+      "#Bali",
+      "#Indonesie",
+      "#VoyageIndonesie",
+      "#IdeeVoyage",
+      "#VoyageSansDetour"
+    ]
+  },
+  "scenes": [
+    {
+      "photo": "bali-rizieres-tegallalang",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Indonésie · Bali",
+      "headline": [
+        "Quand partir à Bali",
+        "*4 repères* à connaître"
+      ],
+      "detail": "Bali est chaude toute l’année : ce sont les pluies qui font le bon mois.",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "Bali est chaude toute l’année : ce sont les pluies qui font le bon mois."
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "Les rizières en terrasses de Tegallalang, près d’Ubud."
+    },
+    {
+      "photo": "bali-uluwatu",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Bali",
+      "headline": [
+        "*Juin à septembre*"
+      ],
+      "detail": "les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "Juin à septembre les quatre mois les plus secs : 16 à 51 mm de pluie par mois et 2 à 5 jours de pluie"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "Le temple d’Uluwatu au bord des falaises du sud de Bali."
+    },
+    {
+      "photo": "bali-nusa-penida-kelingking",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Bali",
+      "headline": [
+        "*16 mm*"
+      ],
+      "detail": "de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "16 mm de pluie en août, le mois le plus sec, soit 1,9 jour de pluie sur 31"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "La plage de Kelingking, sur l’île de Nusa Penida."
+    },
+    {
+      "photo": "bali-mont-batur",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Bali",
+      "headline": [
+        "*388 mm*"
+      ],
+      "detail": "de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "388 mm de pluie en janvier, le mois le plus arrosé, soit 18,8 jours de pluie"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "Le volcan Batur et son lac, vus depuis la crête, dans le nord-est de Bali."
+    },
+    {
+      "photo": "bali-f5eb204c",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Bali",
+      "headline": [
+        "*69 %*"
+      ],
+      "detail": "de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "69 % de la pluie de l’année tombe de décembre à mars (1 200 mm sur 1 742 mm)"
+        }
+      ],
+      "tag": "Guide Bali · sources du 12/12/2026",
+      "alt": "Bali (Indonésie)."
+    },
+    {
+      "photo": "bali-ulun-danu",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "Le guide complet",
+      "headline": [
+        "Quand partir à Bali"
+      ],
+      "detail": "Le bon mois selon la pluie, la chaleur et le soleil, relevés 1991-2020.",
+      "alt": "Le temple Ulun Danu Beratan sur son lac.",
+      "cta": true
+    }
+  ],
+  "assets": {
+    "regular": {
+      "file": "assets/dmsans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+    },
+    "bold": {
+      "file": "assets/dmsans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+    },
+    "serif": {
+      "file": "assets/playfair.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/playfairdisplay-OFL.txt",
+        "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+      },
+      "sha256": "adefc53e7b3d483f1fa5e85edd82b7689ca79db25a1f6786bd7949cdcfeec601"
+    },
+    "fallbackRegular": {
+      "file": "assets/notosans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823"
+    },
+    "fallbackBold": {
+      "file": "assets/notosans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913"
+    }
+  }
+}

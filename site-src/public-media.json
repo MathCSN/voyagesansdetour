@@ -3462,6 +3462,58 @@
           "bytes": 4449
         }
       ]
+    },
+    {
+      "contentId": "fb-bali-quand-partir-2027-01-03",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "64d3f267ec1b5684b09c54181f6289706ffc2241a5f6a03420237aa14f084d34",
+          "bytes": 430990
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "89ee4281f71804e9721b97deaee3e8f7283d614000b6ec993dbd0127ba58c6ed",
+          "bytes": 363669
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "db80a7a5820247abb17667edf3816708f1ef5b62418a3c7f5c7576b54042e26f",
+          "bytes": 281609
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "ae1c3cbd15d575b810f7a21c839027f3e6cbf24932c9263e7167bb48f1cb347b",
+          "bytes": 162155
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "07b8b88d92725493a2ab9c4fa39de520826e1b6ee7d17bc897375755122f9c71",
+          "bytes": 263378
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "f50df2b7c6d6a758964dd26bbe6089bb04eb40c1756a33d685e6cced07cfd7b3",
+          "bytes": 278768
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "a0cacd37ec65980c1e838286f4c21009fb9bc4371dc16ae65b8d518be87fa470",
+          "bytes": 2803
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
     }
   ]
 }
