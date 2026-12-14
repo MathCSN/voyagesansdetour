@@ -277,6 +277,15 @@
       "publicHtmlSha256": "07806f4b84e0ae2a1215f4449420da44151fad77cac4a7c38c48d70a5e05db0b",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-bali-quand-partir",
+      "admittedAt": "2026-12-14T22:55:57.881470+00:00",
+      "articleSha256": "c1b0772f841ba986e2bd84e61f21294275f2a4499187845bb6306522f33d27aa",
+      "imageSha256": "c4d758b59a7a517a318585a51c5f12636b15515a132a4a9c52253afc9b67c645",
+      "publicHtmlSha256": "0ab76d79dcf400ec0e2ad2d6e75d60d42778b125ab279748dc727d14c619b2e0",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

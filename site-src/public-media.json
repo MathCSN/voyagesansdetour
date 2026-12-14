@@ -3514,6 +3514,33 @@
           "bytes": 4449
         }
       ]
+    },
+    {
+      "contentId": "pin-bali-quand-partir",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 570623,
+          "sha256": "c4d758b59a7a517a318585a51c5f12636b15515a132a4a9c52253afc9b67c645"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 367,
+          "sha256": "6e9c5cc69f6031bd1eb19875e423c2a5eb1810f2ae0ed8fff7361a4c5947c672"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }
