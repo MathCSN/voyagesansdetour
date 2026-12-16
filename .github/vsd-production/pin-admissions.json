@@ -286,6 +286,15 @@
       "publicHtmlSha256": "0ab76d79dcf400ec0e2ad2d6e75d60d42778b125ab279748dc727d14c619b2e0",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-portugal-sans-voiture-bagages-c",
+      "admittedAt": "2026-12-16T01:23:58.159288+00:00",
+      "articleSha256": "6fd171b1a79971374714684b7e1943a0bd242e317d0fba9ac3416aad9c94d311",
+      "imageSha256": "796f04f8c945664c85210ec814d8fd2f3060c12ecd0995f90b84c6ce64dc990d",
+      "publicHtmlSha256": "b62de7ceddabae64c6bc4d867835f9a18379171ff00b7c234e75b07e09a525d5",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

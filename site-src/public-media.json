@@ -3541,6 +3541,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-portugal-sans-voiture-bagages-c",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 535485,
+          "sha256": "796f04f8c945664c85210ec814d8fd2f3060c12ecd0995f90b84c6ce64dc990d"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 345,
+          "sha256": "a467a41c116a97863d013d2edda14c8a30d57eefbea3f9022159ff71638be4ac"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }
