@@ -3568,6 +3568,58 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "igc-vietnam-quand-partir-2027-01-07",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "f780544b4033bef3633bb8be581864bce3de75fb3e47f0b2235c233055a7aa3b",
+          "bytes": 356902
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "f632e5c26d2d593df1f753d2b0f3e8cf51e6f36f46fd3608c916c767d128fcaa",
+          "bytes": 485352
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "b3f37254b2119cf07bc8a9e67fc6d94db6235f6bd2161221dba447081bec90c6",
+          "bytes": 345949
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "916d32614dffddfb06ccbd569bc26b4fdcf7569a628f44db55da92ed2daec565",
+          "bytes": 368527
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "3d110753de5dc570b9ddfcb28f400ee594ea2dca773e09d8fae5f3ba233490a5",
+          "bytes": 289209
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "2b311b67bd024ee0b9ef3cc6c77dc9cbb32b941a6cb98bf32a7a9c1a1322ab2b",
+          "bytes": 436821
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "0d0ca8da00e003d0999c4d757764ba938fdb7540aba96c0a2ccca24cd6e0ea24",
+          "bytes": 2871
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
     }
   ]
 }

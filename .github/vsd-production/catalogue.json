@@ -372,6 +372,12 @@
       "notBefore": "2026-12-13T20:04:24Z",
       "file": "scenarios/fb-bali-quand-partir-2027-01-03.json",
       "sha256": "b8afd3162e322d037294813db8227bc22a5ec5b4a74f2a7d153bfc3816be697e"
+    },
+    {
+      "contentId": "igc-vietnam-quand-partir-2027-01-07",
+      "notBefore": "2026-12-17T11:48:45Z",
+      "file": "scenarios/igc-vietnam-quand-partir-2027-01-07.json",
+      "sha256": "02bcd007d104bb09ca88ddd8f91d8cb1d5584179e12ea76cfe9a27ab6b5642f8"
     }
   ]
 }

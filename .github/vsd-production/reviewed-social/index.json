@@ -801,6 +801,15 @@
       "itemIds": [
         "vsd-production:facebook:fb-bali-quand-partir-2027-01-03:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/igc-vietnam-quand-partir-2027-01-07-v1.json",
+      "fileSha256": "6c12a0369bbd456d84adfde28038e2c03611fdc625d97f7b7388bd6ef3b70f41",
+      "batchId": "igc-vietnam-quand-partir-2027-01-07-v1",
+      "batchSha256": "40f5fd823ff8f046f799d5dea2825e1bc0073c339d4c294befbb58d9f6486368",
+      "itemIds": [
+        "vsd-production:instagram:igc-vietnam-quand-partir-2027-01-07:photo-v1"
+      ]
     }
   ],
   "retirements": [

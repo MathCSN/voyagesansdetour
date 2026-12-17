@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "igc-vietnam-quand-partir-2027-01-07",
+  "status": "rendered_not_published",
+  "fingerprint": "0c66f2a4930630a5a9c0c0fc7e132053fb7480864f07fb12a7b9007b84ec8cab",
+  "createdAt": "2026-12-17T11:50:13.738606Z",
+  "renderFinishedAt": "2026-12-17T11:50:15.470359Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "instagram",
+  "publishAt": "2027-01-07T08:00:00Z",
+  "reviewValidUntil": "2027-01-16T11:48:45Z",
+  "sourceCheckedOn": "2026-12-17",
+  "targetUrl": "https://voyagesansdetour.fr/vietnam/vietnam-quand-partir/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/vietnam/vietnam-quand-partir/"
+  ],
+  "photos": {
+    "vietnam-halong": {
+      "licence": "CC BY-SA 2.0",
+      "author": "Romain Pontida",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Traditional_junk,_Halong_Bay,_Quang_Ninh,_Vietnam_-_V%E1%BB%8Bnh_H%E1%BA%A1_Long,_Qu%E1%BA%A3ng_Ninh,_Vi%E1%BB%87t_Nam_(10226220073).jpg"
+    },
+    "vietnam-ninh-binh": {
+      "licence": "CC BY 4.0",
+      "author": "Jakub Hałun",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex,_Ninh_Binh_Province,_Vietnam,_20240202_1456_5313.jpg"
+    },
+    "vietnam-hue-citadelle": {
+      "licence": "CC BY 4.0",
+      "author": "Supanut Arunoprayote",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg"
+    },
+    "vietnam-train-hanoi": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Newone",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Newone_-_Hanoi_train_street_with_coffee_01.jpg"
+    },
+    "vietnam-hoi-an": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Steffen Schmitz (Carschten)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Museum_of_Trade_Ceramics,_2020-01_CN-02.jpg"
+    },
+    "vietnam-rizieres-sapa": {
+      "licence": "CC0",
+      "author": "Eerin25",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Sapa,_Vietnam.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "e0ecb829871aac2049ee21140db947acbc79778c3707ca3c80c032dda7467bfd",
+      "bytes": 228937
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "0d0ca8da00e003d0999c4d757764ba938fdb7540aba96c0a2ccca24cd6e0ea24",
+      "bytes": 2871
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "3e2cef9173f322e027a8b067cf33e72226cb23e3f8d20e85b83d3899be2d745a",
+      "bytes": 838
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "02bcd007d104bb09ca88ddd8f91d8cb1d5584179e12ea76cfe9a27ab6b5642f8",
+      "bytes": 7287
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "f780544b4033bef3633bb8be581864bce3de75fb3e47f0b2235c233055a7aa3b",
+      "bytes": 356902
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "f632e5c26d2d593df1f753d2b0f3e8cf51e6f36f46fd3608c916c767d128fcaa",
+      "bytes": 485352
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "b3f37254b2119cf07bc8a9e67fc6d94db6235f6bd2161221dba447081bec90c6",
+      "bytes": 345949
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "916d32614dffddfb06ccbd569bc26b4fdcf7569a628f44db55da92ed2daec565",
+      "bytes": 368527
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "3d110753de5dc570b9ddfcb28f400ee594ea2dca773e09d8fae5f3ba233490a5",
+      "bytes": 289209
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "2b311b67bd024ee0b9ef3cc6c77dc9cbb32b941a6cb98bf32a7a9c1a1322ab2b",
+      "bytes": 436821
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 1.335,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

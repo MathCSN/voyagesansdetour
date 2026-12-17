@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-17",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/vietnam/vietnam-quand-partir/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Quand partir au Vietnam : le bon mois pour le Nord, le Centre et le Sud",
+      "retrievedAt": "2026-12-17T11:48:45Z",
+      "snapshot": {
+        "file": "auto/igc-vietnam-quand-partir-2027-01-07/guide.txt",
+        "sha256": "b41c86facdfaaefe43d5c3a4b2d069b5584ebe721180d9c3fc9dc1efb42a4ef1"
+      }
+    }
+  }
+}
