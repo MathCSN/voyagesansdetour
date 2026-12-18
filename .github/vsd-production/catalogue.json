@@ -378,6 +378,12 @@
       "notBefore": "2026-12-17T11:48:45Z",
       "file": "scenarios/igc-vietnam-quand-partir-2027-01-07.json",
       "sha256": "02bcd007d104bb09ca88ddd8f91d8cb1d5584179e12ea76cfe9a27ab6b5642f8"
+    },
+    {
+      "contentId": "fb-thailande-quand-partir-2027-01-07",
+      "notBefore": "2026-12-18T11:28:40Z",
+      "file": "scenarios/fb-thailande-quand-partir-2027-01-07.json",
+      "sha256": "7763e94342bb688eed3eac266179c2e4c57bc5f9e78819bc455d6b3f50eac611"
     }
   ]
 }

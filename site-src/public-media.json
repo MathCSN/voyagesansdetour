@@ -3620,6 +3620,85 @@
           "bytes": 4449
         }
       ]
+    },
+    {
+      "contentId": "fb-thailande-quand-partir-2027-01-07",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "55f62abeb16b0ba23ecf2d5acc8a567aa6d97dc934797e2a1569125affa85168",
+          "bytes": 207056
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "36ac97132a40a4b4fe6c8c1729fb0c9db9c39310a4af3f7af33b3735f5b07796",
+          "bytes": 211498
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "f9e24a4b75de0e932f41c73a93d3a617a86556358e7ac096c70be396e3f2a4f7",
+          "bytes": 434969
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "3e3c1a824191cfc2d8abcf0ba91dd386ec80c75af940f0186aa04d7363069b02",
+          "bytes": 165044
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "867ad7ed8651d3aced498d0fc8573df07df9e20b99f4160a3657f69d3762853e",
+          "bytes": 331794
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "e5e7113bb917fa98cc54e91533304e6d7db0e78b78ccacd454b4fc71c7bcb960",
+          "bytes": 327690
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "8025bd84f1a5d9d0ba44f1d9a4db1a078417b5221f10fe40009da0e83c07a790",
+          "bytes": 2661
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-thailande-itineraire-2-semaines",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 225107,
+          "sha256": "3358a26b0eb98992e4bd276bc276d84d56a37095395c01af2fd9cd39fa6e0b55"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 360,
+          "sha256": "f7739364c0465d546ca7a9f41d5b2be25717a50bc5c2d700c9233e1130532755"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

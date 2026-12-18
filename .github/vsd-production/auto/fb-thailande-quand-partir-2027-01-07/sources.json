@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-18",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/thailande/thailande-quand-partir/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Quand partir en Thaïlande : le bon mois pour Bangkok, le Nord, l’Andaman et Koh Samui",
+      "retrievedAt": "2026-12-18T11:28:40Z",
+      "snapshot": {
+        "file": "auto/fb-thailande-quand-partir-2027-01-07/guide.txt",
+        "sha256": "7dedb82033c9b2087d222d6a15112e891354da5522066c9222760e0f8fb538af"
+      }
+    }
+  }
+}

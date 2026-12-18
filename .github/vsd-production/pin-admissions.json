@@ -295,6 +295,15 @@
       "publicHtmlSha256": "b62de7ceddabae64c6bc4d867835f9a18379171ff00b7c234e75b07e09a525d5",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-thailande-itineraire-2-semaines",
+      "admittedAt": "2026-12-18T11:29:52.356605+00:00",
+      "articleSha256": "b9d47f78bd1cdb29b7214823827758ad4b69b2c50b1582149b10e491b098d9cf",
+      "imageSha256": "3358a26b0eb98992e4bd276bc276d84d56a37095395c01af2fd9cd39fa6e0b55",
+      "publicHtmlSha256": "f03c2989cbcc9ff3191cb8ac4c68691b758ab1d12697e6327b15f1972b145849",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

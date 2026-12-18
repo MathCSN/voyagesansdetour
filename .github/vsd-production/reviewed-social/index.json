@@ -810,6 +810,15 @@
       "itemIds": [
         "vsd-production:instagram:igc-vietnam-quand-partir-2027-01-07:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-thailande-quand-partir-2027-01-07-v1.json",
+      "fileSha256": "0622590fea67b3bffbc810f262032a6831a6275470c454fce13bdafeb1fab0a3",
+      "batchId": "fb-thailande-quand-partir-2027-01-07-v1",
+      "batchSha256": "f6f003f4db299612dc92bdd5378f58d25ae7f115ca7ba8a73b3ebeec6b9c1d9c",
+      "itemIds": [
+        "vsd-production:facebook:fb-thailande-quand-partir-2027-01-07:photo-v1"
+      ]
     }
   ],
   "retirements": [
