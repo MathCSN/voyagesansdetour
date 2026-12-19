@@ -5168,7 +5168,7 @@
       "laponie-budget-rovaniemi",
       "thailande-itineraire-2-semaines"
     ],
-    "sourcesCheckedOn": "2026-11-07",
+    "sourcesCheckedOn": "2026-12-19",
     "publishedOn": "2026-11-07",
     "updatedOn": "2026-11-07",
     "slug": "japon-budget-2-semaines",
@@ -5369,7 +5369,7 @@
       "vietnam-quand-partir",
       "marrakech-3-jours"
     ],
-    "sourcesCheckedOn": "2026-11-09",
+    "sourcesCheckedOn": "2026-12-19",
     "publishedOn": "2026-11-09",
     "updatedOn": "2026-11-09",
     "slug": "tenerife-quand-partir",
@@ -8311,6 +8311,312 @@
       {
         "label": "Seat61 — Voyager en Indonésie (ferry Ketapang–Gilimanuk, mise à jour du 17 juillet 2026)",
         "url": "https://www.seat61.com/Indonesia.htm"
+      }
+    ]
+  },
+  {
+    "related": [
+      "bali-quand-partir",
+      "thailande-quand-partir",
+      "zanzibar-quand-partir"
+    ],
+    "sourcesCheckedOn": "2026-12-19",
+    "publishedOn": "2026-12-19",
+    "updatedOn": "2026-12-19",
+    "slug": "maldives-quand-partir",
+    "title": "Quand partir aux Maldives : février, le mois le plus sec (38 mm), mois par mois",
+    "shortTitle": "Quand partir aux Maldives",
+    "destination": "Maldives",
+    "country": "maldives",
+    "continent": "asie",
+    "category": "Choisir",
+    "cover": "maldives-atoll",
+    "description": "Février ne reçoit que 38 mm de pluie à Malé, octobre 245 mm : le bon mois selon la pluie, le soleil et la chaleur, relevés 1991-2020, taxe et visa.",
+    "readMinutes": 6,
+    "summary": "Les Maldives sont chaudes toute l’année (30 à 32 °C) : la pluie fait le bon mois. De janvier à mars, l’Iruvai apporte le temps sec (février : 38 mm, 3 jours de pluie), de mai à novembre la mousson d’été arrose l’archipel (octobre : 245 mm).",
+    "keyFacts": [
+      {
+        "value": "Janvier à mars",
+        "label": "les trois mois les plus secs : 38 à 87 mm de pluie par mois et 3 à 6 jours de pluie"
+      },
+      {
+        "value": "38 mm",
+        "label": "de pluie en février, le mois le plus sec, soit 3,2 jours de pluie sur 28"
+      },
+      {
+        "value": "245 mm",
+        "label": "de pluie en octobre, le mois le plus arrosé, soit 15,2 jours de pluie"
+      },
+      {
+        "value": "288 h",
+        "label": "de soleil en mars, le mois le plus ensoleillé ; 204 h seulement en novembre"
+      },
+      {
+        "value": "12 $ ou 6 $",
+        "label": "de taxe verte par personne et par nuit : 12 $ en resort, hôtel ou bateau-safari, 6 $ en maison d’hôtes"
+      },
+      {
+        "value": "30 jours",
+        "label": "de visa gratuit à l’arrivée pour un séjour touristique, avec une déclaration IMUGA à remplir avant le vol"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : le temps sec de janvier à mars, la mousson de mai à novembre",
+        "paragraphs": [
+          "Aux Maldives, la température ne décide de rien : la maximale moyenne reste entre 30,4 °C (novembre, décembre) et 31,9 °C (avril), la minimale entre 25,5 et 27,1 °C. Ce qui change d’un mois à l’autre, c’est la pluie. Février reçoit 37,9 mm en 3,2 jours ; octobre, 245,4 mm en 15,2 jours. Sur l’année, la station de l’aéroport de Malé relève 1 983 mm et 133 jours de pluie.",
+          "Le temps sec arrive avec la mousson de nord-est, l’Iruvai, de janvier à mars. Ces trois mois versent 173 mm au total, soit 9 % de la pluie de l’année, avec 258 à 288 heures de soleil par mois. De mai à novembre, la mousson de sud-ouest, l’Hulhangu, apporte 12 à 15 jours de pluie par mois. Avril et décembre servent de transition."
+        ],
+        "table": {
+          "headers": [
+            "Période",
+            "Pluie par mois",
+            "Ce que ça donne"
+          ],
+          "rows": [
+            [
+              "Février et mars",
+              "38 et 49 mm, 3 et 4,5 jours de pluie",
+              "Les deux mois les plus secs : 264 et 288 h de soleil, mars est le plus ensoleillé"
+            ],
+            [
+              "Janvier",
+              "87 mm, 5,5 jours de pluie",
+              "Sec aussi, un peu plus d’averses ; 258 h de soleil"
+            ],
+            [
+              "Avril",
+              "127 mm, 8,5 jours de pluie",
+              "Transition : le mois le plus chaud (31,9 °C), 260 h de soleil"
+            ],
+            [
+              "Décembre",
+              "212 mm, 12 jours de pluie",
+              "Transition : le sec n’est pas encore installé, 215 h de soleil"
+            ],
+            [
+              "Mai à novembre",
+              "146 à 245 mm, 13 à 15 jours de pluie",
+              "Mousson d’été : 204 à 230 h de soleil, des averses presque un jour sur deux"
+            ]
+          ]
+        },
+        "tip": "Un seul mois à retenir : février. 38 mm de pluie, 3,2 jours de pluie et 264 h de soleil. Pour le plus de soleil, mars (288 h), à peine plus arrosé (49 mm)."
+      },
+      {
+        "id": "saison-seche",
+        "title": "Janvier à mars : l’Iruvai, le ciel dégagé sur le lagon",
+        "paragraphs": [
+          "Janvier garde 86,8 mm et 5,5 jours de pluie ; février tombe à 37,9 mm et 3,2 jours, mars à 48,6 mm et 4,5 jours. Le soleil brille 258 heures en janvier, 264 en février, 288 en mars. La chaleur grimpe doucement : 30,6 °C de maximale en janvier, 31,6 °C en mars, avec des nuits entre 26,0 et 26,8 °C.",
+          "C’est la fenêtre où l’on peut planifier une journée en mer sans plan B : 3 à 6 jours de pluie par mois seulement, contre 13 à 15 de mai à novembre. Au prix de l’hébergement s’ajoute la taxe verte : 12 $ par personne et par nuit en resort ou en hôtel, 6 $ en maison d’hôtes.",
+          "Le début de saison varie d’une année à l’autre. Le service météo des Maldives a annoncé le début de l’Iruvai le 2 janvier 2025, le plus tardif depuis qu’il tient ses relevés ; la saison sèche commence traditionnellement à la mi-décembre. Pour un séjour début janvier, gardez donc une marge de pluie."
+        ],
+        "image": "maldives-hydravion"
+      },
+      {
+        "id": "mousson",
+        "title": "Mai à novembre : l’Hulhangu, la mousson d’été",
+        "paragraphs": [
+          "La mousson de sud-ouest arrose l’archipel de la mi-mai à novembre, d’après la presse maldivienne (Maldives Independent, 11 février 2025). Mai reçoit 238,2 mm en 15 jours, juin 146,1 mm en 12,9 jours, juillet 198,1 mm, août 193,2 mm, septembre 213,7 mm. Octobre est le mois le plus arrosé : 245,4 mm en 15,2 jours, et novembre 235,6 mm.",
+          "La pluie reste chaude : la maximale tient entre 30,4 et 31,5 °C. Le soleil ne disparaît pas non plus : 208 à 230 heures par mois, avec juin le plus pauvre en pluie des mois de mousson (146 mm). Comptez des averses presque un jour sur deux, et gardez les sorties en mer pour les matinées.",
+          "Le plus bas de soleil de l’année tombe en novembre : 203,8 heures, avec 14,2 jours de pluie."
+        ]
+      },
+      {
+        "id": "intersaisons",
+        "title": "Avril et décembre : les mois de transition",
+        "paragraphs": [
+          "Avril est le mois le plus chaud : 31,9 °C de maximale, 27,1 °C de minimale. Il reçoit 127,2 mm en 8,5 jours de pluie, avec 259,6 heures de soleil : l’archipel reste ensoleillé, mais les averses reviennent. Le service météo range avril et décembre parmi les mois de transition entre les deux moussons.",
+          "Décembre reste arrosé (212,2 mm, 12 jours de pluie, 215,1 h de soleil) : c’est le mois où la saison sèche s’installe, ou pas encore. Si vous partez pour Noël, comptez une pluie sur trois jours à peu près, et réservez un hébergement qui accepte de changer d’activité."
+        ]
+      },
+      {
+        "id": "iles",
+        "title": "Malé, Hulhumalé, îles habitées : comment choisir le bon atoll",
+        "paragraphs": [
+          "Les Maldives alignent les atolls du nord au sud, mais presque tout le monde arrive par Malé. Le choix entre resort, hôtel, bateau-safari et maison d’hôtes sur une île habitée comme Maafushi change le budget, pas la météo : les relevés de Malé valent pour le centre de l’archipel, et la taxe verte diffère selon la formule.",
+          "Sur une île habitée, la taxe verte est de 6 $ par personne et par nuit, la moitié de celle d’un resort. Une île habitée se rejoint depuis Malé en ferry public ou en bateau rapide : demandez les horaires du jour à votre maison d’hôtes avant de réserver, ils changent selon les routes.",
+          "Pour la mer, visez janvier à mars : c’est là que la pluie est la plus rare (3 à 6 jours par mois)."
+        ],
+        "image": "maldives-velana"
+      },
+      {
+        "id": "pratique",
+        "title": "Pratique : visa, déclaration IMUGA, taxe verte",
+        "paragraphs": [
+          "Un touriste reçoit un visa gratuit de 30 jours à l’arrivée, sans demande préalable. Le gouvernement britannique précise que le passeport doit rester valable au moins un mois après l’arrivée (page consultée le 19 décembre 2026).",
+          "Il faut aussi remplir la déclaration de voyageur IMUGA, gratuite, dans les 96 heures avant l’arrivée. Les sites qui font payer cette formalité sont des revendeurs.",
+          "La taxe verte (green tax) est de 12 $ par personne et par nuit dans un resort, un hôtel ou un bateau-safari, et de 6 $ dans une maison d’hôtes, selon la presse officielle maldivienne (Miadhu, 16 mars 2026). Elle est en vigueur depuis janvier 2025 ; les moins de deux ans en sont exemptés. Elle a rapporté plus de 27,3 millions de dollars en janvier et février 2026."
+        ]
+      },
+      {
+        "id": "mois-par-mois",
+        "title": "Mois par mois : chaleur, pluie et soleil aux Maldives",
+        "paragraphs": [
+          "Maximale moyenne, minimale moyenne, pluie du mois, jours de pluie et heures de soleil, normales 1991-2020 de la station de l’aéroport de Malé (via Wikipédia). Total annuel : 1 983 mm, 133 jours de pluie et 2 801 heures de soleil."
+        ],
+        "table": {
+          "headers": [
+            "Mois",
+            "Maximale",
+            "Minimale",
+            "Pluie",
+            "Jours de pluie",
+            "Soleil"
+          ],
+          "rows": [
+            [
+              "Janvier",
+              "30,6 °C",
+              "26,0 °C",
+              "86,8 mm",
+              "5,5",
+              "258,4 h"
+            ],
+            [
+              "Février",
+              "31,0 °C",
+              "26,3 °C",
+              "37,9 mm",
+              "3,2",
+              "263,5 h"
+            ],
+            [
+              "Mars",
+              "31,6 °C",
+              "26,8 °C",
+              "48,6 mm",
+              "4,5",
+              "287,9 h"
+            ],
+            [
+              "Avril",
+              "31,9 °C",
+              "27,1 °C",
+              "127,2 mm",
+              "8,5",
+              "259,6 h"
+            ],
+            [
+              "Mai",
+              "31,5 °C",
+              "26,6 °C",
+              "238,2 mm",
+              "15,0",
+              "222,6 h"
+            ],
+            [
+              "Juin",
+              "31,1 °C",
+              "26,4 °C",
+              "146,1 mm",
+              "12,9",
+              "210,5 h"
+            ],
+            [
+              "Juillet",
+              "30,8 °C",
+              "25,9 °C",
+              "198,1 mm",
+              "13,7",
+              "212,4 h"
+            ],
+            [
+              "Août",
+              "30,7 °C",
+              "25,9 °C",
+              "193,2 mm",
+              "13,0",
+              "229,1 h"
+            ],
+            [
+              "Septembre",
+              "30,5 °C",
+              "25,7 °C",
+              "213,7 mm",
+              "15,3",
+              "208,1 h"
+            ],
+            [
+              "Octobre",
+              "30,5 °C",
+              "25,7 °C",
+              "245,4 mm",
+              "15,2",
+              "229,8 h"
+            ],
+            [
+              "Novembre",
+              "30,4 °C",
+              "25,5 °C",
+              "235,6 mm",
+              "14,2",
+              "203,8 h"
+            ],
+            [
+              "Décembre",
+              "30,4 °C",
+              "25,6 °C",
+              "212,2 mm",
+              "12,0",
+              "215,1 h"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "choisir",
+        "title": "Quel mois choisir selon votre voyage",
+        "paragraphs": [
+          "Lagon calme, soleil et snorkeling : février et mars, avec 38 et 49 mm de pluie et jusqu’à 288 h de soleil.",
+          "Le meilleur compromis chaleur et ciel dégagé : janvier ou avril, avec 5,5 et 8,5 jours de pluie.",
+          "Pour les voyageurs qui acceptent la pluie chaude : mai à novembre, avec des matinées pour les sorties en mer. Le mois le plus arrosé est octobre : 245 mm."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel est le meilleur mois pour partir aux Maldives ?",
+        "answer": "Février : 37,9 mm de pluie en moyenne, 3,2 jours de pluie et 263,5 h de soleil, le mois le plus sec. Mars est le plus ensoleillé, avec 287,9 h et 48,6 mm."
+      },
+      {
+        "question": "Quand est la saison des pluies aux Maldives ?",
+        "answer": "De mai à novembre : l’Hulhangu, la mousson de sud-ouest, apporte 12 à 15 jours de pluie par mois, avec un pic en octobre (245 mm)."
+      },
+      {
+        "question": "Quel est le mois le plus chaud aux Maldives ?",
+        "answer": "Avril : 31,9 °C de maximale moyenne et 27,1 °C de minimale. Les mois les plus frais, novembre et décembre, restent à 30,4 °C de maximale."
+      },
+      {
+        "question": "Faut-il un visa pour les Maldives ?",
+        "answer": "Non, un visa touristique gratuit de 30 jours est délivré à l’arrivée. Il faut remplir la déclaration IMUGA dans les 96 heures avant le vol, et un passeport valable un mois après l’arrivée."
+      },
+      {
+        "question": "Combien coûte la taxe verte aux Maldives ?",
+        "answer": "12 $ par personne et par nuit en resort, hôtel ou bateau-safari, 6 $ en maison d’hôtes, depuis janvier 2025 ; les moins de deux ans sont exemptés."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Malé (relevés climatiques 1991-2020, aéroport Velana)",
+        "url": "https://en.wikipedia.org/wiki/Mal%C3%A9"
+      },
+      {
+        "label": "Wikivoyage — Maldives (atolls et îles habitées)",
+        "url": "https://fr.wikivoyage.org/wiki/Maldives"
+      },
+      {
+        "label": "Maldives Independent — mousson Iruvai et Hulhangu (11 février 2025)",
+        "url": "https://maldivesindependent.com/environment/maldives-navigates-shifting-monsoons-and-weather-extremes-c92e"
+      },
+      {
+        "label": "Miadhu — taxe verte : 12 $ et 6 $ par nuit (16 mars 2026)",
+        "url": "https://miadhu.mv/en/articles/14008"
+      },
+      {
+        "label": "GOV.UK — conseils aux voyageurs, Maldives : visa et déclaration IMUGA",
+        "url": "https://gov.uk/foreign-travel-advice/maldives/entry-requirements"
       }
     ]
   }

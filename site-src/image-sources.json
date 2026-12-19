@@ -1541,6 +1541,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "Le volcan Batur et son lac, vus depuis la crête, dans le nord-est de Bali.",
       "credit_fr": "Olderthangoogle / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "maldives-atoll",
+      "file": "photos/maldives-atoll.jpg",
+      "width": 1600,
+      "height": 1200,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Maldives_-_aerial_view4.jpg",
+      "author": "Hotel Kaesong",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_fr": "Un atoll des Maldives vu du ciel.",
+      "credit_fr": "Hotel Kaesong / Wikimedia Commons — CC BY-SA 2.0."
+    },
+    {
+      "id": "maldives-hydravion",
+      "file": "photos/maldives-hydravion.jpg",
+      "width": 1600,
+      "height": 1030,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Floatplane_at_Bathala_(Maldives).jpg",
+      "author": "Gzzz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Un hydravion amarré à l’île de Bathala, aux Maldives.",
+      "credit_fr": "Gzzz / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "maldives-velana",
+      "file": "photos/maldives-velana.jpg",
+      "width": 1600,
+      "height": 817,
+      "source_page": "https://commons.wikimedia.org/wiki/File:TMA_DHC-6_Twin_Otter_at_Velana_International_Airport,_May_2017.jpg",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Un Twin Otter sur le tarmac de l’aéroport international Velana, à Malé, aux Maldives.",
+      "credit_fr": "Martin Falbisoner / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }
