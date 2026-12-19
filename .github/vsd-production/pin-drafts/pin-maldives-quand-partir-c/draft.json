@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-maldives-quand-partir-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Quand partir aux Maldives : février, le mois le plus sec (38 mm), mois par mois",
+  "pinTitle": "Quand partir aux Maldives : un Twin Otter sur le tarmac de l’aéroport international Velana",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/maldives/maldives-quand-partir/",
+  "articleSha256": "a037433bf073b8fc0ffb908369fdb85c4981acf003a666dc7d12db73664e2539",
+  "imageSha256": "4e5d56d1b7349499b98190401312fb64ed19c78dcd0da4e245ed4dd17be67629",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "maldives-velana",
+    "author": "Martin Falbisoner",
+    "source_page": "https://commons.wikimedia.org/wiki/File:TMA_DHC-6_Twin_Otter_at_Velana_International_Airport,_May_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt_fr": "Un Twin Otter sur le tarmac de l’aéroport international Velana, à Malé, aux Maldives."
+  }
+}

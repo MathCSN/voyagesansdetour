@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-maldives-quand-partir",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Quand partir aux Maldives : février, le mois le plus sec (38 mm), mois par mois",
+  "pinTitle": "Quand partir aux Maldives : février, le mois le plus sec (38 mm), mois par mois",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/maldives/maldives-quand-partir/",
+  "articleSha256": "a037433bf073b8fc0ffb908369fdb85c4981acf003a666dc7d12db73664e2539",
+  "imageSha256": "1ebf77da162d1902ab1396d4aec6a552910b7ebf2c38cd77f2a4621b37db1a53",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "maldives-atoll",
+    "author": "Hotel Kaesong",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Maldives_-_aerial_view4.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt_fr": "Un atoll des Maldives vu du ciel."
+  }
+}
