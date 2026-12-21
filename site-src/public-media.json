@@ -3699,6 +3699,85 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "fb-japon-itineraire-2-semaines-2027-01-10",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "e2546cc48115855875d172f2cfee4bc34eb0b0094f52d11696b95b19c2f162fb",
+          "bytes": 410841
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "4f70674dd9b8c6e154a47cc484bb91813e3415be7253e23d62850a4a60014b9f",
+          "bytes": 377750
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "61ac9f81a60dc45a0918ab66856c03c48ae4ab89d6ebb27cce6b93f5904ef1eb",
+          "bytes": 265793
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "ae49fa781f32754c53cc275a62fcdbdb785eb8e68da13854257bd13b74c8b08a",
+          "bytes": 344687
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "b64e18d55632a1320659ff1180d9682c3d5c885971bb1276868066be0eac273f",
+          "bytes": 467816
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "bd3f2eba887b384de80b12e1244ed4f5c43656c39339852fea11d65f1f81174a",
+          "bytes": 360260
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "25414ea87a95d941309c3fb3207a0f1607ba34b9ffaed80009998af4d740bd3f",
+          "bytes": 2896
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-maldives-quand-partir",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 288818,
+          "sha256": "1ebf77da162d1902ab1396d4aec6a552910b7ebf2c38cd77f2a4621b37db1a53"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 336,
+          "sha256": "902a572cbcee7a33c8f57526c01060f74fd8fdb76296f07acfa67ac1fd020063"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

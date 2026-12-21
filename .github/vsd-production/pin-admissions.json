@@ -304,6 +304,15 @@
       "publicHtmlSha256": "f03c2989cbcc9ff3191cb8ac4c68691b758ab1d12697e6327b15f1972b145849",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-maldives-quand-partir",
+      "admittedAt": "2026-12-21T13:14:07.927912+00:00",
+      "articleSha256": "a037433bf073b8fc0ffb908369fdb85c4981acf003a666dc7d12db73664e2539",
+      "imageSha256": "1ebf77da162d1902ab1396d4aec6a552910b7ebf2c38cd77f2a4621b37db1a53",
+      "publicHtmlSha256": "15be9cc57f09692fec31ab98c5c2b9faa1743a8e4bbe2f739d8ab53439723acb",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

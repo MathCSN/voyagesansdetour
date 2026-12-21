@@ -819,6 +819,15 @@
       "itemIds": [
         "vsd-production:facebook:fb-thailande-quand-partir-2027-01-07:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-japon-itineraire-2-semaines-2027-01-10-v1.json",
+      "fileSha256": "b27bdda53036bcebc772d35b26ee4a313ae7242b7d40f8fcdddfdce3356a5d9e",
+      "batchId": "fb-japon-itineraire-2-semaines-2027-01-10-v1",
+      "batchSha256": "32a2e882bff44ed1d436a15bfc0dbf16356353008ba0ffc64c8f174dcf8d9c83",
+      "itemIds": [
+        "vsd-production:facebook:fb-japon-itineraire-2-semaines-2027-01-10:photo-v1"
+      ]
     }
   ],
   "retirements": [
