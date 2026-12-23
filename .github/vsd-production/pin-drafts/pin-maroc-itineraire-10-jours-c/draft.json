@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-maroc-itineraire-10-jours-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Maroc en 10 jours : Marrakech, désert de Merzouga, Fès et Chefchaouen, jour par jour",
+  "pinTitle": "Maroc en 10 jours : les cuves colorées de la tannerie Chouara, à Fès",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/maroc/maroc-itineraire-10-jours/",
+  "articleSha256": "4d0b106f2214e2ef5b42a6f3a8f5f28f81818c697d314b7f4d39aeddc37c04ec",
+  "imageSha256": "6dd3c3dcbb0730d59e894ecc3944ae9102bd1c791d0496f2be06ab5574f55414",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "maroc-fes-tanneries",
+    "author": "just_a_cheeseburger",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Chouara_Tannery,_Fes_(8947682350).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt_fr": "Les cuves colorées de la tannerie Chouara, à Fès."
+  }
+}
