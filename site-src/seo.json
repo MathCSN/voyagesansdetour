@@ -134,7 +134,7 @@
         },
         {
           "question": "Combien coûte le téléphérique de Guimarães ?",
-          "answer": "5 € l’aller et 10 € l’aller-retour pour un adulte, tous les jours de 10 h à 17 h 30, sauf par mauvais temps."
+          "answer": "5 € l’aller et 10 € l’aller-retour pour un adulte, tous les jours de 10 h à 16 h 45, sauf par mauvais temps."
         }
       ],
       "links": [
@@ -238,7 +238,7 @@
     },
     "costa-rica-itineraire-2-semaines": {
       "title": "Costa Rica en 2 semaines : itinéraire, navettes et prix 2026",
-      "description": "Deux semaines au Costa Rica sans voiture : navettes Interbus de 70 à 84 $, Manuel Antonio à 18 $, Arenal, Puerto Viejo et budget de 931 $.",
+      "description": "Deux semaines au Costa Rica sans voiture : navettes Interbus de 70 à 84 $, Manuel Antonio à 18 $, Arenal, Puerto Viejo et budget de 934 $.",
       "faq": [
         {
           "question": "Que voir au Costa Rica en 2 semaines ?",
@@ -277,7 +277,13 @@
     },
     "marrakech-3-jours": {
       "title": "Marrakech en 3 jours : itinéraire, prix et pièges à éviter",
-      "description": "Majorelle à 170 dh en ligne, palais à 100 dh dès 9 h, Essaouira en car, taxi par zone (grille 2024) : 3 jours à Marrakech, entrées de novembre 2026."
+      "description": "Majorelle à 170 dh en ligne, palais à 100 dh dès 9 h, Essaouira en car, taxi par zone (grille 2024) : 3 jours à Marrakech, entrées de novembre 2026.",
+      "links": [
+        {
+          "phrase": "Trois escapades tiennent en une journée",
+          "slug": "maroc-itineraire-10-jours"
+        }
+      ]
     },
     "japon-budget-2-semaines": {
       "title": "Budget Japon 2 semaines : 870 à 1 370 € sans le vol (2026)",
@@ -468,6 +474,16 @@
         {
           "question": "Quand est la saison des pluies aux Maldives ?",
           "answer": "De mai à novembre : l’Hulhangu, la mousson de sud-ouest, apporte 12 à 15 jours de pluie par mois, avec un pic en octobre (245 mm)."
+        }
+      ]
+    },
+    "maroc-itineraire-10-jours": {
+      "title": "Maroc en 10 jours : itinéraire, désert et prix 2026",
+      "description": "Marrakech, Merzouga (560 km), Fès, Chefchaouen en car CTM à 4 h 20, Al Boraq Tanger–Casablanca en 2 h 10 : 10 jours au Maroc, prix de décembre 2026.",
+      "links": [
+        {
+          "phrase": "notre guide pour voir Marrakech en trois jours",
+          "slug": "marrakech-3-jours"
         }
       ]
     }

@@ -1692,14 +1692,14 @@
     "description": "Guimarães en un jour depuis Porto : train CP à 3,60 € (1 h 15), Paço dos Duques et château pour 13 €, téléphérique de la Penha à 10 €, et où manger quartier par quartier.",
     "readMinutes": 6,
     "summary": "Un train urbain à 3,60 € relie Porto São Bento à Guimarães en 1 h 15. Sur place, un billet à 13 € ouvre le Paço dos Duques et le château, la rua de Santa Maria descend vers le Largo da Oliveira et le téléphérique grimpe à la Penha en 7 minutes 40 : une journée complète pour environ 40 € avec un déjeuner simple.",
-    "sourcesCheckedOn": "2026-11-11",
+    "sourcesCheckedOn": "2026-12-23",
     "sections": [
       {
         "id": "programme-heure-par-heure",
         "title": "La journée heure par heure",
         "paragraphs": [
           "Le train de 8 h 20 quitte Porto São Bento, passe à Campanhã à 8 h 25 et entre en gare de Guimarães à 9 h 39, tous les jours de la semaine. Vingt minutes de marche mènent au centre historique : le Paço dos Duques ouvre à 10 h, avec le château et l’église São Miguel sur la même colline.",
-          "Le matin se passe là-haut, l’après-midi en bas et dans les airs : la rua de Santa Maria vers le Largo da Oliveira, un déjeuner, puis le téléphérique de la Penha, dont la dernière vente de billets a lieu à 17 h 15. Le soir, un train repart vers Porto à 18 h 11 en semaine et à 17 h 56 le week-end."
+          "Le matin se passe là-haut, l’après-midi en bas et dans les airs : la rua de Santa Maria vers le Largo da Oliveira, un déjeuner, puis le téléphérique de la Penha, dont la dernière vente de billets a lieu vers 16 h 30 (horaire affiché fin 2026, à reconfirmer selon la saison). Le soir, un train repart vers Porto à 18 h 11 en semaine et à 17 h 56 le week-end."
         ],
         "table": {
           "headers": [
@@ -1729,7 +1729,7 @@
               "Prego 6 €, torta 2,70 €"
             ],
             [
-              "15 h → 17 h",
+              "15 h → 16 h 30",
               "Téléphérique des Hortas à la Penha, aller-retour",
               "10 €"
             ],
@@ -1748,7 +1748,7 @@
           "Guimarães est le terminus d’une ligne des trains urbains de Porto. Depuis São Bento, les départs de 7 h 20, 8 h 20, 10 h 20 et 12 h 20 circulent tous les jours ; celui de 9 h 20 roule du lundi au vendredi et arrive dès 10 h 25, soit 1 h 05 de trajet. Comptez sinon 1 h 15 à 1 h 20, avec un arrêt à Porto Campanhã cinq minutes après São Bento.",
           "Le trajet traverse 8 zones tarifaires : l’aller simple coûte 3,60 € dans la grille en vigueur depuis le 1er janvier 2026, soit 7,20 € l’aller-retour. Le billet se charge sur une carte rechargeable Siga ou Andante ; la carte occasionnelle coûte 0,50 € la première fois. Achetez-le au guichet ou au distributeur de la gare : on ne paie à bord que si la gare n’a ni guichet ni machine.",
           "Validez la carte au plus tôt dix minutes avant le départ et gardez le reçu jusqu’à la fin du trajet. Les contrôleurs verbalisent les titres non validés depuis 2015.",
-          "Pour revenir, les trains quotidiens partent de Guimarães à 13 h 51, 15 h 51, 21 h 51 et 22 h 55, ce dernier arrivant à São Bento à 0 h 15. En semaine s’ajoutent 17 h 06, 18 h 11, 19 h 15 et 20 h 18 ; le samedi, le dimanche et les jours fériés, 17 h 56 et 19 h 51."
+          "Pour revenir, les trains quotidiens partent de Guimarães à 13 h 51, 15 h 56, 21 h 51 et 22 h 55, ce dernier arrivant à São Bento à 0 h 15. En semaine s’ajoutent 17 h 06, 18 h 11, 19 h 15 et 20 h 18 ; le samedi, le dimanche et les jours fériés, 17 h 56 et 19 h 51."
         ],
         "tip": "De trois à neuf voyageurs, demandez au guichet le billet « Família & Amigos » : il coûte 3,60 € par personne pour l’aller et le retour, deux fois moins que deux billets simples. Le même guichet vend aussi le téléphérique de la Penha, au tarif de 10 € l’aller-retour."
       },
@@ -1834,7 +1834,7 @@
         "image": "guimaraes-teleferico-penha",
         "paragraphs": [
           "La station basse des Hortas se trouve près du centre historique. Les cabines de six places parcourent 1 646 mètres et montent de 366 mètres en 7 minutes 40 ; la ligne, ouverte en 1995, a été le premier téléphérique du Portugal. En haut, le sanctuaire de Nossa Senhora do Carmo da Penha est entouré de sentiers de randonnée, de pistes VTT, d’un minigolf, de bars et de restaurants.",
-          "L’aller coûte 5 € et l’aller-retour 10 € pour un adulte, 3 € et 5 € de 6 à 11 ans, et c’est gratuit avant 6 ans. Turipenha affiche une ouverture tous les jours de 10 h à 17 h 30 ; la billetterie ferme un quart d’heure avant, la dernière montée part donc à 17 h 15.",
+          "L’aller coûte 5 € et l’aller-retour 10 € pour un adulte, 3 € et 5 € de 6 à 11 ans, et c’est gratuit avant 6 ans. Turipenha affiche une ouverture tous les jours de 10 h à 16 h 45 ; la billetterie ferme un quart d’heure avant, la dernière montée part donc vers 16 h 30.",
           "Le téléphérique s’arrête par mauvais temps et pour ses maintenances obligatoires : le 11 novembre 2026, la tempête Charles l’a fermé toute la journée. Un jour de grand vent, gardez l’après-midi pour le Paço, le centre et Couros."
         ]
       },
@@ -1893,7 +1893,7 @@
       },
       {
         "question": "Combien coûte le téléphérique de Guimarães ?",
-        "answer": "5 € l’aller et 10 € l’aller-retour pour un adulte, 3 € et 5 € de 6 à 11 ans, gratuit avant 6 ans. Il circule tous les jours de 10 h à 17 h 30 et s’arrête par mauvais temps."
+        "answer": "5 € l’aller et 10 € l’aller-retour pour un adulte, 3 € et 5 € de 6 à 11 ans, gratuit avant 6 ans. Il circule tous les jours de 10 h à 16 h 45 et s’arrête par mauvais temps."
       },
       {
         "question": "Quel est le dernier train de Guimarães vers Porto ?",
@@ -1902,15 +1902,15 @@
     ],
     "sources": [
       {
-        "label": "CP — horaires des trains urbains Porto São Bento – Guimarães, en vigueur depuis le 14 décembre 2025 (PDF, lu le 11/11/2026)",
+        "label": "CP — horaires des trains urbains Porto São Bento – Guimarães, en vigueur depuis le 13 décembre 2026 (PDF, lu le 23/12/2026)",
         "url": "https://www.cp.pt/info/documents/d/cp/comboios-urbanos-porto-guimaraes"
       },
       {
-        "label": "CP — prix des trains urbains de Porto en vigueur depuis le 1er janvier 2026 et zones de parcours (PDF, lu le 11/11/2026)",
+        "label": "CP — prix des trains urbains de Porto en vigueur depuis le 1er janvier 2026 et zones de parcours (PDF, lu le 23/12/2026)",
         "url": "https://www.cp.pt/info/documents/d/cp/precos-comboios-urbanos-porto"
       },
       {
-        "label": "CP — billets occasionnels des trains urbains de Porto : achat et validation (lu le 11/11/2026)",
+        "label": "CP — billets occasionnels des trains urbains de Porto : achat et validation (lu le 23/12/2026)",
         "url": "https://www.cp.pt/info/en/w/occasional-journeys"
       },
       {
@@ -1918,19 +1918,19 @@
         "url": "https://www.cp.pt/info/en/w/guimaraes-cradle-portugal"
       },
       {
-        "label": "CP — partenariat téléphérique de Guimarães : billets aux guichets urbains, tarif Família & Amigos (lu le 11/11/2026)",
+        "label": "CP — partenariat téléphérique de Guimarães : billets aux guichets urbains, tarif Família & Amigos (lu le 23/12/2026)",
         "url": "https://www.cp.pt/info/en/w/guimaraes-cable-car"
       },
       {
-        "label": "Paço dos Duques — horaires et tarifs du Paço, du château et de São Miguel (lu le 11/11/2026)",
+        "label": "Paço dos Duques — horaires et tarifs du Paço, du château et de São Miguel (lu le 23/12/2026)",
         "url": "https://pacodosduques.gov.pt/planear-visita/bilhetica-horarios/"
       },
       {
-        "label": "Paço dos Duques — réouverture du chemin de ronde, donjon fermé (lu le 11/11/2026)",
+        "label": "Paço dos Duques — réouverture du chemin de ronde, donjon fermé (lu le 23/12/2026)",
         "url": "https://pacodosduques.gov.pt/reabertura-do-adarve/"
       },
       {
-        "label": "Turipenha — horaires du téléphérique et fermeture du 11/11/2026 (lu le 11/11/2026)",
+        "label": "Turipenha — horaires du téléphérique et fermeture du 11/11/2026 (lu le 23/12/2026)",
         "url": "https://turipenha.pt/teleferico/informacoes"
       },
       {
@@ -1973,7 +1973,7 @@
     ],
     "cover": "guimaraes-chateau",
     "publishedOn": "2026-10-24",
-    "updatedOn": "2026-11-11",
+    "updatedOn": "2026-12-23",
     "keyFacts": [
       {
         "value": "3,60 €",
@@ -4038,9 +4038,9 @@
       "thailande-itineraire-2-semaines",
       "new-york-noel"
     ],
-    "sourcesCheckedOn": "2026-11-11",
+    "sourcesCheckedOn": "2026-12-23",
     "publishedOn": "2026-10-24",
-    "updatedOn": "2026-11-11",
+    "updatedOn": "2026-12-23",
     "slug": "costa-rica-itineraire-2-semaines",
     "title": "Costa Rica en 2 semaines sans voiture : Manuel Antonio, Monteverde, Arenal et Puerto Viejo, navettes et prix 2026",
     "shortTitle": "Le Costa Rica en 2 semaines",
@@ -4049,9 +4049,9 @@
     "continent": "amerique-centrale-caraibes",
     "category": "Itinéraires",
     "cover": "costa-rica-arenal",
-    "description": "Deux semaines au Costa Rica sans voiture : navettes de 70 à 84 $, Manuel Antonio à 18 $, ponts suspendus, Arenal et Caraïbes, où dormir et budget de 931 $.",
+    "description": "Deux semaines au Costa Rica sans voiture : navettes de 70 à 84 $, Manuel Antonio à 18 $, ponts suspendus, Arenal et Caraïbes, où dormir et budget de 934 $.",
     "readMinutes": 9,
-    "summary": "Quatorze jours, quatre étapes et aucune voiture : trois nuits à Manuel Antonio, deux à Monteverde, trois à La Fortuna sous l’Arenal, quatre à Puerto Viejo sur la côte caraïbe, puis une à San José. Les navettes Interbus coûtent de 70,15 à 84 $ par trajet, le bus du retour 6 975 colones : comptez environ 931 $ par personne à deux, hors repas et vols.",
+    "summary": "Quatorze jours, quatre étapes et aucune voiture : trois nuits à Manuel Antonio, deux à Monteverde, trois à La Fortuna sous l’Arenal, quatre à Puerto Viejo sur la côte caraïbe, puis une à San José. Les navettes Interbus coûtent de 70,15 à 84 $ par trajet, le bus du retour 6 975 colones : comptez environ 934 $ par personne à deux, hors repas et vols.",
     "keyFacts": [
       {
         "value": "70,15 $",
@@ -4062,8 +4062,8 @@
         "label": "l’entrée de Manuel Antonio, en ligne uniquement, 600 visiteurs par jour, fermé le mardi"
       },
       {
-        "value": "49 $",
-        "label": "les 8 ponts suspendus de Selvatura à Monteverde, de 55 à 157 m de long (+ 13 % de taxe)"
+        "value": "52 $",
+        "label": "les 8 ponts suspendus de Selvatura à Monteverde, de 55 à 157 m de long (+ 13 % de taxe et frais)"
       },
       {
         "value": "32 $",
@@ -4074,7 +4074,7 @@
         "label": "le bus MEPE Puerto Viejo – San José, environ 4 h 30 pour 215 km (≈ 15,30 $)"
       },
       {
-        "value": "931 $",
+        "value": "934 $",
         "label": "par personne à deux pour 14 jours : navettes, bus, parcs et 13 nuits en chambre 1-2 étoiles, hors repas et vols"
       }
     ],
@@ -4147,7 +4147,7 @@
           "Le quatrième jour, la navette de 13 h 45 relie Manuel Antonio à Monteverde pour 84 $, avec une pause de 20 minutes en chemin. On dort au village de Santa Elena : sa rue principale aligne les boutiques, et c’est là que se trouvent les meilleures tables, des sodas typiques aux restaurants italiens.",
           "La réserve biologique de la forêt de nuages de Monteverde fonctionne désormais sur réservation, avec un créneau horaire choisi en ligne. On se gare ou l’on se fait déposer au centre d’accueil, 1,5 km en contrebas, au moins 15 minutes avant son heure ; une navette gratuite monte ensuite à l’entrée des sentiers. La réserve ouvre de 7 h 30 à 16 h. La boucle courte fait 2,8 km, environ 1 h 30 de marche facile à modérée, avec un pont suspendu au-dessus de la canopée ; la grande boucle de 4,1 km, en 2 h 30, monte jusqu’à la forêt naine et à la ligne de partage des eaux du continent. Une marche de nuit part entre 18 h et 18 h 30.",
           "Aucune voiture particulière ne monte à l’entrée des sentiers : la navette limite le bruit et l’usure de la route d’accès. Sur place, les guides demandent de rester sur les chemins balisés, d’avancer en silence, de remporter ses déchets et de ne jamais nourrir les animaux. Les recettes des billets financent les patrouilles de gardes, la recherche et l’éducation à l’environnement dans la région de Monteverde.",
-          "Le lendemain, Selvatura fait marcher à hauteur des cimes : huit ponts suspendus de 55 à 157 mètres de long, larges de 1,22 mètre, sur 3 km de sentier, en 1 h à 1 h 30. Le parc ouvre tous les jours de 7 h à 16 h ; l’entrée coûte 49 $ à partir de 19 ans, 44,10 $ de 12 à 18 ans et 34,30 $ de 4 à 11 ans, plus 13 % de taxe."
+          "Le lendemain, Selvatura fait marcher à hauteur des cimes : huit ponts suspendus de 55 à 157 mètres de long, larges de 1,22 mètre, sur 3 km de sentier, en 1 h à 1 h 30. Le parc ouvre tous les jours de 7 h à 16 h ; l’entrée coûte 52 $ à partir de 19 ans, 47 $ de 12 à 18 ans et 36 $ de 4 à 11 ans, plus 13 % de taxe et des frais."
         ]
       },
       {
@@ -4192,9 +4192,9 @@
       },
       {
         "id": "budget",
-        "title": "Le budget : 931 $ par personne à deux, hors repas",
+        "title": "Le budget : 934 $ par personne à deux, hors repas",
         "paragraphs": [
-          "Pour deux personnes qui partagent une chambre, deux semaines reviennent à environ 931 $ chacune, soit environ 836 € au taux de la Banque centrale européenne du 11 novembre 2026, sans les vols ni les repas. L’hébergement pèse le plus : en 2023, une nuit coûtait en moyenne 74 $ en hôtel une ou deux étoiles et 125 $ en trois étoiles, selon le suivi des prix de l’office du tourisme cité par The Rio Times, un plancher depuis la hausse des prix en dollars.",
+          "Pour deux personnes qui partagent une chambre, deux semaines reviennent à environ 934 $ chacune, soit environ 839 € au taux de la Banque centrale européenne du 11 novembre 2026, sans les vols ni les repas. L’hébergement pèse le plus : en 2023, une nuit coûtait en moyenne 74 $ en hôtel une ou deux étoiles et 125 $ en trois étoiles, selon le suivi des prix de l’office du tourisme cité par The Rio Times, un plancher depuis la hausse des prix en dollars.",
           "Au restaurant comme à l’hôtel, l’addition comprend déjà 13 % de taxe et 10 % de service. Tous postes confondus, le visiteur étranger moyen dépense environ 180 $ par nuit sur place."
         ],
         "table": {
@@ -4221,7 +4221,7 @@
             ],
             [
               "Ponts suspendus de Selvatura (hors taxe)",
-              "49 $"
+              "52 $"
             ],
             [
               "Parc national du volcan Arenal",
@@ -4241,7 +4241,7 @@
             ],
             [
               "Total par personne, hors repas et vols",
-              "930,76 $"
+              "933,76 $"
             ]
           ]
         }
@@ -4257,7 +4257,7 @@
     "faq": [
       {
         "question": "Combien coûte un voyage de deux semaines au Costa Rica ?",
-        "answer": "Environ 931 $ par personne à deux, hors repas et vols : 305,95 $ de navettes Interbus, le bus du retour, quatre parcs ou ponts suspendus et 13 nuits en hôtel une ou deux étoiles à partir de 74 $ la chambre."
+        "answer": "Environ 934 $ par personne à deux, hors repas et vols : 305,95 $ de navettes Interbus, le bus du retour, quatre parcs ou ponts suspendus et 13 nuits en hôtel une ou deux étoiles à partir de 74 $ la chambre."
       },
       {
         "question": "Comment aller de Manuel Antonio à Monteverde sans voiture ?",
@@ -4278,15 +4278,15 @@
         "url": "https://book.interbusonline.com/apps/book/book.php"
       },
       {
-        "label": "Interbus — circuits multi-étapes (lu le 11/11/2026)",
+        "label": "Interbus — circuits multi-étapes (lu le 23/12/2026)",
         "url": "https://book.interbusonline.com/apps/book/interbus-itineraries.php"
       },
       {
-        "label": "The Rio Times — Seven Costa Rica national parks and what each one costs (19 août 2026) (lu le 11/11/2026)",
+        "label": "The Rio Times — Seven Costa Rica national parks and what each one costs (19 août 2026) (lu le 23/12/2026)",
         "url": "https://www.riotimesonline.com/costa-rica-national-parks-guide-2026/"
       },
       {
-        "label": "The Rio Times — Costa Rica travel guide: costs (11 octobre 2026) (lu le 11/11/2026)",
+        "label": "The Rio Times — Costa Rica travel guide: costs (11 octobre 2026) (lu le 23/12/2026)",
         "url": "https://www.riotimesonline.com/costa-rica-travel-guide-costs/"
       },
       {
@@ -4294,7 +4294,7 @@
         "url": "https://ticotimes.net/2026/03/25/monteverde-reserve-caps-daily-visitors-with-online-timed-entry-system"
       },
       {
-        "label": "Réserve de la forêt de nuages de Monteverde — visiter la réserve (lu le 11/11/2026)",
+        "label": "Réserve de la forêt de nuages de Monteverde — visiter la réserve (lu le 23/12/2026)",
         "url": "https://cloudforestmonteverde.com/visit-the-preserve/"
       },
       {
@@ -4302,7 +4302,7 @@
         "url": "https://cloudforestmonteverde.com/how-we-operate/"
       },
       {
-        "label": "Selvatura — ponts suspendus : horaires, durée et tarifs (lu le 11/11/2026)",
+        "label": "Selvatura — ponts suspendus : horaires, durée et tarifs (lu le 23/12/2026)",
         "url": "https://www.selvatura.com/tours/treetop-walkways-suspension-bridges/"
       },
       {
@@ -4314,11 +4314,11 @@
         "url": "https://www.puertoviejosatellite.com/en/blog/10157284876709586/"
       },
       {
-        "label": "Puerto Viejo Satellite — bus MEPE San José – Puerto Viejo, horaires confirmés le 8 janvier 2026 (lu le 11/11/2026)",
+        "label": "Puerto Viejo Satellite — bus MEPE San José – Puerto Viejo, horaires confirmés le 8 janvier 2026 (lu le 23/12/2026)",
         "url": "https://www.puertoviejosatellite.com/en/bus-to-puerto-viejo"
       },
       {
-        "label": "Puerto Viejo Satellite — transports locaux sur la côte caraïbe (tarifs de mai 2026) (lu le 11/11/2026)",
+        "label": "Puerto Viejo Satellite — transports locaux sur la côte caraïbe (tarifs de mai 2026) (lu le 23/12/2026)",
         "url": "https://www.puertoviejosatellite.com/en/local-transport-caribbean-coast/"
       },
       {
@@ -8617,6 +8617,304 @@
       {
         "label": "GOV.UK — conseils aux voyageurs, Maldives : visa et déclaration IMUGA",
         "url": "https://gov.uk/foreign-travel-advice/maldives/entry-requirements"
+      }
+    ]
+  },
+  {
+    "related": [
+      "marrakech-3-jours",
+      "norvege-fjords-train",
+      "costa-rica-itineraire-2-semaines"
+    ],
+    "sourcesCheckedOn": "2026-12-23",
+    "publishedOn": "2026-12-23",
+    "updatedOn": "2026-12-23",
+    "slug": "maroc-itineraire-10-jours",
+    "title": "Maroc en 10 jours : Marrakech, désert de Merzouga, Fès et Chefchaouen, jour par jour",
+    "shortTitle": "Maroc en 10 jours",
+    "destination": "Maroc",
+    "country": "maroc",
+    "continent": "afrique",
+    "category": "Itinéraires",
+    "cover": "maroc-chefchaouen",
+    "description": "Marrakech, gorges du Todra, nuit dans les dunes de Merzouga, médina de Fès et ruelles bleues de Chefchaouen : 10 jours au Maroc, durées et prix relevés en décembre 2026.",
+    "readMinutes": 8,
+    "summary": "Dix jours suffisent pour boucler le grand classique du Maroc : deux jours à Marrakech, trois jours de route et de dunes vers Merzouga, deux jours dans la médina de Fès, deux jours à Chefchaouen, puis le train à grande vitesse Al Boraq depuis Tanger. Le point à retenir : le désert coûte deux journées de route, et c’est lui qui décide du reste du parcours.",
+    "keyFacts": [
+      {
+        "value": "560 km",
+        "label": "de Marrakech à Merzouga, soit 8 à 10 h de route : deux journées de trajet, avec une nuit dans la vallée du Dadès"
+      },
+      {
+        "value": "150 m",
+        "label": "la hauteur des plus hautes dunes de l’erg Chebbi (28 km de long, 5 à 7 km de large), à visiter d’octobre à avril"
+      },
+      {
+        "value": "2 h 10",
+        "label": "de Tanger à Casablanca en Al Boraq, de 99 à 224 dh en 2e classe selon la date d’achat"
+      },
+      {
+        "value": "4 h 20",
+        "label": "de car CTM de Fès à Chefchaouen (128 km), environ 4 départs par jour, dès 15 € selon Omio"
+      },
+      {
+        "value": "110 à 165 €",
+        "label": "un circuit de 3 jours Marrakech–Merzouga, dromadaire et nuit en camp compris (Civitatis, Headout, déc. 2026)"
+      },
+      {
+        "value": "3,7 °C",
+        "label": "la minimale moyenne de janvier à Fès, pour 16 °C de maximale : l’hiver y est froid"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : le plan des dix jours",
+        "paragraphs": [
+          "Le Maroc classique tient en une boucle : Marrakech au sud, le Sahara à l’est, Fès au nord, puis les montagnes du Rif et Chefchaouen. Deux étapes seulement décident de la durée : Marrakech–Merzouga (560 km, 8 à 10 h) et Merzouga–Fès, la plus longue journée du parcours.",
+          "Retenez l’ordre : le désert d’abord, quand vous êtes frais, et les médinas ensuite, qui se visitent à pied et supportent la fatigue. Faire la boucle dans l’autre sens est possible, mais elle finit alors par les deux longues journées de route du désert."
+        ],
+        "table": {
+          "headers": [
+            "Jour",
+            "Étape",
+            "Trajet du jour",
+            "Nuit"
+          ],
+          "rows": [
+            [
+              "1 et 2",
+              "Marrakech",
+              "À pied dans la médina, petits taxis",
+              "Riad de la médina"
+            ],
+            [
+              "3",
+              "Marrakech → Aït Benhaddou → vallée du Dadès",
+              "Journée de route dans le Haut Atlas",
+              "Hôtel dans la vallée du Dadès"
+            ],
+            [
+              "4",
+              "Gorges du Todra → Merzouga",
+              "Route vers l’erg Chebbi, dromadaires au coucher du soleil",
+              "Camp dans les dunes"
+            ],
+            [
+              "5",
+              "Merzouga → Midelt → Ifrane → Fès",
+              "La plus longue journée : prévoyez-la entière",
+              "Riad dans la médina de Fès"
+            ],
+            [
+              "6 et 7",
+              "Fès",
+              "À pied dans la médina, sans voiture",
+              "Riad de Fès el-Bali"
+            ],
+            [
+              "8",
+              "Fès → Chefchaouen",
+              "Car CTM, environ 4 h 20",
+              "Maison d’hôtes dans la médina bleue"
+            ],
+            [
+              "9",
+              "Chefchaouen",
+              "Ras el-Ma, mosquée espagnole, ruelles",
+              "Chefchaouen"
+            ],
+            [
+              "10",
+              "Chefchaouen → Tanger → Casablanca",
+              "Route vers Tanger, puis Al Boraq 2 h 10",
+              "Casablanca (avion) ou retour"
+            ]
+          ]
+        },
+        "tip": "Si vous n’avez que huit jours, supprimez le désert : Marrakech, Fès et Chefchaouen s’enchaînent alors sans journée de route de plus de quatre heures."
+      },
+      {
+        "id": "quand-partir",
+        "title": "Quand partir : mars à mai et octobre à novembre",
+        "paragraphs": [
+          "Cette boucle se fait au printemps et à l’automne. Wikivoyage résume les saisons : le printemps convient à toutes les régions mais les nuits restent fraîches ; l’été est à fuir dans le sud, avec jusqu’à 45 °C à Marrakech, un Ouarzazate très chaud en juillet et un Merzouga que le guide déconseille aux enfants ; l’automne est agréable partout et la pluie commence rarement avant la mi-novembre.",
+          "L’hiver change le parcours. À Fès, les relevés de l’aéroport de Saïs (1991-2020) donnent 16,0 °C de maximale et 3,7 °C de minimale en janvier, contre 35,1 °C et 17,9 °C en juillet. Le Moyen Atlas gèle et reçoit parfois de la neige en janvier et février, et les maisons y sont peu chauffées : emportez une vraie veste pour les soirs de riad.",
+          "La meilleure fenêtre pour le désert va d’octobre à avril, quand les températures sont plus douces dans l’erg Chebbi. En juillet et août, la chaleur y rend la nuit sous tente plus pénible que magique."
+        ]
+      },
+      {
+        "id": "jours-1-2",
+        "title": "Jours 1 et 2 — Marrakech : la médina en deux jours",
+        "paragraphs": [
+          "Marrakech ouvre la boucle parce que son aéroport est le plus commode pour arriver, et parce que deux jours suffisent pour l’essentiel : palais de la Bahia et tombeaux saadiens le matin, souks l’après-midi, place Jemaa el-Fna au coucher du soleil, jardin Majorelle le lendemain à l’ouverture. Les prix d’entrée, les horaires et le piège du taxi de l’aéroport sont détaillés dans notre guide pour voir Marrakech en trois jours.",
+          "Pour ne pas perdre une demi-journée, réservez le circuit du désert pour le jour 3 et demandez un départ tôt : la route de Merzouga se joue sur les premières heures."
+        ]
+      },
+      {
+        "id": "jour-3-4",
+        "title": "Jours 3 et 4 — Du Haut Atlas aux dunes : Aït Benhaddou, Todra, Merzouga",
+        "image": "maroc-merzouga",
+        "paragraphs": [
+          "Marrakech–Merzouga fait 560 km et demande 8 à 10 h de route sans les arrêts : une seule journée y suffirait sur le papier, deux la rendent agréable. Les circuits de trois jours du marché font tous le même découpage : première journée par le Haut Atlas avec arrêt à Aït Benhaddou et nuit dans la vallée du Dadès ; deuxième journée par les gorges du Todra, puis les dunes et la nuit en camp ; troisième journée de retour.",
+          "Aït Benhaddou, inscrit à l’UNESCO en 1987, est un ksar en terre crue bâti sur le flanc d’une colline, au bord de l’oued Ounila, sur l’ancienne route des caravanes entre le Sahara et Marrakech. Il a servi de décor à Lawrence d’Arabie (1962), Gladiator (2000) et Kingdom of Heaven (2005). Il n’est habité que par quelques familles ; la plupart des habitants vivent dans le village moderne de l’autre côté de la rivière, que relie une passerelle piétonne ouverte en 2011. Le séisme de septembre 2023 y a fissuré et partiellement effondré des bâtiments : restez sur les passages balisés.",
+          "Les gorges du Todra, près de Tinghir, sont un canyon de calcaire d’environ 24 km. Leurs parois montent jusqu’à 400 m par endroits, et dans les 600 derniers mètres le passage se resserre à 10 m de large : c’est ce tronçon que l’on visite, le matin, avant l’arrivée des cars.",
+          "L’erg Chebbi, dont Merzouga occupe le bord ouest, est la frange occidentale du Sahara, collée à la frontière algérienne : des dunes de 28 km de long, de 5 à 7 km de large, qui atteignent 150 m de haut. Rissani, à environ 40 km, fut le site du royaume de Sijilmassa ; Erfoud, la ville la plus proche, est à environ 60 km au nord. Partez en dromadaire une heure avant le coucher du soleil et dormez en camp : les dunes passent de l’ocre au rouge à mesure que le soleil baisse.",
+          "Côté prix, les plateformes de vente (Civitatis, Headout, Klook) affichent en décembre 2026 de 110 à 165 € par adulte pour trois jours au départ de Marrakech, avec la nuit en camp et la balade à dos de chameau ; des offres dès 90 € existent en départ groupé entre décembre 2026 et février 2027. Les pourboires et les repas hors forfait ne sont pas inclus."
+        ],
+        "tip": "Demandez le programme écrit : nuit en hôtel à Dadès ou en camp, repas compris, nombre de voyageurs par véhicule. Une journée de route de 8 h dans un minibus plein se joue sur ces détails."
+      },
+      {
+        "id": "jour-5",
+        "title": "Jour 5 — Merzouga vers Fès par Midelt et Ifrane",
+        "paragraphs": [
+          "C’est la journée la plus longue de la boucle. Vous quittez le Sahara par la vallée du Ziz, traversez Midelt, puis montez dans le Moyen Atlas jusqu’à Ifrane, à environ une heure de Fès en bus selon Wikivoyage. Partez au lever du jour, réservez la nuit à Fès avant de partir.",
+          "Si vous avez réservé un circuit au départ de Marrakech, choisissez la version « Marrakech–Fès » : elle évite de revenir à Marrakech, ce qui vous fait gagner deux jours."
+        ]
+      },
+      {
+        "id": "jours-6-7",
+        "title": "Jours 6 et 7 — Fès : la plus grande médina sans voiture",
+        "image": "maroc-fes-tanneries",
+        "paragraphs": [
+          "Fès el-Bali, la vieille ville, est classée à l’UNESCO depuis 1981 et reste l’une des plus grandes zones piétonnes du monde : aucune voiture n’y entre, donc tout se fait à pied, de l’aube à la nuit. La ville compte 1 256 172 habitants au recensement de 2024, c’est la troisième du pays, et l’aéroport de Fès-Saïs est à environ 15 km au sud de la médina.",
+          "Deux repères suffisent pour s’orienter : Bab Bou Jeloud, la porte d’entrée côté ouest, et l’université d’al-Qarawiyyin, fondée en 857 et décrite comme la plus ancienne institution d’enseignement supérieur encore en activité au monde. La médersa Bou Inania, bâtie par les Mérinides au XIVe siècle, est la plus importante de Fès et l’un des rares édifices religieux que les non-musulmans peuvent visiter.",
+          "La tannerie Chouara date du XIe siècle : c’est l’une des plus anciennes du monde, et ses cuves colorées se regardent depuis les terrasses des boutiques de cuir qui la surplombent. Montez-y le matin, quand le travail bat son plein,.",
+          "Le deuxième jour, quittez la médina : la ville nouvelle et la Fès Jdid (le « Fès neuf ») sont à quelques minutes en petit taxi, et leur rythme de marché repose les jambes. Wikivoyage prévient que les pressions des commerçants du souk sont fréquentes dans les villes touristiques : fixez le prix avant de monter dans un taxi ou de suivre un guide."
+        ],
+        "tip": "Les distributeurs de billets sont courants dans les quartiers modernes (Wikivoyage) : retirez des dirhams dans la ville nouvelle avant de descendre dans la médina."
+      },
+      {
+        "id": "jours-8-9",
+        "title": "Jours 8 et 9 — Chefchaouen : la ville bleue du Rif",
+        "paragraphs": [
+          "Le car CTM de Fès à Chefchaouen couvre 128 km en 4 h 15 à 4 h 20, avec environ quatre départs par jour ; Omio affiche un prix dès 15 € selon la date, et les voyageurs signalent un supplément pour les bagages en soute. Réservez en ligne sur booking.ctm.ma ou à la gare routière la veille.",
+          "Chefchaouen, à 564 m dans les contreforts du Rif occidental, a été fondée en 1471 par Ali ibn Rashid al-Alami comme petite forteresse contre les attaques portugaises : la kasbah au centre de la médina en est la trace. La ville compte 46 168 habitants au recensement de 2024.",
+          "Pourquoi le bleu ? Trois explications circulent : il éloignerait les moustiques, il évoquerait le ciel et inviterait à la vie spirituelle, et certains habitants disent que les murs ont été peints dans les années 1970 pour attirer les touristes. Qui a raison importe peu : les ruelles bleues sont plus belles tôt le matin, avant 9 h, quand elles sont vides.",
+          "Deux promenades remplissent la journée du jour 9. Ras el-Ma, la source qui alimentait autrefois la ville, se trouve juste à l’est de la médina, avec son vieux moulin et un pont peut-être du XIXe siècle. La mosquée espagnole, bâtie par les Espagnols dans les années 1920 sur une colline à l’est de la ville, n’est plus utilisée pour la prière : on y monte à pied pour le coucher du soleil sur la médina."
+        ],
+        "tip": "Au printemps, les nuits restent fraîches partout au Maroc (Wikivoyage) : emportez une couche chaude pour la soirée à 564 m."
+      },
+      {
+        "id": "jour-10",
+        "title": "Jour 10 — Tanger et Casablanca en Al Boraq",
+        "paragraphs": [
+          "Le dernier jour vous ramène sur le rail. Al Boraq, ouvert le 15 novembre 2018, relie Tanger à Casablanca (323 km) en 2 h 10 au lieu de 4 h 45 avant lui, avec une pointe à 320 km/h sur la ligne à grande vitesse de Tanger à Kénitra. Seat61 relève, pour les trains valables du 13 décembre 2026 au 11 décembre 2027 : Tanger–Rabat en 1 h 20 (89 à 172 dh en 2e classe, 129 à 224 dh en 1re) ; Tanger–Casablanca en 2 h 10 (99 à 224 dh en 2e classe, 129 à 292 dh en 1re) ; Tanger–Marrakech par Casablanca en 5 h 14 (186 à 338 dh en 2e classe, 249 à 472 dh en 1re).",
+          "Les billets bon marché sont non remboursables et les billets flexibles coûtent plus cher : achetez tôt. Les réservations ouvrent trois mois avant le départ sur oncf-voyages.ma ; la gare de Tanger Ville accepte les cartes bancaires. Les enfants de 0 à 3 ans voyagent gratuitement et ceux de 4 à 10 ans paient demi-tarif. Le train de nuit Tanger–Marrakech est suspendu à durée indéterminée à cause des travaux de la ligne à grande vitesse : ne comptez pas dessus."
+        ]
+      },
+      {
+        "id": "budget",
+        "title": "Le budget des trajets, prix relevés en décembre 2026",
+        "paragraphs": [
+          "Aucun total honnête n’existe pour dix jours : les hébergements et les repas varient trop. Voici ce que nous avons relevé, trajet par trajet, avec la source et la date de chaque prix."
+        ],
+        "table": {
+          "headers": [
+            "Trajet",
+            "Durée",
+            "Prix adulte",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Circuit 3 jours Marrakech–Merzouga (camp, dromadaire)",
+              "3 jours",
+              "110 à 165 €",
+              "Civitatis, Headout, déc. 2026"
+            ],
+            [
+              "Fès → Chefchaouen en car CTM",
+              "4 h 15 à 4 h 20",
+              "dès 15 €",
+              "Omio, déc. 2026"
+            ],
+            [
+              "Tanger → Casablanca en Al Boraq",
+              "2 h 10",
+              "99 à 224 dh (2e classe)",
+              "Seat61, déc. 2026"
+            ],
+            [
+              "Tanger → Marrakech via Casablanca",
+              "5 h 14",
+              "186 à 338 dh (2e classe)",
+              "Seat61, déc. 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien de jours faut-il pour faire le tour du Maroc ?",
+        "answer": "Dix jours suffisent pour la boucle Marrakech, Merzouga, Fès et Chefchaouen. Le désert coûte deux journées de route : sans lui, huit jours suffisent."
+      },
+      {
+        "question": "Quelle est la meilleure saison pour un circuit au Maroc ?",
+        "answer": "Mars à mai et octobre à novembre. Le désert se visite d’octobre à avril ; l’été monte jusqu’à 45 °C à Marrakech."
+      },
+      {
+        "question": "Combien de temps de route de Marrakech à Merzouga ?",
+        "answer": "Environ 560 km, soit 8 à 10 h de conduite sans arrêt : la plupart des circuits la répartissent sur deux jours avec une nuit dans la vallée du Dadès."
+      },
+      {
+        "question": "Comment aller de Fès à Chefchaouen ?",
+        "answer": "En car CTM : 128 km en 4 h 15 à 4 h 20, environ quatre départs par jour, dès 15 € selon Omio en décembre 2026."
+      },
+      {
+        "question": "Combien coûte un circuit de trois jours dans le désert de Merzouga ?",
+        "answer": "De 110 à 165 € par adulte au départ de Marrakech, avec la balade à dos de chameau et la nuit en camp, relevé sur Civitatis et Headout en décembre 2026."
+      },
+      {
+        "question": "Combien de temps dure le trajet de Tanger à Casablanca en train ?",
+        "answer": "2 h 10 en Al Boraq, de 99 à 224 dh en 2e classe selon la date d’achat (Seat61, trains valables du 13 décembre 2026 au 11 décembre 2027)."
+      },
+      {
+        "question": "Fès est-elle accessible en voiture ?",
+        "answer": "Non pour la médina : Fès el-Bali, classée à l’UNESCO depuis 1981, est piétonne. L’aéroport de Fès-Saïs est à environ 15 km au sud."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Seat61 — Train travel in Morocco (Al Boraq, tarifs et durées, lu le 23/12/2026)",
+        "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+      },
+      {
+        "label": "Wikivoyage — Maroc (saisons, sécurité, Merzouga)",
+        "url": "https://fr.wikivoyage.org/wiki/Maroc"
+      },
+      {
+        "label": "Wikipédia — Al Boraq (ouverture le 15 novembre 2018)",
+        "url": "https://en.wikipedia.org/wiki/Al_Boraq"
+      },
+      {
+        "label": "Wikipédia — Erg Chebbi",
+        "url": "https://en.wikipedia.org/wiki/Erg_Chebbi"
+      },
+      {
+        "label": "Wikipédia — Fès (UNESCO 1981, climat 1991-2020, recensement 2024)",
+        "url": "https://en.wikipedia.org/wiki/Fez,_Morocco"
+      },
+      {
+        "label": "Wikipédia — Chefchaouen (fondation 1471, recensement 2024)",
+        "url": "https://en.wikipedia.org/wiki/Chefchaouen"
+      },
+      {
+        "label": "Wikipédia — Aït Benhaddou (UNESCO 1987)",
+        "url": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou"
+      },
+      {
+        "label": "Wikipédia — Gorges du Todgha",
+        "url": "https://en.wikipedia.org/wiki/Todgha_Gorge"
+      },
+      {
+        "label": "Omio — Bus Fès–Chefchaouen avec CTM (lu le 23/12/2026)",
+        "url": "https://www.omio.fr/bus/fes/chefchaouen-k9htq"
+      },
+      {
+        "label": "Civitatis — Excursion de trois jours dans le désert de Merzouga (lu le 23/12/2026)",
+        "url": "https://www.civitatis.com/fr/marrakech/excursion-trois-jours-desert-merzouga"
       }
     ]
   }

@@ -1577,6 +1577,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "Un Twin Otter sur le tarmac de l’aéroport international Velana, à Malé, aux Maldives.",
       "credit_fr": "Martin Falbisoner / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "maroc-chefchaouen",
+      "file": "photos/maroc-chefchaouen.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg",
+      "author": "Fbrandao.1963",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Une ruelle bleue de Chefchaouen.",
+      "credit_fr": "Fbrandao.1963 / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "maroc-fes-tanneries",
+      "file": "photos/maroc-fes-tanneries.jpg",
+      "width": 1600,
+      "height": 1071,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chouara_Tannery,_Fes_(8947682350).jpg",
+      "author": "just_a_cheeseburger",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_fr": "Les cuves colorées de la tannerie Chouara, à Fès.",
+      "credit_fr": "just_a_cheeseburger / Wikimedia Commons — CC BY 2.0."
+    },
+    {
+      "id": "maroc-merzouga",
+      "file": "photos/maroc-merzouga.jpg",
+      "width": 1600,
+      "height": 1060,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Merzouga_Oases.jpg",
+      "author": "Hamza ZIDANE",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Les dunes de l’erg Chebbi, près de Merzouga.",
+      "credit_fr": "Hamza ZIDANE / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }

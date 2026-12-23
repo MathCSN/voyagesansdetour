@@ -138,6 +138,12 @@
       "path": "faro-l1238",
       "place": "Faro"
     },
+    "fes|maroc": {
+      "checkedOn": "2026-12-23",
+      "country": "Maroc",
+      "path": null,
+      "place": "Fès"
+    },
     "flam|norvege": {
       "checkedOn": "2026-12-05",
       "country": "Norvège",
@@ -251,6 +257,12 @@
       "country": "Mexique",
       "path": "merida-l1903",
       "place": "Mérida"
+    },
+    "merzouga|maroc": {
+      "checkedOn": "2026-12-23",
+      "country": "Maroc",
+      "path": null,
+      "place": "Merzouga"
     },
     "mexique|mexique": {
       "checkedOn": "2026-11-25",
