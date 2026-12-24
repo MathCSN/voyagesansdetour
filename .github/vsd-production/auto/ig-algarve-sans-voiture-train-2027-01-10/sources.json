@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-24",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/portugal/algarve-sans-voiture-train/",
+      "publisher": "Voyage Sans Détour",
+      "title": "L’Algarve sans voiture : Faro, Tavira et Lagos en train, à partir de 1,60 €",
+      "retrievedAt": "2026-12-24T12:37:36Z",
+      "snapshot": {
+        "file": "auto/ig-algarve-sans-voiture-train-2027-01-10/guide.txt",
+        "sha256": "1fab059238c204e39072fcdb2242cfa7a7ca04275767b9c1d908f3f5384ceb09"
+      }
+    }
+  }
+}

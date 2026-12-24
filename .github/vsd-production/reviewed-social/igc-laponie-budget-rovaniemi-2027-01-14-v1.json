@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batchId": "igc-laponie-budget-rovaniemi-2027-01-14-v1",
+  "items": [
+    {
+      "contentId": "vsd-production:instagram:igc-laponie-budget-rovaniemi-2027-01-14:photo-v1",
+      "deduplicationKey": "vsd-production:instagram:igc-laponie-budget-rovaniemi-2027-01-14:photo-v1",
+      "title": "Laponie : le budget — 4 repères",
+      "dueAt": "2027-01-14T08:00:00Z",
+      "payload": {
+        "schemaVersion": 1,
+        "channel": "instagram",
+        "kind": "carousel",
+        "text": "💶 Combien coûte un voyage en Laponie ? Le budget de Rovaniemi 2026-2027, poste par poste\n\n💶 59 € : la cabine privative du train de nuit Helsinki–Rovaniemi, prix pour la cabine entière\n💶 0 € : rencontrer le Père Noël dans son bureau, tous les jours de l’année\n💶 30 à 60 € : une balade en traîneau à renne de 400 ou 800 m au village du Père Noël\n💶 63 € : la courte balade en huskies au village, du 30 novembre au 4 avril\n\n📌 Enregistrez ce carrousel pour votre voyage. 🔗 Prix, horaires et détails : le guide complet est en lien dans la bio.\n\nPhotos libres (Wikimedia Commons) — crédits : https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/credits.txt\n\n#Laponie #Finlande #VoyageFinlande #VoyagePasCher #VoyageSansDetour\n",
+        "aiGenerated": false,
+        "assets": [
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-01.jpg",
+            "sha256": "2ebd43d69a49d92b41c8d4400988fad8657bad8b6a275acedc9f6dea59b6018f",
+            "mimeType": "image/jpeg",
+            "altText": "Une aurore boréale au-dessus du mont Saana, en Laponie finlandaise."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-02.jpg",
+            "sha256": "3b1b78391b5f560c27c0bfb0bee61197b7875365173fbaf9953925aa1e516709",
+            "mimeType": "image/jpeg",
+            "altText": "Le train de nuit à voitures-lits en gare de Rovaniemi, un soir d’hiver."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-03.jpg",
+            "sha256": "81564c040f97ac901161549251ba6d1ee4e5448a2dd1ae8996d990fcaeca9344",
+            "mimeType": "image/jpeg",
+            "altText": "Le bureau du Père Noël illuminé sous la neige, à Rovaniemi."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-04.jpg",
+            "sha256": "11ed3d67d873b0b982c47ccf62cf263c4c56823da5525b24c0e5232dd122fbc7",
+            "mimeType": "image/jpeg",
+            "altText": "Une balade en traîneau tiré par un renne sur la neige, en Laponie."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-05.jpg",
+            "sha256": "791669f0b99dbbc91a9fab1613140afa4347eee2326e4d0ee495490e6aedce6d",
+            "mimeType": "image/jpeg",
+            "altText": "Un attelage de huskies sur une piste enneigée, à Rovaniemi."
+          },
+          {
+            "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-06.jpg",
+            "sha256": "02e88dba07c1267967e0a1fb249bd8514bf9c0bdb0435d870c06b6c994455326",
+            "mimeType": "image/jpeg",
+            "altText": "Une cabane sous la neige dans la forêt de Rovaniemi, en Laponie."
+          }
+        ]
+      },
+      "review": {
+        "schemaVersion": 1,
+        "contentId": "vsd-production:instagram:igc-laponie-budget-rovaniemi-2027-01-14:photo-v1",
+        "approved": true,
+        "reviewedAt": "2026-12-24T12:42:48Z",
+        "validUntil": "2027-01-23T12:37:36Z",
+        "payloadRevision": "8ab18fb32b244be462ffc453b1646b4223c67ad95f89493776ce77270bdb24a0",
+        "checks": {
+          "editorialApproved": true,
+          "rightsApproved": true,
+          "creditsPreserved": true,
+          "disclosurePreserved": true,
+          "formatRequirementsVerified": true,
+          "requiresPaidCall": false,
+          "sources": {
+            "status": "verified",
+            "observedAt": "2026-12-24T12:37:36Z",
+            "validUntil": "2027-01-23T12:37:36Z"
+          },
+          "syntheticPerson": false,
+          "providerSyntheticSettingVerified": false
+        },
+        "media": {
+          "required": true,
+          "url": null,
+          "sha256": null,
+          "items": [
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-01.jpg",
+              "sha256": "2ebd43d69a49d92b41c8d4400988fad8657bad8b6a275acedc9f6dea59b6018f",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-02.jpg",
+              "sha256": "3b1b78391b5f560c27c0bfb0bee61197b7875365173fbaf9953925aa1e516709",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-03.jpg",
+              "sha256": "81564c040f97ac901161549251ba6d1ee4e5448a2dd1ae8996d990fcaeca9344",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-04.jpg",
+              "sha256": "11ed3d67d873b0b982c47ccf62cf263c4c56823da5525b24c0e5232dd122fbc7",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-05.jpg",
+              "sha256": "791669f0b99dbbc91a9fab1613140afa4347eee2326e4d0ee495490e6aedce6d",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            },
+            {
+              "url": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/scene-06.jpg",
+              "sha256": "02e88dba07c1267967e0a1fb249bd8514bf9c0bdb0435d870c06b6c994455326",
+              "mimeType": "image/jpeg",
+              "status": "verified",
+              "observedAt": "2026-12-24T12:42:48Z",
+              "validUntil": "2027-01-23T12:37:36Z"
+            }
+          ]
+        },
+        "destination": {
+          "url": "https://voyagesansdetour.fr/finlande/laponie-budget-rovaniemi/",
+          "status": "verified",
+          "observedAt": "2026-12-24T12:42:48Z",
+          "validUntil": "2027-01-23T12:37:36Z"
+        },
+        "monetization": {
+          "containsAffiliateLinks": false,
+          "partnerApproved": false,
+          "linksVerified": false,
+          "disclosurePreserved": false
+        },
+        "formatCapability": {
+          "status": "verified",
+          "observedAt": "2026-12-24T12:42:48Z",
+          "validUntil": "2027-01-23T12:37:36Z",
+          "automaticPublishing": true,
+          "verificationMethod": "official_documentation",
+          "sourceUrls": [
+            "https://support.buffer.com/en-us/articles/sharing-videos-through-buffer-LOe2p2rnAI",
+            "https://developers.buffer.com/types/InstagramPostMetadataInput.html",
+            "https://developers.buffer.com/guides/posts-and-scheduling.html"
+          ]
+        },
+        "evidence": {
+          "status": "rendered_local_bytes_verified_public_deploy_pending",
+          "format": "photo_carousel",
+          "rendererContractVersion": 3,
+          "receiptSha256": "d3d8a6c829e13fa4387a09400c584acbf1c94e0943dfac2261ebfc9bdceafd96",
+          "scenarioFingerprint": "e4eb60b8ba19a515518fea248a5d335f4c2b7b80c1cf771d3226aa075b7168d2",
+          "sourceCheckedOn": "2026-12-24",
+          "sourceUrls": [
+            "https://voyagesansdetour.fr/finlande/laponie-budget-rovaniemi/"
+          ],
+          "creditsUrl": "https://voyagesansdetour.fr/social-media/production/igc-laponie-budget-rovaniemi-2027-01-14/credits.txt",
+          "voice": null,
+          "music": null,
+          "note": "Les octets publics sont à contrôler après déploiement avec social_stock.py --verify-public. Un créneau prévu n'est pas une réservation Buffer."
+        }
+      }
+    }
+  ]
+}

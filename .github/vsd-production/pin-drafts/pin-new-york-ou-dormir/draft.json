@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-new-york-ou-dormir",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à New York : Midtown, Upper West Side, Lower Manhattan, Brooklyn ou Long Island City ?",
+  "pinTitle": "Où dormir à New York : Midtown, Upper West Side, Lower Manhattan, Brooklyn ou Long Island City ?",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/etats-unis/new-york-ou-dormir/",
+  "articleSha256": "2a532856774da8d5b918d3c7be27c0bcf6125a10b81f9f1809c5080a1b257c8e",
+  "imageSha256": "3f80f2437ffb1992f00b6fbcd81e2bb0c8a95f2b49035fa91c603a396628d421",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "new-york-grand-central",
+    "author": "Axel Tschentscher",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_Main_Concourse_2019-10-03_20-02.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt_fr": "Le grand hall de Grand Central Terminal, à Midtown."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-24",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/japon/japon-budget-2-semaines/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Budget Japon 2 semaines : de 870 à 1 370 € sans le vol, poste par poste (prix 2026)",
+      "retrievedAt": "2026-12-24T12:37:36Z",
+      "snapshot": {
+        "file": "auto/ig-japon-budget-2-semaines-2027-01-01/guide.txt",
+        "sha256": "ef741b5f5b45ecc08d607781f6f2f1d56030b9510a513d75a43f7b8bdf78254b"
+      }
+    }
+  }
+}

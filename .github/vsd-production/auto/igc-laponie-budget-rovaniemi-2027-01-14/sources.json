@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-24",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/finlande/laponie-budget-rovaniemi/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Combien coûte un voyage en Laponie ? Le budget de Rovaniemi 2026-2027, poste par poste",
+      "retrievedAt": "2026-12-24T12:37:36Z",
+      "snapshot": {
+        "file": "auto/igc-laponie-budget-rovaniemi-2027-01-14/guide.txt",
+        "sha256": "a436709086d56421d0048a55e62a389764d449a84ec514c8ea5e60c349803c01"
+      }
+    }
+  }
+}

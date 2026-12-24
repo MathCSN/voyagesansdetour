@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "contentId": "ig-algarve-sans-voiture-train-2027-01-10",
+  "status": "rendered_not_published",
+  "fingerprint": "bda32031fbc9aae04da07d5101c81a5e70cd7a3e45036a82b0baac3bdeeeefa0",
+  "createdAt": "2026-12-24T12:40:21.282567Z",
+  "renderFinishedAt": "2026-12-24T12:40:44.242042Z",
+  "rendererContractVersion": 4,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": "tableau",
+  "kind": "reel",
+  "channel": "instagram",
+  "publishAt": "2027-01-10T20:00:00Z",
+  "reviewValidUntil": "2027-01-23T12:37:36Z",
+  "sourceCheckedOn": "2026-12-24",
+  "targetUrl": "https://voyagesansdetour.fr/portugal/algarve-sans-voiture-train/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/portugal/algarve-sans-voiture-train/"
+  ],
+  "photos": {
+    "algarve-tavira": {
+      "licence": "CC BY-SA 3.0",
+      "author": "Dmitry Tonkonog",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tavira_river_bank_02.jpg"
+    },
+    "algarve-train": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Kolforn",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2017-08-19_Train_type_0450,_Tunes_railway_station_(1).JPG"
+    },
+    "algarve-ponta-piedade": {
+      "licence": "CC BY-SA 2.0",
+      "author": "Ana Rey from Sevilla, España",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lagos_Ponta_da_Piedade_(50509745908).jpg"
+    },
+    "algarve-benagil": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Joseolgon",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Benagil_Cave_(10).jpg"
+    }
+  },
+  "clips": {},
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 15.4,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "videoBitrateBps": 2929737,
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioBitrateBps": 96449,
+    "fullDecodePassed": true,
+    "loudness": {
+      "integratedLufs": -16.2,
+      "truePeakDbfs": -2.2
+    }
+  },
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "e5e7c41b2cd3d03666bc3803cab3bf708bcb1c04e5ad4bb4bd157dca801e689c",
+      "bytes": 165287
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "fcaaf299af30fbf52bef86c5aec71afdfc06b25c9d2270b0838db72967b6a332",
+      "bytes": 2331
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "encode.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "e4740a00e4451ec89403f4f4939c2be5ed32768c65a213284e5884cc92f7ed12",
+      "bytes": 657
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "poster.jpg",
+      "sha256": "1d4774b2e68246c31a2572dff30510acea3fb211dc5e4ad209c156c9f49a4e5c",
+      "bytes": 398563
+    },
+    {
+      "file": "reel.mp4",
+      "sha256": "16ca91acce8bea7b9c9ff808e60aa59873bfc2171f5b0f1dd3dc741f304125c8",
+      "bytes": 5844003
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "84e018e04da4f6e7cb29136c2a897444667c6dd7b9c4f412fda07f8b78153617",
+      "bytes": 7244
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "f9340225ddbba72dda303f94aba998420fc24aab8b54bbc44cfa66a173da18c6",
+      "bytes": 363567
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "aaf2b224c9521baef3f8baaf0b46446b58282edb9cfb3eae31dd8aacea2867b5",
+      "bytes": 452061
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "8eacc478d67aa13f527b95850a90289c02f7c3cc83d2ca172cb46f5fbcecf96a",
+      "bytes": 310824
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "b4179a6ccbdffd6b88fc7c6db97cf98e5452dce7b8930ddb9d8fcde9c4123e46",
+      "bytes": 578513
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 22.58,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

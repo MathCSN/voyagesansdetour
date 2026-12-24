@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 3,
+  "id": "ig-japon-budget-2-semaines-2027-01-01",
+  "kind": "reel",
+  "channel": "instagram",
+  "format": "liste",
+  "destination": "Japon",
+  "title": "Budget Japon, 2 semaines : les chiffres à connaître",
+  "targetUrl": "https://voyagesansdetour.fr/japon/japon-budget-2-semaines/",
+  "publishAt": "2027-01-01T17:00:00Z",
+  "review": {
+    "status": "reviewed_for_render",
+    "checkedAt": "2026-12-24T12:37:36Z",
+    "validUntil": "2027-01-23T12:37:36Z",
+    "method": "Généré automatiquement (auto_social.py) depuis la page publiée du guide relevée le 24/12/2026 : chaque chiffre, étape ou ligne de tableau est cité mot pour mot ; photos et vidéos réelles sous licence libre, aucune image ni vidéo générée par IA ; garde-fous de production.py passés avant la mise en file."
+  },
+  "sources": {
+    "file": "auto/ig-japon-budget-2-semaines-2027-01-01/sources.json",
+    "sha256": "435741df4684ef8896b2e5c68d8be1a7eef815253b0fa3121cc4f2c2791fd663"
+  },
+  "photos": {
+    "file": "auto/ig-japon-budget-2-semaines-2027-01-01/photos.json",
+    "sha256": "21cb1b2757a5b2875b90a681b1eccb6e77a33c19d38c4055706f296088187844"
+  },
+  "caption": {
+    "hook": "💶 Budget Japon 2 semaines : de 870 à 1 370 € sans le vol, poste par poste (prix 2026)",
+    "lines": [
+      "💶 44 620 ¥ : Tokyo–Kyoto–Hiroshima–Tokyo en billets à l’unité (≈ 252 €), contre 80 000 ¥ (≈ 453 €) pour un JR Pass 14 jours",
+      "💶 3 000 à 5 000 ¥ : une nuit en capsule ; 7 000 à 20 000 ¥ la chambre en business hôtel (relevé de mars 2025)",
+      "💶 500 à 1 500 ¥ : un bol de ramen ; un menu teishoku coûte 1 000 à 2 000 ¥ (relevé de juin 2025)",
+      "💶 176,77 ¥ pour 1 € au taux de référence de la BCE du 6 novembre 2026, base de toutes les conversions"
+    ],
+    "cta": "📌 Enregistrez ce reel pour votre voyage. 🔗 Prix, horaires et détails : le guide complet est en lien dans la bio.",
+    "hashtags": [
+      "#Japon",
+      "#VoyageJapon",
+      "#VoyagePasCher",
+      "#VoyageSansDetour"
+    ]
+  },
+  "scenes": [
+    {
+      "photo": "japon-tokyo-shibuya",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "hook",
+      "kicker": "Japon",
+      "headline": [
+        "Budget Japon,",
+        "2 semaines",
+        "*4 chiffres à connaître*"
+      ],
+      "seconds": 2.2,
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "Deux semaines au Japon coûtent environ 870 € en version serrée et 1 370 € en version confort, par personne, vol non compris."
+        }
+      ],
+      "tag": "Guide Japon · sources du 19/12/2026",
+      "alt": "Le carrefour de Shibuya, à Tokyo."
+    },
+    {
+      "photo": "japon-shinkansen-n700s-fuji",
+      "focus": [
+        0.36,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Japon",
+      "headline": [
+        "*44 620 ¥*"
+      ],
+      "seconds": 3.9,
+      "detail": "Tokyo–Kyoto–Hiroshima–Tokyo en billets à l’unité (≈ 252 €)",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "44 620 ¥ Tokyo–Kyoto–Hiroshima–Tokyo en billets à l’unité (≈ 252 €)"
+        }
+      ],
+      "tag": "Guide Japon · sources du 19/12/2026",
+      "badge": "1/4",
+      "alt": "Un shinkansen N700S devant le mont Fuji, sur la ligne Tōkaidō entre Tokyo et Kyoto."
+    },
+    {
+      "photo": "japon-osaka-dotonbori",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Japon",
+      "headline": [
+        "*3 000 à 5 000 ¥*"
+      ],
+      "seconds": 2.4,
+      "detail": "une nuit en capsule",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "3 000 à 5 000 ¥ une nuit en capsule ; 7 000 à 20 000 ¥ la chambre en business hôtel (relevé de mars 2025)"
+        }
+      ],
+      "tag": "Guide Japon · chiffre de mars 2025",
+      "badge": "2/4",
+      "alt": "Les enseignes lumineuses du canal de Dotonbori, à Osaka."
+    },
+    {
+      "photo": "japon-kyoto-kiyomizu",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Japon",
+      "headline": [
+        "*500 à 1 500 ¥*"
+      ],
+      "seconds": 3.8,
+      "detail": "un bol de ramen ; un menu teishoku coûte 1 000 à 2 000 ¥",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "500 à 1 500 ¥ un bol de ramen ; un menu teishoku coûte 1 000 à 2 000 ¥ (relevé de juin 2025)"
+        }
+      ],
+      "tag": "Guide Japon · chiffre de juin 2025",
+      "badge": "3/4",
+      "alt": "Des promeneuses en yukata devant la porte nord du Kiyomizu-dera, à Kyoto."
+    },
+    {
+      "photo": "japon-hiroshima-miyajima",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "fact",
+      "kicker": "Japon",
+      "headline": [
+        "*176,77 ¥*"
+      ],
+      "seconds": 3.9,
+      "detail": "pour 1 € au taux de référence de la BCE du 6 novembre 2026",
+      "facts": [
+        {
+          "source": "guide",
+          "excerpt": "176,77 ¥ pour 1 € au taux de référence de la BCE du 6 novembre 2026"
+        }
+      ],
+      "tag": "Guide Japon · sources du 19/12/2026",
+      "badge": "4/4",
+      "alt": "Le grand torii flottant d’Itsukushima, sur l’île de Miyajima."
+    },
+    {
+      "photo": "japon-nara-todaiji-bouddha",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "layout": "cta",
+      "kicker": "Le guide complet",
+      "headline": [
+        "Budget Japon,",
+        "2 semaines"
+      ],
+      "seconds": 2.4,
+      "note": "Enregistrez cette vidéo pour votre voyage",
+      "button": "voyagesansdetour.fr",
+      "alt": "Le Grand Bouddha de bronze du Tōdai-ji, à Nara."
+    }
+  ],
+  "musicStart": 8,
+  "assets": {
+    "regular": {
+      "file": "assets/dmsans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+    },
+    "bold": {
+      "file": "assets/dmsans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/dmsans-OFL.txt",
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+    },
+    "serif": {
+      "file": "assets/playfair.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/playfairdisplay-OFL.txt",
+        "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+      },
+      "sha256": "adefc53e7b3d483f1fa5e85edd82b7689ca79db25a1f6786bd7949cdcfeec601"
+    },
+    "fallbackRegular": {
+      "file": "assets/notosans-regular.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823"
+    },
+    "fallbackBold": {
+      "file": "assets/notosans-bold.ttf",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "file": "assets/notosans-OFL.txt",
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "sha256": "1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913"
+    },
+    "music": {
+      "file": "assets/happy-alley.mp3",
+      "sha256": "f598c8ee624f1db9a2cd38886524a40baff4ce730dcf999c0763791268fa8265",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commercialUseAllowed": true,
+      "title": "Happy Alley",
+      "author": "Kevin MacLeod",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482",
+      "provenance": {
+        "file": "evidence/happy-alley-provenance.json",
+        "sha256": "5a2ba8f3dba28b0a748b00089d3854db1fde92213429823746f6d01805f904ac"
+      }
+    }
+  }
+}

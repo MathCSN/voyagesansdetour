@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "contentId": "ig-yucatan-itineraire-10-jours-2027-01-05",
+  "status": "rendered_not_published",
+  "fingerprint": "bc97102af99c2a7ba5dcdb701ec820e6b2b4b2830274f69084e46552d874b80a",
+  "createdAt": "2026-12-24T12:42:14.590665Z",
+  "renderFinishedAt": "2026-12-24T12:42:44.327914Z",
+  "rendererContractVersion": 4,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": "liste",
+  "kind": "reel",
+  "channel": "instagram",
+  "publishAt": "2027-01-05T18:00:00Z",
+  "reviewValidUntil": "2027-01-23T12:37:36Z",
+  "sourceCheckedOn": "2026-12-24",
+  "targetUrl": "https://voyagesansdetour.fr/mexique/yucatan-itineraire-10-jours/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/mexique/yucatan-itineraire-10-jours/"
+  ],
+  "photos": {
+    "yucatan-merida-cathedrale": {
+      "licence": "CC BY 2.0",
+      "author": "xiquinhosilva",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:M%C3%A9rida_de_Yucat%C3%A1n_2023_-_5.jpg"
+    },
+    "yucatan-tulum": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Martin Falbisoner",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_04.JPG"
+    },
+    "yucatan-cenote": {
+      "licence": "CC BY 2.0",
+      "author": "Shinya Suzuki",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cenote_Ik_Kil,_Yucatan,_Dec_2011_-_06.jpg"
+    },
+    "yucatan-el-castillo": {
+      "licence": "CC BY 4.0",
+      "author": "C13m3n7",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kukulcan,_Chichen_Itza.jpg"
+    },
+    "yucatan-tren-maya-merida": {
+      "licence": "CC BY-SA 4.0",
+      "author": "ProtoplasmaKid",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tren_X%27Trapolis_Ts%C3%ADimin_K%E2%80%99%C3%A1ak_arribando_a_la_estaci%C3%B3n_M%C3%A9rida_Teya.jpg"
+    },
+    "yucatan-uxmal-pyramide": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Ulrich Dus",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Archaeological_and_Cultural_Heritage_-_Pir%C3%A1mide_del_Adivino,_Uxmal,_Mexico.jpg"
+    }
+  },
+  "clips": {},
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 19.6,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "videoBitrateBps": 3309097,
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "audioBitrateBps": 97531,
+    "fullDecodePassed": true,
+    "loudness": {
+      "integratedLufs": -16.2,
+      "truePeakDbfs": -3.9
+    }
+  },
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "11a4dab9b3ffa5a158a7879f10b521edce931ed577303a7ac5114dd04dde15c2",
+      "bytes": 245284
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "79912b3e21d3fce4e9e5199ea530782aa340b45b87d571eece516123ed626521",
+      "bytes": 3120
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "encode.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "e36944b9d31032b8a2eb5cfbeeb5fedfb40685404fbe3e233f6706ac0b1a825c",
+      "bytes": 963
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "poster.jpg",
+      "sha256": "37f67eebb02fc6c325a3bffd07d9fb6ddd67e15b1af9f676ec998692fabb2d81",
+      "bytes": 384981
+    },
+    {
+      "file": "reel.mp4",
+      "sha256": "0d8d89ecffddfd40e0664c02773e94f0329daf3592aff2d9b1a57098e5f54837",
+      "bytes": 8369489
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "3ce3ad875526ff5131812b9befafbaaa3a3f38b832fed7f2e4763c9355494f5f",
+      "bytes": 8043
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "db5afc60c559efc14bdb6a198eb8d42f3df342a311be1b16ae5b4fa46d469b36",
+      "bytes": 351781
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "fabe443ab7d2d9de488a605f8af34e6d5449390390b303b6437a6fd16b027a38",
+      "bytes": 398163
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "b98eef2e7af01d6902f25fdca8961693d94e39d52cf3f4f6c300c5a4daa7c6ac",
+      "bytes": 428985
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "898277398bd38ba80ea4e4454e588718c91e5a3f5b422269d52c7896458d161e",
+      "bytes": 442215
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "82bb45715f9a75f1375a0c5a94d100bbc350e5a754c9651c446cabf38684d583",
+      "bytes": 414316
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "259ea4076f26bba13efd7be2e86fcb6b6faac9a1d6d227edb7d2ca63acefeb84",
+      "bytes": 438288
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 29.324,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

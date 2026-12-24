@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-24",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/royaume-uni/londres-noel-marches/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Londres en décembre 2026 : Winter Wonderland, patinoires et métro plafonné à 8,90 £",
+      "retrievedAt": "2026-12-24T12:37:36Z",
+      "snapshot": {
+        "file": "auto/ig-londres-noel-marches-2027-01-08/guide.txt",
+        "sha256": "8a2787c2deeebf289411b7128251511812851779bf201658693b76ca2e93f5bd"
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "contentId": "igc-laponie-budget-rovaniemi-2027-01-14",
+  "status": "rendered_not_published",
+  "fingerprint": "e4eb60b8ba19a515518fea248a5d335f4c2b7b80c1cf771d3226aa075b7168d2",
+  "createdAt": "2026-12-24T12:42:44.465426Z",
+  "renderFinishedAt": "2026-12-24T12:42:45.769810Z",
+  "rendererContractVersion": 3,
+  "rendererSha256": "2cad356cfe58db78ba8eab495c75f2214f6822b0f2c19268adc45204314934b1",
+  "drawingSha256": "b78990f497d03baf754e3b2b68a795a5e9d3b91a0b6a2f8dad2ebcd7fec2907c",
+  "motionSha256": "9029b7f552929c69dcdcea595e65d9cc3bc8b872113b850e5a74010252289f08",
+  "format": null,
+  "kind": "carousel",
+  "channel": "instagram",
+  "publishAt": "2027-01-14T08:00:00Z",
+  "reviewValidUntil": "2027-01-23T12:37:36Z",
+  "sourceCheckedOn": "2026-12-24",
+  "targetUrl": "https://voyagesansdetour.fr/finlande/laponie-budget-rovaniemi/",
+  "voice": null,
+  "presenter": null,
+  "sourceUrls": [
+    "https://voyagesansdetour.fr/finlande/laponie-budget-rovaniemi/"
+  ],
+  "photos": {
+    "laponie-aurore": {
+      "licence": "CC BY-SA 4.0",
+      "author": "WikiLucas00",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Saana_fell.jpg"
+    },
+    "laponie-train-nuit-rovaniemi": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Tyg728",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sleeper_train_in_Rovaniemi_railway_station_20170201.jpg"
+    },
+    "laponie-bureau-pere-noel": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Floppyjb",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village.jpg"
+    },
+    "laponie-traineau-renne": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Yair Haklai",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Reindeer_Sleigh_Ride-Lapland.jpg"
+    },
+    "laponie-huskies-rovaniemi": {
+      "licence": "CC0",
+      "author": "darkroomsg (Unsplash)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dog_sledding_in_Rovaniemi_(Unsplash).jpg"
+    },
+    "laponie-cabane-neige-rovaniemi": {
+      "licence": "CC BY-SA 4.0",
+      "author": "Kim.schnackenberg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Schneebedeckte_H%C3%BCtte_in_Rovanimie,_Lapland,_Finland._24.02.2019.jpg"
+    }
+  },
+  "clips": {},
+  "video": null,
+  "files": [
+    {
+      "file": "apercu.jpg",
+      "sha256": "af293a546f1a38dc9d78405359bb707c032344ec4a8999aa95e36572b60679d7",
+      "bytes": 173876
+    },
+    {
+      "file": "credits.txt",
+      "sha256": "9a3073a64c62e647436a42ea208cbdce31b712225d2b9c04a321f753147cb7e0",
+      "bytes": 2645
+    },
+    {
+      "file": "dmsans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "bytes": 4482
+    },
+    {
+      "file": "legende.txt",
+      "sha256": "b402ea7e9a2d7c88c3fbd8ac572bd219193e574462d095a026dd916a84738590",
+      "bytes": 805
+    },
+    {
+      "file": "notosans-OFL.txt",
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+      "bytes": 4396
+    },
+    {
+      "file": "playfairdisplay-OFL.txt",
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+      "bytes": 4449
+    },
+    {
+      "file": "scenario.json",
+      "sha256": "12ce2f6182ed5af95cdb6936e951c7eb3799e53c4e547013e6f6b9d898c16677",
+      "bytes": 7060
+    },
+    {
+      "file": "scene-01.jpg",
+      "sha256": "2ebd43d69a49d92b41c8d4400988fad8657bad8b6a275acedc9f6dea59b6018f",
+      "bytes": 177005
+    },
+    {
+      "file": "scene-02.jpg",
+      "sha256": "3b1b78391b5f560c27c0bfb0bee61197b7875365173fbaf9953925aa1e516709",
+      "bytes": 179220
+    },
+    {
+      "file": "scene-03.jpg",
+      "sha256": "81564c040f97ac901161549251ba6d1ee4e5448a2dd1ae8996d990fcaeca9344",
+      "bytes": 286481
+    },
+    {
+      "file": "scene-04.jpg",
+      "sha256": "11ed3d67d873b0b982c47ccf62cf263c4c56823da5525b24c0e5232dd122fbc7",
+      "bytes": 319172
+    },
+    {
+      "file": "scene-05.jpg",
+      "sha256": "791669f0b99dbbc91a9fab1613140afa4347eee2326e4d0ee495490e6aedce6d",
+      "bytes": 200252
+    },
+    {
+      "file": "scene-06.jpg",
+      "sha256": "02e88dba07c1267967e0a1fb249bd8514bf9c0bdb0435d870c06b6c994455326",
+      "bytes": 346355
+    }
+  ],
+  "runtime": {
+    "wallSeconds": 0.897,
+    "encoderThreads": 2,
+    "pillowVersion": "11.3.0",
+    "ffmpegVersion": null
+  },
+  "publication": {
+    "uploaded": false,
+    "scheduled": false,
+    "published": false,
+    "readyForAutomaticImport": false
+  },
+  "cost": {
+    "newPaidService": false,
+    "providerCalls": 0,
+    "monetarySpendEur": 0
+  }
+}

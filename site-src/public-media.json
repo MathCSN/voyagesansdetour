@@ -3778,6 +3778,213 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "ig-algarve-sans-voiture-train-2027-01-10",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "16ca91acce8bea7b9c9ff808e60aa59873bfc2171f5b0f1dd3dc741f304125c8",
+          "bytes": 5844003
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "1d4774b2e68246c31a2572dff30510acea3fb211dc5e4ad209c156c9f49a4e5c",
+          "bytes": 398563
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "fcaaf299af30fbf52bef86c5aec71afdfc06b25c9d2270b0838db72967b6a332",
+          "bytes": 2331
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "ig-japon-budget-2-semaines-2027-01-01",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "4d49ca2f3e6bc7cb0c8e956ea83e7df174c3e84d0c731eacbb954325adeb7bd6",
+          "bytes": 8636002
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "d960dfecda8ef627fc3c93c517301629f764b5eba7885a2826cf5e2a75a22b55",
+          "bytes": 656461
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "4d87f447fa09ba6e0429a8252648e4d9d0b76dd00248d5520b902308a53ef914",
+          "bytes": 3257
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "ig-lisbonne-porto-train-2027-01-03",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "f35b95b09efa48d46b2200a8492e5958db9bdaefdf93671acc4a9d76b8180014",
+          "bytes": 6693077
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "2a1aa4ce7a8e4006ec7733f492c2145495bf8d2569ec8054bfed82bd7889e2a6",
+          "bytes": 390392
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "7014e894298510e66eebcfd5c6b96e0dc90ca5ac7d7ee6330e5f929b9204e131",
+          "bytes": 3079
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "ig-londres-noel-marches-2027-01-08",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "16a1f7e83390e7b16eb5cfed4f1c65caaee4892c662f2eb528d5678c70b4ee76",
+          "bytes": 8764197
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "794b3477694e32131416b1a311159621f7422a77cbf20c061ddea3cd0af9dea2",
+          "bytes": 485408
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "4cd0245680c3b0dc7746922721d1e8dbc1b92816f9fb217674fdcda083d5664e",
+          "bytes": 3236
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "ig-yucatan-itineraire-10-jours-2027-01-05",
+      "approved": true,
+      "files": [
+        {
+          "name": "reel.mp4",
+          "sha256": "0d8d89ecffddfd40e0664c02773e94f0329daf3592aff2d9b1a57098e5f54837",
+          "bytes": 8369489
+        },
+        {
+          "name": "poster.jpg",
+          "sha256": "37f67eebb02fc6c325a3bffd07d9fb6ddd67e15b1af9f676ec998692fabb2d81",
+          "bytes": 384981
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "79912b3e21d3fce4e9e5199ea530782aa340b45b87d571eece516123ed626521",
+          "bytes": 3120
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "igc-laponie-budget-rovaniemi-2027-01-14",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "2ebd43d69a49d92b41c8d4400988fad8657bad8b6a275acedc9f6dea59b6018f",
+          "bytes": 177005
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "3b1b78391b5f560c27c0bfb0bee61197b7875365173fbaf9953925aa1e516709",
+          "bytes": 179220
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "81564c040f97ac901161549251ba6d1ee4e5448a2dd1ae8996d990fcaeca9344",
+          "bytes": 286481
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "11ed3d67d873b0b982c47ccf62cf263c4c56823da5525b24c0e5232dd122fbc7",
+          "bytes": 319172
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "791669f0b99dbbc91a9fab1613140afa4347eee2326e4d0ee495490e6aedce6d",
+          "bytes": 200252
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "02e88dba07c1267967e0a1fb249bd8514bf9c0bdb0435d870c06b6c994455326",
+          "bytes": 346355
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "9a3073a64c62e647436a42ea208cbdce31b712225d2b9c04a321f753147cb7e0",
+          "bytes": 2645
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
     }
   ]
 }

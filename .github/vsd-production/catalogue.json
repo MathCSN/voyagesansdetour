@@ -390,6 +390,42 @@
       "notBefore": "2026-12-21T13:12:28Z",
       "file": "scenarios/fb-japon-itineraire-2-semaines-2027-01-10.json",
       "sha256": "711782cb72ac54359c2469c616e6e92bc53297e92b7709adb3c16759f3031891"
+    },
+    {
+      "contentId": "ig-algarve-sans-voiture-train-2027-01-10",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/ig-algarve-sans-voiture-train-2027-01-10.json",
+      "sha256": "84e018e04da4f6e7cb29136c2a897444667c6dd7b9c4f412fda07f8b78153617"
+    },
+    {
+      "contentId": "ig-japon-budget-2-semaines-2027-01-01",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/ig-japon-budget-2-semaines-2027-01-01.json",
+      "sha256": "1f06d6e9dad6563c3d4abbb4124deeaefbd5cc57bd399556967e8bda6de80d61"
+    },
+    {
+      "contentId": "ig-lisbonne-porto-train-2027-01-03",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/ig-lisbonne-porto-train-2027-01-03.json",
+      "sha256": "116d2bfe77f7fd59927dc6a20eab668e31766c653500c3975297f14e8d397e5b"
+    },
+    {
+      "contentId": "ig-londres-noel-marches-2027-01-08",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/ig-londres-noel-marches-2027-01-08.json",
+      "sha256": "ef386d0ec0f3fb4d196c82ee9455ee4c28f546e1f0e393f1faf852dbc0bb08a4"
+    },
+    {
+      "contentId": "ig-yucatan-itineraire-10-jours-2027-01-05",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/ig-yucatan-itineraire-10-jours-2027-01-05.json",
+      "sha256": "3ce3ad875526ff5131812b9befafbaaa3a3f38b832fed7f2e4763c9355494f5f"
+    },
+    {
+      "contentId": "igc-laponie-budget-rovaniemi-2027-01-14",
+      "notBefore": "2026-12-24T12:37:36Z",
+      "file": "scenarios/igc-laponie-budget-rovaniemi-2027-01-14.json",
+      "sha256": "12ce2f6182ed5af95cdb6936e951c7eb3799e53c4e547013e6f6b9d898c16677"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-24",
+  "method": "Page publiée du guide relevée automatiquement ; texte visible conservé tel quel, première ligne = URL.",
+  "sources": {
+    "guide": {
+      "url": "https://voyagesansdetour.fr/portugal/lisbonne-porto-train/",
+      "publisher": "Voyage Sans Détour",
+      "title": "Lisbonne–Porto en train : 35,70 € en Alfa Pendular, jusqu’à −65 % en Promo",
+      "retrievedAt": "2026-12-24T12:37:36Z",
+      "snapshot": {
+        "file": "auto/ig-lisbonne-porto-train-2027-01-03/guide.txt",
+        "sha256": "8f207c33bf96b042678fe0452838298e35ff592505b2eb8aa50c8744f2a33ac9"
+      }
+    }
+  }
+}

@@ -828,6 +828,105 @@
       "itemIds": [
         "vsd-production:facebook:fb-japon-itineraire-2-semaines-2027-01-10:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-algarve-sans-voiture-train-2027-01-10-v1.json",
+      "fileSha256": "d187c0bf679b50a9f5910d5773926c0d4e06d9f5aee1a634826748a89d0ae650",
+      "batchId": "ig-algarve-sans-voiture-train-2027-01-10-v1",
+      "batchSha256": "7f0f26ec819b4746aaf8034ce7baffb9664d1707ff63c3981bef2264f37b41dc",
+      "itemIds": [
+        "vsd-production:instagram:ig-algarve-sans-voiture-train-2027-01-10:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-algarve-sans-voiture-train-2027-01-10-tiktok-v1.json",
+      "fileSha256": "12bbf5c1cbf999efca06f68b0184a4c0f8e8e36930d5cba5a8e268bac8b2f0a0",
+      "batchId": "ig-algarve-sans-voiture-train-2027-01-10-tiktok-v1",
+      "batchSha256": "c33b9247448e9511ab15da5756dda77aa5dd3724675264b4aafb72dcd16c7af2",
+      "itemIds": [
+        "vsd-production:tiktok:ig-algarve-sans-voiture-train-2027-01-10:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-japon-budget-2-semaines-2027-01-01-v1.json",
+      "fileSha256": "824a3910395f4567ebdfa50bcd68d89317c101e9a32eeb515de0b12e2c6c383c",
+      "batchId": "ig-japon-budget-2-semaines-2027-01-01-v1",
+      "batchSha256": "7306bc7cab68919ec970dff40ed9ac8a31a37b550c04a449bc8642caefee022e",
+      "itemIds": [
+        "vsd-production:instagram:ig-japon-budget-2-semaines-2027-01-01:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-japon-budget-2-semaines-2027-01-01-tiktok-v1.json",
+      "fileSha256": "ccf6cbcfcd646cf68fbb61361d280294a4d83717d6e35be473fcb0206826aa62",
+      "batchId": "ig-japon-budget-2-semaines-2027-01-01-tiktok-v1",
+      "batchSha256": "c0832f57d63f4795bbe45407478127e2a09ae5a6c0e09b1a5010fb2709b13566",
+      "itemIds": [
+        "vsd-production:tiktok:ig-japon-budget-2-semaines-2027-01-01:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-lisbonne-porto-train-2027-01-03-v1.json",
+      "fileSha256": "c0062236224b868824c4e3e97d2bafa2808ab194e66b16b116ca8ab90ebe0137",
+      "batchId": "ig-lisbonne-porto-train-2027-01-03-v1",
+      "batchSha256": "329f1ec6ac6716b92cdf5542e69efa3642c9a1c3b719087f90a0d5b478c8cc33",
+      "itemIds": [
+        "vsd-production:instagram:ig-lisbonne-porto-train-2027-01-03:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-lisbonne-porto-train-2027-01-03-tiktok-v1.json",
+      "fileSha256": "fa3b96f7c7b81a52c9389334e2b55f9186d84a61695f802e57909bbcc0e2f2f5",
+      "batchId": "ig-lisbonne-porto-train-2027-01-03-tiktok-v1",
+      "batchSha256": "55d44a144f5aea9c6b210424229b7423f5b5ecbd4724c4f752206dbb4627a781",
+      "itemIds": [
+        "vsd-production:tiktok:ig-lisbonne-porto-train-2027-01-03:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-londres-noel-marches-2027-01-08-v1.json",
+      "fileSha256": "9f14658d1548af5d3c3a3f000a643bcbf48ea33a2c4233fea28a20c5f6a6d014",
+      "batchId": "ig-londres-noel-marches-2027-01-08-v1",
+      "batchSha256": "f573b2ed9793a448c84dfcf0af1861021534b529442903bef8c62ee80aa53941",
+      "itemIds": [
+        "vsd-production:instagram:ig-londres-noel-marches-2027-01-08:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-londres-noel-marches-2027-01-08-tiktok-v1.json",
+      "fileSha256": "3c8bdda636becd72b1ded787cdcdc42eb632575e78a419fdb0f1dd528d3dfb16",
+      "batchId": "ig-londres-noel-marches-2027-01-08-tiktok-v1",
+      "batchSha256": "d9657ebf3b40d6e4fba2983f233305514cd1a5185b7f05a58cf4e5ff0712af4f",
+      "itemIds": [
+        "vsd-production:tiktok:ig-londres-noel-marches-2027-01-08:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-yucatan-itineraire-10-jours-2027-01-05-v1.json",
+      "fileSha256": "82b0cee6f723619b8e3ae3114725306f1cda7197c0c7a2dd0167e3b971a768eb",
+      "batchId": "ig-yucatan-itineraire-10-jours-2027-01-05-v1",
+      "batchSha256": "a1972bf8d81a15f80ed0276866fb03c92fb6aae102c0e80322accff81b22b74f",
+      "itemIds": [
+        "vsd-production:instagram:ig-yucatan-itineraire-10-jours-2027-01-05:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/ig-yucatan-itineraire-10-jours-2027-01-05-tiktok-v1.json",
+      "fileSha256": "bc12e28bd4da40f90f82ac2ca9f2d7462435323d3fd117226d7d2579ced3d5a1",
+      "batchId": "ig-yucatan-itineraire-10-jours-2027-01-05-tiktok-v1",
+      "batchSha256": "fe58fe6a1ba9fad112fd904d897313af03e1e11c4f31760fd8997a6ac3bb9ac7",
+      "itemIds": [
+        "vsd-production:tiktok:ig-yucatan-itineraire-10-jours-2027-01-05:photo-v1"
+      ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/igc-laponie-budget-rovaniemi-2027-01-14-v1.json",
+      "fileSha256": "be89df1d7b085de968cf6aeb72306e0ea0d05b9fa98b83b79c04d51e8d61104f",
+      "batchId": "igc-laponie-budget-rovaniemi-2027-01-14-v1",
+      "batchSha256": "3959fdd154c0f16f9ed4f9967838caf9bd10e0656905df8211193738390a1e3e",
+      "itemIds": [
+        "vsd-production:instagram:igc-laponie-budget-rovaniemi-2027-01-14:photo-v1"
+      ]
     }
   ],
   "retirements": [

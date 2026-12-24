@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-new-york-ou-dormir-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à New York : Midtown, Upper West Side, Lower Manhattan, Brooklyn ou Long Island City ?",
+  "pinTitle": "Où dormir à New York : un ancien bâtiment industriel de DUMBO, à Brooklyn, couvert de graffitis",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/etats-unis/new-york-ou-dormir/",
+  "articleSha256": "2a532856774da8d5b918d3c7be27c0bcf6125a10b81f9f1809c5080a1b257c8e",
+  "imageSha256": "de8b90d7e6626ee62f287c8609498a3d3bed8dca781ae607e8331345e13007d8",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "new-york-brooklyn-dumbo",
+    "author": "diego_cue",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Dumbo_Dumbo_(Down_Under_the_Manhattan_Bridge_Overpass)_at_Brooklyn_-_NYC_-_USA_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt_fr": "Un ancien bâtiment industriel de DUMBO, à Brooklyn, couvert de graffitis."
+  }
+}
