@@ -1613,6 +1613,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "Les dunes de l’erg Chebbi, près de Merzouga.",
       "credit_fr": "Hamza ZIDANE / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "new-york-grand-central",
+      "file": "photos/new-york-grand-central.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_Main_Concourse_2019-10-03_20-02.jpg",
+      "author": "Axel Tschentscher",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Le grand hall de Grand Central Terminal, à Midtown.",
+      "credit_fr": "Axel Tschentscher / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "new-york-brooklyn-dumbo",
+      "file": "photos/new-york-brooklyn-dumbo.jpg",
+      "width": 1600,
+      "height": 1071,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dumbo_Dumbo_(Down_Under_the_Manhattan_Bridge_Overpass)_at_Brooklyn_-_NYC_-_USA_-_panoramio.jpg",
+      "author": "diego_cue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Un ancien bâtiment industriel de DUMBO, à Brooklyn, couvert de graffitis.",
+      "credit_fr": "diego_cue / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "new-york-upper-west-side",
+      "file": "photos/new-york-upper-west-side.jpg",
+      "width": 1600,
+      "height": 1100,
+      "source_page": "https://commons.wikimedia.org/wiki/File:22-32_West_96th_Street.jpg",
+      "author": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "Des immeubles de l’Upper West Side.",
+      "credit_fr": "Beyond My Ken / Wikimedia Commons — CC BY-SA 4.0."
     }
   ]
 }

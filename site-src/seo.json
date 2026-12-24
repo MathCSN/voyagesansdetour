@@ -486,6 +486,26 @@
           "slug": "marrakech-3-jours"
         }
       ]
+    },
+    "new-york-ou-dormir": {
+      "title": "Où dormir à New York : quel quartier choisir en 2026",
+      "description": "Midtown, Upper West Side, DUMBO ou Long Island City : chambre moyenne à 333,71 $ en 2025, métro à 3 $ plafonné à 35 $ par semaine, AirTrain JFK à 8,75 $.",
+      "links": [
+        {
+          "phrase": "Notre guide sur New York à Noël",
+          "slug": "new-york-noel"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Où dormir à New York pour une première visite ?",
+          "answer": "Midtown pour trois nuits ou moins, l’Upper West Side pour cinq jours ou plus."
+        },
+        {
+          "question": "Combien coûte le métro de New York en 2026 ?",
+          "answer": "3 $ le trajet depuis le 4 janvier 2026, avec un plafond de 35 $ sur 7 jours glissants : après 12 trajets payés, les suivants sont gratuits."
+        }
+      ]
     }
   }
 }

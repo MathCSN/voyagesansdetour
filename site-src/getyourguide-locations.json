@@ -222,6 +222,12 @@
       "path": "londres-l57",
       "place": "Londres"
     },
+    "lower-manhattan|etats-unis": {
+      "checkedOn": "2026-12-24",
+      "country": "États-Unis",
+      "path": null,
+      "place": "Lower Manhattan"
+    },
     "luis|portugal": {
       "checkedOn": "2026-12-23",
       "country": "Portugal",
@@ -269,6 +275,12 @@
       "country": "Mexique",
       "path": null,
       "place": "Mexique"
+    },
+    "midtown|etats-unis": {
+      "checkedOn": "2026-12-24",
+      "country": "États-Unis",
+      "path": null,
+      "place": "Midtown"
     },
     "monteverde|costa-rica": {
       "checkedOn": "2026-10-24",
@@ -443,6 +455,12 @@
       "country": "Japon",
       "path": "tokyo-l193",
       "place": "Tokyo"
+    },
+    "upper-west-side|etats-unis": {
+      "checkedOn": "2026-12-24",
+      "country": "États-Unis",
+      "path": null,
+      "place": "Upper West Side"
     },
     "valladolid|mexique": {
       "checkedOn": "2026-11-11",

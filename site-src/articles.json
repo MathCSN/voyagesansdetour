@@ -1679,7 +1679,7 @@
       "aeroport-porto-centre-ville",
       "lisbonne-porto-train"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-24",
     "publishedOn": "2026-10-12",
     "updatedOn": "2026-11-12"
   },
@@ -8915,6 +8915,283 @@
       {
         "label": "Civitatis — Excursion de trois jours dans le désert de Merzouga (lu le 23/12/2026)",
         "url": "https://www.civitatis.com/fr/marrakech/excursion-trois-jours-desert-merzouga"
+      }
+    ]
+  },
+  {
+    "related": [
+      "new-york-noel",
+      "londres-noel-marches",
+      "costa-rica-itineraire-2-semaines"
+    ],
+    "sourcesCheckedOn": "2026-12-24",
+    "publishedOn": "2026-12-24",
+    "updatedOn": "2026-12-24",
+    "slug": "new-york-ou-dormir",
+    "title": "Où dormir à New York : Midtown, Upper West Side, Lower Manhattan, Brooklyn ou Long Island City ?",
+    "shortTitle": "Où dormir à New York",
+    "destination": "New York",
+    "country": "etats-unis",
+    "continent": "amerique-du-nord",
+    "category": "Où dormir",
+    "cover": "new-york-grand-central",
+    "description": "Midtown, Upper West Side, Lower Manhattan, DUMBO ou Long Island City : le quartier où dormir à New York selon vos priorités, avec le métro à 3 $ et les prix relevés en décembre 2026.",
+    "readMinutes": 7,
+    "summary": "À New York, le quartier compte moins que la ligne de métro qui passe en bas de l’hôtel. Midtown met tout à portée de pied, l’Upper West Side offre Central Park et des nuits calmes, Lower Manhattan et DUMBO regardent le pont de Brooklyn, Long Island City abaisse la note. Le point à retenir : en 2025 la chambre d’hôtel new-yorkaise coûtait 333,71 $ en moyenne, donc choisir son quartier, c’est surtout choisir où gagner de l’argent.",
+    "keyFacts": [
+      {
+        "value": "333,71 $",
+        "label": "le prix moyen d’une chambre d’hôtel à New York en 2025, à 84,1 % d’occupation (contrôleur de l’État, juillet 2026)"
+      },
+      {
+        "value": "3 $",
+        "label": "le trajet en métro ou en bus depuis le 4 janvier 2026, payé avec OMNY (carte bancaire sans contact ou téléphone)"
+      },
+      {
+        "value": "35 $",
+        "label": "le plafond sur 7 jours : après 12 trajets payés, les suivants sont gratuits"
+      },
+      {
+        "value": "8,75 $",
+        "label": "l’AirTrain de JFK, payé à la station Jamaica ou Howard Beach (site de l’aéroport, déc. 2026)"
+      },
+      {
+        "value": "3,50 $",
+        "label": "la taxe fixe par chambre et par nuit (2 $ ville, 1,50 $ État), avant les taxes en pourcentage"
+      },
+      {
+        "value": "7,25 $",
+        "label": "le CityTicket du LIRR en heure de pointe dans la ville, 5,25 $ en heure creuse, pour rejoindre Queens et Brooklyn"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : quel quartier pour qui",
+        "paragraphs": [
+          "Un séjour à New York se joue sur trois critères : la distance à pied de ce que vous voulez voir, la ligne de métro en bas de l’hôtel et le prix de la nuit. Les quartiers ci-dessous les combinent de façon très différente. Retenez d’abord une règle : une chambre à Manhattan est chère partout, et la différence entre deux quartiers du centre se joue souvent sur le confort de la rue plus que sur le tarif.",
+          "En 2025, l’hôtellerie new-yorkaise a affiché 84,1 % d’occupation et une chambre moyenne à 333,71 $, en hausse de 4,7 % sur 2024, selon le rapport du contrôleur de l’État de New York publié le 16 juillet 2026. C’est le taux d’occupation le plus haut du pays pour la troisième année de suite : réservez tôt et comparez les quartiers plutôt que les hôtels."
+        ],
+        "table": {
+          "headers": [
+            "Quartier",
+            "Pour qui",
+            "Métro et accès",
+            "Ce qu’on y gagne"
+          ],
+          "rows": [
+            [
+              "Midtown (Times Square, Grand Central)",
+              "Première visite, séjour court, arrivée tardive",
+              "Grand Central : lignes 4, 5, 6, 7 et S",
+              "Tout à pied, mais du bruit jusque tard"
+            ],
+            [
+              "Upper West Side",
+              "Couples, familles, séjour de 5 jours ou plus",
+              "Ligne 1 sous Broadway, 2 et 3 express à 72e et 96e Rue, B et C sous Central Park West",
+              "Central Park et le musée d’histoire naturelle à pied, des rues calmes"
+            ],
+            [
+              "Lower Manhattan",
+              "Vue sur le pont de Brooklyn, ferry gratuit",
+              "Ferry de Staten Island gratuit à Battery",
+              "Le pont de Brooklyn, Wall Street et le ferry"
+            ],
+            [
+              "DUMBO et Brooklyn",
+              "Ceux qui veulent la skyline en face",
+              "F à York Street, A et C à High Street",
+              "Brooklyn Bridge Park et la vue sur Manhattan"
+            ],
+            [
+              "Long Island City (Queens)",
+              "Petit budget, départ et retour tôt",
+              "7, E, F, G, M, N, W et R selon la station",
+              "Des chambres moins chères que Manhattan, un métro jour et nuit"
+            ]
+          ]
+        },
+        "tip": "Si vous ne savez pas, prenez Midtown pour 3 nuits ou moins et l’Upper West Side pour 4 nuits ou plus : le premier fait gagner du temps, le second fait gagner du calme."
+      },
+      {
+        "id": "budget-nuit",
+        "title": "Combien coûte une nuit, vraiment",
+        "paragraphs": [
+          "Le prix affiché n’est pas le prix payé. La ville de New York ajoute 2 $ par chambre et par nuit dès que la chambre dépasse 40 $, selon le département des Finances de la ville, et l’État ajoute 1,50 $ par chambre et par nuit selon l’administration fiscale de l’État. Wikivoyage ajoute les taxes en pourcentage : 8,875 % de taxe de vente et 5,875 % de taxe d’occupation hôtelière de la ville. Comptez donc plus de 15 % au-dessus du prix de la page de réservation.",
+          "Quant au prix de départ, la moyenne de 333,71 $ de l’année 2025 sert de repère. Wikivoyage donne pour Manhattan des chambres privées à 100 à 250 $ en catégorie économique, et une chambre confortable à partir de 250 $ : ce sont des relevés non datés, à lire comme un plancher, pas comme un prix à trouver en décembre.",
+          "Les nuits les moins chères tombent en janvier, en février, fin août et le dimanche soir, toujours selon Wikivoyage. Si vous êtes flexible, déplacer votre séjour hors des fêtes de fin d’année est le plus gros levier du budget. Notre guide sur New York à Noël détaille ce que coûte la période des fêtes."
+        ]
+      },
+      {
+        "id": "midtown",
+        "title": "Midtown : tout à pied, le bruit en prime",
+        "paragraphs": [
+          "Midtown est le choix de la première visite. Times Square, Grand Central, l’Empire State Building et le Rockefeller Center se rejoignent à pied, et Grand Central est desservi par les lignes 4, 5, 6, 7 et S. Le terminal est ouvert de 5 h 30 à 1 h 30 du matin et son entrée est gratuite, d’après Wikivoyage. L’Empire State Building ouvre tous les jours de 8 h à 2 h du matin.",
+          "Le prix à payer, c’est la rue. Autour de Times Square, les écrans éclairent les façades toute la nuit : demandez une chambre dans les étages hauts et du côté opposé à l’avenue. Si le calme compte, regardez plutôt Midtown East, autour de Grand Central.",
+          "Pour un séjour de trois nuits ou moins, c’est le quartier qui fait gagner le plus de temps : vous marchez au lieu de prendre le métro, et vous rentrez facilement après le théâtre."
+        ],
+        "tip": "Au retour de l’aéroport, Midtown est le plus simple à rejoindre, mais ce n’est pas le moins cher : comparez avec Long Island City avant de réserver."
+      },
+      {
+        "id": "upper-west-side",
+        "title": "Upper West Side : le quartier des longs séjours",
+        "image": "new-york-upper-west-side",
+        "paragraphs": [
+          "Wikivoyage appelle l’Upper West Side le quartier new-yorkais par excellence : des rues résidentielles, des immeubles d’avant-guerre, Central Park à l’est. C’est là qu’on dort bien après cinq jours de marche.",
+          "Le métro y est très lisible. La ligne 1 est un omnibus sous Broadway, avec des arrêts à Columbus Circle (59e Rue), Lincoln Center (66e Rue), 72e, 79e, 86e et 96e Rue. Les lignes 2 et 3, express, s’arrêtent à 72e et 96e Rue. Sous Central Park West, les B et C desservent la 81e Rue, la station du musée d’histoire naturelle (la B ne circule qu’en semaine), tandis que les A et D express ne s’arrêtent en général qu’à la 59e et à la 125e Rue.",
+          "Le musée américain d’histoire naturelle se trouve sur Central Park West, entre les 77e et 81e Rues ; le Lincoln Center, entre les 62e et 66e Rues. Les deux se font à pied depuis un hôtel du quartier."
+        ],
+        "tip": "Choisissez un hôtel à moins de cinq minutes à pied d’une station de la ligne 1 ou d’un express (72e ou 96e) : c’est ce qui fait vraiment la différence au quotidien."
+      },
+      {
+        "id": "lower-manhattan",
+        "title": "Lower Manhattan : le sud de l’île, le ferry en bas de la rue",
+        "paragraphs": [
+          "Le sud de Manhattan, appelé « Downtown » sur Wikivoyage, réunit le quartier financier de Wall Street, le pont de Brooklyn et le mémorial national du 11 septembre. Le ferry de Staten Island, gratuit, part de la pointe sud, à Battery, et donne la vue sur la statue de la Liberté sans payer d’excursion.",
+          "Il est plus éloigné de Times Square et des théâtres : prévoyez le métro pour les soirées.",
+          "Pour un premier séjour, il fonctionne bien comme deuxième étape, après trois nuits à Midtown ou sur l’Upper West Side."
+        ]
+      },
+      {
+        "id": "brooklyn-dumbo",
+        "title": "DUMBO et Brooklyn : la skyline en face",
+        "image": "new-york-brooklyn-dumbo",
+        "paragraphs": [
+          "DUMBO, « Down Under the Manhattan Bridge Overpass », est un ancien quartier industriel, au pied du pont de Brooklyn et à côté du Brooklyn Bridge Park. Deux stations le desservent : York Street (ligne F) et High Street (lignes A et C), selon Wikipédia. Le Time Out Market s’est installé en mai 2019 dans l’Empire Stores, sur Water Street.",
+          "Brooklyn a beaucoup d’hôtels : 147 en 2025, soit 32 de plus qu’en 2019 (rapport du contrôleur de l’État, juillet 2026). Le quartier convient à ceux qui préfèrent une ambiance de quartier à celle d’un décor de cinéma, et qui acceptent une correspondance de plus pour rejoindre les musées de Manhattan.",
+          "L’avantage décisif : la vue. Dormir à Brooklyn, c’est avoir la skyline de Manhattan en face, au lever du jour, depuis le parc ou la promenade."
+        ],
+        "tip": "Rentrer tard ? Le plafond de 35 $ sur 7 jours vous évite de compter chaque trajet : après 12 trajets payés, les suivants sont gratuits."
+      },
+      {
+        "id": "long-island-city",
+        "title": "Long Island City : la solution économique",
+        "paragraphs": [
+          "Long Island City, dans le Queens, est le quartier où l’on gagne de l’argent sans quitter la ville. Wikivoyage y signale des hôtels propres juste après le pont de la 59e Rue, moins chers qu’à Manhattan, et un métro qui circule jour et nuit. Le quartier est desservi par la 7, les E, F, G, M, N, W et R selon la station (Court Square–23e Rue, Queensboro Plaza, Hunters Point Avenue), d’après Wikipédia.",
+          "Sur place, il y a de quoi s’occuper : Gantry Plaza State Park, un parc de 12 acres au bord de l’East River, et le MoMA PS1, un centre d’art contemporain affilié au MoMA.",
+          "Les hôtels du Queens se sont multipliés : 37 de plus entre 2019 et 2025 selon le contrôleur de l’État. Le LIRR peut aussi servir : un CityTicket coûte 7,25 $ en heure de pointe et 5,25 $ en heure creuse dans les zones de la ville."
+        ],
+        "tip": "Pour un départ tôt vers JFK, vérifiez la ligne desservie par la station de l’hôtel avant de réserver : une seule correspondance en moins change la matinée."
+      },
+      {
+        "id": "aeroports",
+        "title": "Arriver : JFK et Newark selon le quartier",
+        "paragraphs": [
+          "Depuis JFK, l’AirTrain coûte 8,75 $ et se paie à la station Jamaica ou Howard Beach, selon le site de l’aéroport ; les enfants de moins de cinq ans voyagent gratuitement. Il relie les terminaux en moins de 10 minutes. Ensuite, Wikivoyage indique le métro (A depuis Howard Beach, E, J et Z depuis Jamaica) ou le LIRR : prenez un quartier relié à l’une de ces lignes si vous arrivez avec des valises.",
+          "Depuis Newark, Wikivoyage indique un bus NJ Transit jusqu’à Newark Penn Station puis le PATH. Jersey City, sur le PATH, fonctionne comme alternative économique si vous acceptez une correspondance de plus."
+        ]
+      },
+      {
+        "id": "budget",
+        "title": "Le budget transport, quartier par quartier",
+        "paragraphs": [
+          "Depuis le 4 janvier 2026, le métro et le bus local coûtent 3 $ le trajet (le billet Single Ride, lui, 3,50 $), et les cartes MetroCard de 7 et de 30 jours ne se vendent plus. Avec OMNY, votre carte bancaire sans contact fait office de titre, avec un plafond de 35 $ sur 7 jours glissants : vous n’avez rien à acheter à l’avance.",
+          "Cela change le calcul. Dormir à Long Island City ou à Brooklyn ajoute des trajets, mais le plafond hebdomadaire borne le coût du métro à 35 $ par personne : si l’économie sur la chambre dépasse ce montant sur la semaine, l’éloignement est gagnant."
+        ],
+        "table": {
+          "headers": [
+            "Poste",
+            "Prix relevé",
+            "Source et date"
+          ],
+          "rows": [
+            [
+              "Métro et bus local",
+              "3 $ le trajet, plafond 35 $ sur 7 jours",
+              "MTA, tarifs au 4 janvier 2026"
+            ],
+            [
+              "Billet Single Ride",
+              "3,50 $",
+              "MTA, tarifs au 4 janvier 2026"
+            ],
+            [
+              "LIRR dans la ville",
+              "7,25 $ (pointe), 5,25 $ (creuse)",
+              "MTA, tarifs au 4 janvier 2026"
+            ],
+            [
+              "AirTrain JFK",
+              "8,75 $",
+              "Site de l’aéroport JFK, déc. 2026"
+            ],
+            [
+              "Taxes fixes de nuit",
+              "3,50 $ par chambre (2 $ ville, 1,50 $ État)",
+              "Ville de New York et État, déc. 2026"
+            ],
+            [
+              "Chambre moyenne en 2025",
+              "333,71 $",
+              "Contrôleur de l’État, 16 juillet 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel est le meilleur quartier pour dormir à New York ?",
+        "answer": "Midtown pour une première visite de trois nuits ou moins, l’Upper West Side pour cinq jours ou plus. Long Island City et Brooklyn sont les options économiques."
+      },
+      {
+        "question": "Combien coûte une chambre d’hôtel à New York ?",
+        "answer": "La chambre moyenne a coûté 333,71 $ en 2025 (contrôleur de l’État de New York, juillet 2026). Ajoutez 3,50 $ de taxes fixes par nuit, plus les taxes en pourcentage."
+      },
+      {
+        "question": "Combien coûte le métro de New York en 2026 ?",
+        "answer": "3 $ le trajet depuis le 4 janvier 2026, avec un plafond de 35 $ sur 7 jours glissants : après 12 trajets payés, les suivants sont gratuits."
+      },
+      {
+        "question": "Peut-on dormir à Brooklyn ou à Long Island City ?",
+        "answer": "Oui. Brooklyn compte 147 hôtels et le Queens en a gagné 37 depuis 2019. DUMBO est desservi par les lignes F, A et C, et Long Island City par la 7, E, F, G, M, N, W et R."
+      },
+      {
+        "question": "Quand les hôtels new-yorkais sont-ils les moins chers ?",
+        "answer": "En janvier, en février, fin août et le dimanche soir, selon Wikivoyage."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MTA — tarifs 2026 : métro, bus, plafond de 7 jours, LIRR (lu le 24/12/2026)",
+        "url": "https://mta.info/fares2025"
+      },
+      {
+        "label": "Contrôleur de l’État de New York — l’hôtellerie new-yorkaise, 16 juillet 2026 (lu le 24/12/2026)",
+        "url": "https://www.osc.ny.gov/press/releases/2026/07/dinapoli-nyc-hotel-industry-among-nations-largest-strongest"
+      },
+      {
+        "label": "Ville de New York, département des Finances — taxe d’occupation hôtelière (lu le 24/12/2026)",
+        "url": "https://www.nyc.gov/site/finance/business/business-hotel-room-occupancy-tax.page"
+      },
+      {
+        "label": "Aéroport JFK — l’AirTrain : tarif et gares de paiement (lu le 24/12/2026)",
+        "url": "https://www.jfkairport.com/transportation/airtrain"
+      },
+      {
+        "label": "Wikivoyage — New York (taxes, aéroports, alternatives à Manhattan)",
+        "url": "https://fr.wikivoyage.org/wiki/New_York"
+      },
+      {
+        "label": "Wikivoyage — New York City (hébergement, saison creuse)",
+        "url": "https://en.wikivoyage.org/wiki/New_York_City"
+      },
+      {
+        "label": "Wikivoyage — Upper West Side (métro, sites)",
+        "url": "https://en.wikivoyage.org/wiki/New_York_City/Upper_West_Side"
+      },
+      {
+        "label": "Wikivoyage — Midtown (Grand Central, Empire State Building)",
+        "url": "https://en.wikivoyage.org/wiki/New_York_City/Midtown"
+      },
+      {
+        "label": "Wikipédia — DUMBO (stations, Brooklyn Bridge Park)",
+        "url": "https://en.wikipedia.org/wiki/Dumbo,_Brooklyn"
+      },
+      {
+        "label": "Wikipédia — Long Island City (lignes de métro, Gantry Plaza)",
+        "url": "https://en.wikipedia.org/wiki/Long_Island_City"
       }
     ]
   }
