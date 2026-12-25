@@ -61,7 +61,7 @@
       "place": "Bergen"
     },
     "centre|vietnam": {
-      "checkedOn": "2026-11-25",
+      "checkedOn": "2026-12-25",
       "country": "Vietnam",
       "path": null,
       "place": "Centre"
@@ -271,7 +271,7 @@
       "place": "Merzouga"
     },
     "mexique|mexique": {
-      "checkedOn": "2026-11-25",
+      "checkedOn": "2026-12-25",
       "country": "Mexique",
       "path": null,
       "place": "Mexique"
@@ -319,7 +319,7 @@
       "place": "Nord"
     },
     "nord|vietnam": {
-      "checkedOn": "2026-11-25",
+      "checkedOn": "2026-12-25",
       "country": "Vietnam",
       "path": null,
       "place": "Nord"
@@ -427,7 +427,7 @@
       "place": "Sri Lanka"
     },
     "sud|vietnam": {
-      "checkedOn": "2026-11-25",
+      "checkedOn": "2026-12-25",
       "country": "Vietnam",
       "path": null,
       "place": "Sud"
