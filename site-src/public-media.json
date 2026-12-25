@@ -3985,6 +3985,85 @@
           "bytes": 4449
         }
       ]
+    },
+    {
+      "contentId": "fb-marrakech-3-jours-2027-01-14",
+      "kind": "photos",
+      "approved": true,
+      "files": [
+        {
+          "name": "scene-01.jpg",
+          "sha256": "076f7198040c49e33eefdb6d8a00477ae1ea99f7bcdb073552d89a26a55b252e",
+          "bytes": 372478
+        },
+        {
+          "name": "scene-02.jpg",
+          "sha256": "8734a6dbb81035f90c2163a665d7523b20af831ed6db86ba10ea2ac4a933a3d8",
+          "bytes": 300432
+        },
+        {
+          "name": "scene-03.jpg",
+          "sha256": "23c6fd03167e4008bf6cfdb68c3c308a0d58be17e833115fc956eb41eaccea39",
+          "bytes": 242400
+        },
+        {
+          "name": "scene-04.jpg",
+          "sha256": "e9e0228145d314bae90f33bfff9a0b89fb701c22a419706fab9722091b6e65b7",
+          "bytes": 417060
+        },
+        {
+          "name": "scene-05.jpg",
+          "sha256": "760a6d02bf1c819811fe39570a6673f843b3df6ea20b0d7df9ed2dce6a7f39b8",
+          "bytes": 328356
+        },
+        {
+          "name": "scene-06.jpg",
+          "sha256": "056febc00685661412399cfdd803255cab7c69258117eea146eeb74d75081366",
+          "bytes": 367566
+        },
+        {
+          "name": "credits.txt",
+          "sha256": "bd3cce022fb84f91b1eeedec5a2cc5b76682fb52e94adad889f01081754b2d5c",
+          "bytes": 2572
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+          "bytes": 4482
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
+          "bytes": 4449
+        }
+      ]
+    },
+    {
+      "contentId": "pin-maroc-itineraire-10-jours",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 373012,
+          "sha256": "a6dcae1b4aa947d6b8d786eac676630e2aca63cfa9926501374bb3324ded76a3"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 337,
+          "sha256": "90acbec8c5b6bf17a3c065e414e9eb5556c5ad2b733014ecb7f9fcd0a8563f34"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

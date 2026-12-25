@@ -426,6 +426,12 @@
       "notBefore": "2026-12-24T12:37:36Z",
       "file": "scenarios/igc-laponie-budget-rovaniemi-2027-01-14.json",
       "sha256": "12ce2f6182ed5af95cdb6936e951c7eb3799e53c4e547013e6f6b9d898c16677"
+    },
+    {
+      "contentId": "fb-marrakech-3-jours-2027-01-14",
+      "notBefore": "2026-12-25T12:24:38Z",
+      "file": "scenarios/fb-marrakech-3-jours-2027-01-14.json",
+      "sha256": "c3bd83135d355789faf5134fe9cf32d1f0c5adcbd5985607f89c532cfdbf237f"
     }
   ]
 }

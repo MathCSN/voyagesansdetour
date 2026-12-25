@@ -313,6 +313,15 @@
       "publicHtmlSha256": "15be9cc57f09692fec31ab98c5c2b9faa1743a8e4bbe2f739d8ab53439723acb",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-maroc-itineraire-10-jours",
+      "admittedAt": "2026-12-25T12:26:02.970696+00:00",
+      "articleSha256": "4d0b106f2214e2ef5b42a6f3a8f5f28f81818c697d314b7f4d39aeddc37c04ec",
+      "imageSha256": "a6dcae1b4aa947d6b8d786eac676630e2aca63cfa9926501374bb3324ded76a3",
+      "publicHtmlSha256": "5dd0e47ab600969ccbb31dff472802ec0651a264fb746c3219b38a33fbacfb06",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

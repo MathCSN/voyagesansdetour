@@ -927,6 +927,15 @@
       "itemIds": [
         "vsd-production:instagram:igc-laponie-budget-rovaniemi-2027-01-14:photo-v1"
       ]
+    },
+    {
+      "path": ".github/vsd-production/reviewed-social/fb-marrakech-3-jours-2027-01-14-v1.json",
+      "fileSha256": "7e401094477861fea3c3ec023d6e2c6b79f7f56742fa4cbb4f1f2c9363ff47d2",
+      "batchId": "fb-marrakech-3-jours-2027-01-14-v1",
+      "batchSha256": "86fc04dc4147bb41d9555a9b409a91b34c8904f9ceb3ade8d18b6bd40b93a43a",
+      "itemIds": [
+        "vsd-production:facebook:fb-marrakech-3-jours-2027-01-14:photo-v1"
+      ]
     }
   ],
   "retirements": [
