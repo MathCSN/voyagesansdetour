@@ -180,6 +180,12 @@
       "path": "hanoi-l205",
       "place": "Hanoï"
     },
+    "hoan-ki|vietnam": {
+      "checkedOn": "2026-12-26",
+      "country": "Vietnam",
+      "path": null,
+      "place": "Hoan Ki"
+    },
     "japon|japon": {
       "checkedOn": "2026-12-23",
       "country": "Japon",
@@ -479,6 +485,12 @@
       "country": "Vietnam",
       "path": null,
       "place": "Vietnam"
+    },
+    "vieux-quartier|vietnam": {
+      "checkedOn": "2026-12-26",
+      "country": "Vietnam",
+      "path": null,
+      "place": "Vieux Quartier"
     },
     "winter-wonderland|royaume-uni": {
       "checkedOn": "2026-12-23",

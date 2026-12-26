@@ -1073,7 +1073,7 @@
         "image": "lisbonne-santa-justa",
         "paragraphs": [
           "La Baixa, quadrillée autour de la rua Augusta, est le quartier le plus plat du centre. Trois stations la desservent : Rossio (ligne verte), Baixa-Chiado (bleue et verte) et Terreiro do Paço (bleue), au bord du Tage. Depuis Santa Apolónia, la gare des trains pour Porto, il y a deux arrêts de ligne bleue ; depuis l’aéroport, 25 minutes jusqu’à Rossio et 31 jusqu’à Baixa-Chiado, avec un changement à Alameda.",
-          "Juste au-dessus, le Chiado aligne cafés, librairies et théâtres, avec le tram 28 qui s’arrête place Luís de Camões. On y monte depuis la Baixa par les escalators de la station Baixa-Chiado plutôt que par les rues en pente, l’ascenseur de Santa Justa étant fermé. Pour un premier séjour de trois ou quatre nuits, c’est la base la plus simple : tout se fait à pied ou à un arrêt de métro.",
+          "Juste au-dessus, le Chiado aligne cafés, librairies et théâtres, avec le tram 28 qui s’arrête place Luís de Camões. On y monte depuis la Baixa par les escalators de la station Baixa-Chiado plutôt que par les rues en pente ; les ascenseurs de Glória et de Lavra, eux, sont fermés temporairement (Carris, relevé du 26/12/2026). Pour un premier séjour de trois ou quatre nuits, c’est la base la plus simple : tout se fait à pied ou à un arrêt de métro.",
           "Pour la nuit du 25 novembre 2026, le Pestana CR7, rua do Comércio, affichait 159 € la chambre pour deux sans petit-déjeuner ; au Chiado, le Bairro Alto Hotel, un 5 étoiles de la place Luís de Camões, demandait 484,50 € petit-déjeuner compris."
         ]
       },
@@ -1303,8 +1303,8 @@
       "portugal-sans-voiture-bagages",
       "lisbonne-ou-porto"
     ],
-    "sourcesCheckedOn": "2026-11-12",
-    "updatedOn": "2026-11-12"
+    "sourcesCheckedOn": "2026-12-26",
+    "updatedOn": "2026-12-26"
   },
   {
     "slug": "aeroport-porto-centre-ville",
@@ -3197,9 +3197,9 @@
       "japon-itineraire-2-semaines",
       "costa-rica-itineraire-2-semaines"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-26",
     "publishedOn": "2026-10-24",
-    "updatedOn": "2026-11-12",
+    "updatedOn": "2026-12-26",
     "slug": "thailande-itineraire-2-semaines",
     "title": "Thaïlande en 2 semaines : Bangkok, Chiang Mai en train de nuit et la mer d’Andaman (prix 2026)",
     "shortTitle": "La Thaïlande en 2 semaines",
@@ -3225,8 +3225,8 @@
         "label": "le Grand Palais de Bangkok et le Wat Phra Kaew, de 8 h 30 à 16 h 30 (≈ 13 €)"
       },
       {
-        "value": "330 bahts",
-        "label": "le minibus Phantip de Surat Thani à Krabi, 6 départs de 9 h à 16 h 30, 3 h de route"
+        "value": "290 bahts",
+        "label": "le minibus Phantip de Surat Thani à Krabi (Seat61, déc. 2026), 6 départs de 9 h à 16 h 30, 3 h"
       },
       {
         "value": "450 bahts",
@@ -3307,7 +3307,7 @@
         "id": "andaman",
         "title": "Jours 7 à 13 — Krabi, Railay et les îles Phi Phi",
         "paragraphs": [
-          "Pour rejoindre la mer d’Andaman sans avion, reprenez l’autorail de jour n° 8 (Chiang Mai 7 h 30, Bangkok 17 h 40), puis le train de nuit n° 85 à 19 h 50, qui arrive à Surat Thani à 6 h 23 : la couchette climatisée de 2e classe coûte 714 bahts en haut et 804 bahts en bas. La gare est à Phun Phin, hors du centre ; les minibus Phantip partent de leur agence en ville à 9 h, 10 h 30, 12 h, 13 h 30, 15 h et 16 h 30, et arrivent à la gare routière de Krabi 3 heures plus tard, pour 330 bahts.",
+          "Pour rejoindre la mer d’Andaman sans avion, reprenez l’autorail de jour n° 8 (Chiang Mai 7 h 30, Bangkok 17 h 40), puis le train de nuit n° 85 à 19 h 50, qui arrive à Surat Thani à 6 h 23 : la couchette climatisée de 2e classe coûte 714 bahts en haut et 804 bahts en bas. La gare est à Phun Phin, hors du centre ; les minibus Phantip partent de leur agence en ville à 9 h, 10 h 30, 12 h, 13 h 30, 15 h et 16 h 30, et arrivent à la gare routière de Krabi 3 heures plus tard, pour 290 bahts selon Seat61 en décembre 2026 (330 bahts relevés chez Phantip le 12 novembre).",
           "Railay ne se rejoint qu’en bateau, la presqu’île étant fermée par la montagne : les bateaux à longue queue partent de la plage d’Ao Nang et de Krabi.",
           "Andaman Wave Master relie Krabi, depuis l’embarcadère de Klong Jilad, aux îles Phi Phi à 9 h et 13 h, en 2 h le matin et 2 h 30 l’après-midi, pour 450 bahts, et Phuket, depuis Rassada, à 8 h 30 et 13 h 45 pour 700 bahts en classe standard. Maya Bay, la plage du film La Plage, ferme chaque année du 1er août au 30 septembre ; l’entrée du parc national se paie en plus, et elle est souvent comprise dans le prix des excursions."
         ],
@@ -3341,7 +3341,7 @@
       },
       {
         "question": "Combien de temps peut-on rester en Thaïlande sans visa ?",
-        "answer": "30 jours pour un Français depuis le 15 septembre 2026, contre 60 jours auparavant, pour du tourisme (France Diplomatie, mise à jour du 7 octobre 2026)."
+        "answer": "30 jours pour un Français depuis le 15 septembre 2026, contre 60 jours auparavant, pour du tourisme (France Diplomatie, mise à jour du 24 décembre 2026)."
       },
       {
         "question": "Quelle est la meilleure période pour deux semaines en Thaïlande ?",
@@ -3394,8 +3394,8 @@
         "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK"
       },
       {
-        "label": "France Diplomatie — Thaïlande, entrée et séjour (mise à jour du 7 octobre 2026)",
-        "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-entree-sejour"
+        "label": "France Diplomatie — Thaïlande, entrée et séjour (mise à jour du 24 décembre 2026)",
+        "url": "https://www.diplomatie.gouv.fr/fr/informations-par-pays/thailande/conseils-aux-voyageurs-entree-sejour"
       },
       {
         "label": "Ambassade royale de Thaïlande — Thailand Digital Arrival Card (TDAC)",
@@ -3417,9 +3417,9 @@
       "laponie-budget-rovaniemi",
       "japon-itineraire-2-semaines"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-26",
     "publishedOn": "2026-10-24",
-    "updatedOn": "2026-11-12",
+    "updatedOn": "2026-12-26",
     "slug": "new-york-noel",
     "title": "New York à Noël 2026 : le sapin du Rockefeller Center le 2 décembre, patinoires dès 0 $, Rockettes et prix",
     "shortTitle": "New York à Noël",
@@ -9192,6 +9192,229 @@
       {
         "label": "Wikipédia — Long Island City (lignes de métro, Gantry Plaza)",
         "url": "https://en.wikipedia.org/wiki/Long_Island_City"
+      }
+    ]
+  },
+  {
+    "related": [
+      "vietnam-itineraire-15-jours",
+      "vietnam-quand-partir",
+      "new-york-ou-dormir"
+    ],
+    "sourcesCheckedOn": "2026-12-26",
+    "publishedOn": "2026-12-26",
+    "updatedOn": "2026-12-26",
+    "slug": "hanoi-ou-dormir-quartiers",
+    "title": "Où dormir à Hanoï : Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest ?",
+    "shortTitle": "Où dormir à Hanoï",
+    "destination": "Hanoï",
+    "country": "vietnam",
+    "continent": "asie",
+    "category": "Où dormir",
+    "cover": "hanoi-vieux-quartier",
+    "description": "Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest : le bon quartier où dormir à Hanoï, l’aéroport à 40-60 min, le bus 86 à 45 000 VND et les prix de décembre 2026.",
+    "readMinutes": 7,
+    "summary": "À Hanoï, on dort dans le Vieux Quartier pour marcher, autour du lac Hoàn Kiếm pour le confort, à Ba Đình pour les monuments et au lac de l’Ouest pour le calme. Le piège est l’arrivée : l’aéroport de Nội Bài est à 40 à 60 minutes du centre, et un taxi non officiel peut réclamer 800 000 VND quand un Grab en coûte 300 000 à 450 000.",
+    "keyFacts": [
+      {
+        "value": "300 000 à 450 000 VND",
+        "label": "un Grab de l’aéroport au Vieux Quartier, 40 à 60 min ; 350 000 à 500 000 au taxi (déc. 2026)"
+      },
+      {
+        "value": "45 000 VND",
+        "label": "le bus 86 depuis l’aéroport, par personne, 45 à 60 min (vietnamtourism.com, déc. 2026)"
+      },
+      {
+        "value": "95 $ / 160 $",
+        "label": "la nuit moyenne en 4 et 5 étoiles à Hanoï, à 68-75 % d’occupation (VOV, mars 2026)"
+      },
+      {
+        "value": "36 rues",
+        "label": "le Vieux Quartier, entre le lac Hoàn Kiếm et le pont Long Biên ; le lac est à pied de partout"
+      },
+      {
+        "value": "Ven. 19 h → dim. minuit",
+        "label": "les rues piétonnes autour du lac Hoàn Kiếm, 25 rues et plus, chaque week-end (pas pendant le Tết)"
+      },
+      {
+        "value": "460 000 VND",
+        "label": "la couchette basse du train de nuit Hanoï → Lao Cai (Sa Pa), 7 h 35 à 7 h 50 (Seat61, nov. 2026)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : quel quartier pour qui",
+        "paragraphs": [
+          "Hanoï se visite à pied, à scooter ou en Grab, et le choix du quartier décide surtout du bruit et de l’arrivée. Le Vieux Quartier, avec ses 36 rues coincées entre le lac Hoàn Kiếm, le pont Long Biên et l’ancienne porte de la citadelle, est le plus vivant et le plus animé. Le lac de l’Ouest, au nord-ouest, est le plus calme. Entre les deux, Ba Đình aligne les grands monuments.",
+          "Côté budget, VOV relevait en mars 2026 un prix moyen d’environ 95 $ la nuit en 4 étoiles et 160 $ en 5 étoiles à Hanoï, avec 68 à 73 % et 70 à 75 % d’occupation. Wikivoyage, dont les relevés ne sont pas datés, place les dortoirs vers 7 $ et les doubles de guesthouse entre 20 et 30 $ dans le Vieux Quartier : lisez-les comme un plancher, pas comme un prix à trouver en haute saison."
+        ],
+        "table": {
+          "headers": [
+            "Quartier",
+            "Pour qui",
+            "Ce qu’on y gagne",
+            "Ce qu’on y perd"
+          ],
+          "rows": [
+            [
+              "Vieux Quartier",
+              "Première visite, petit budget, séjour de 2 à 3 nuits",
+              "Le lac et les ruelles à pied, des guesthouses dès 20 $ (Wikivoyage)",
+              "Bruit et foule jusque tard, pickpockets"
+            ],
+            [
+              "Autour du lac Hoàn Kiếm",
+              "Couples, confort, bagages lourds",
+              "Des hôtels de standing à pied du lac, les rues piétonnes du week-end",
+              "Prix plus élevés"
+            ],
+            [
+              "Ba Đình",
+              "Monuments, séjour culturel",
+              "Mausolée de Hồ Chí Minh et pagode au Pilier unique à environ 1,5 km du lac",
+              "Moins de restaurants, un peu plus loin du Vieux Quartier"
+            ],
+            [
+              "Tây Hồ (lac de l’Ouest)",
+              "Séjour long, calme, hôtels de marque",
+              "Un quartier résidentiel au bord du lac, à environ 2 km du lac Hoàn Kiếm",
+              "Il faut un Grab pour tout"
+            ]
+          ]
+        },
+        "tip": "Si vous hésitez : deux nuits dans le Vieux Quartier pour l’ambiance, puis le reste de la semaine autour du lac Hoàn Kiếm si vous voulez dormir sans bruit."
+      },
+      {
+        "id": "arrivee",
+        "title": "Arriver de l’aéroport de Nội Bài sans se faire plumer",
+        "image": "hanoi-lac-hoan-kiem",
+        "paragraphs": [
+          "Nội Bài est à environ 45 km au nord de la ville. La page de vietnamtourism.com mise à jour le 3 décembre 2026 compte 40 à 60 minutes de trajet vers le Vieux Quartier, et plus de 90 minutes aux heures de pointe du soir, sous une grosse pluie ou autour du Tết. Le Grab (voiture) coûte 300 000 à 450 000 VND, le taxi au compteur 350 000 à 500 000 VND, un transfert réservé à l’avance 500 000 à 800 000 VND.",
+          "Le bus 86 est la seule option à moins de 50 000 VND : 45 000 VND par personne selon cette page, 50 000 VND pour Wikivoyage anglais (relevé non daté). Il a peu de place pour les grosses valises et vous laisse près de la gare, d’où il faut finir en Grab ou à pied.",
+          "Le piège est à la sortie des arrivées. Wikivoyage prévient que des taxis non officiels réclament 800 000 VND ou plus, et que des chauffeurs sortent les bagages du coffre pendant que vous regardez ailleurs. Prenez un Grab depuis l’application, ou un taxi Mai Linh (vert et blanc), en vous méfiant des faux Mai Linh signalés par Wikivoyage."
+        ]
+      },
+      {
+        "id": "vieux-quartier",
+        "title": "Vieux Quartier : le plus vivant, le plus bruyant",
+        "image": "hanoi-vieux-quartier",
+        "paragraphs": [
+          "Les 36 rues du Vieux Quartier portent chacune l’ancien métier de leurs artisans. On y dort entre le lac Hoàn Kiếm et le marché Đồng Xuân, à pied de tout. C’est le quartier des petits budgets : Wikivoyage cite des doubles à 20 à 30 $ et des dortoirs à 7 à 7,50 $, sans date.",
+          "Le revers : Wikivoyage décrit un quartier « potentially noisy and busy », avec les bars de Mã Mây et de Tạ Hiện, et des pickpockets dans les rues et au marché Đồng Xuân. Demandez une chambre à l’arrière ou en étage élevé.",
+          "Autre point pratique : le week-end, de 19 h le vendredi à minuit le dimanche, plus de 25 rues autour du lac sont fermées aux voitures, selon VnExpress. Votre taxi ne pourra pas vous déposer devant la porte et vous finirez vos bagages à pied. Pendant le Tết, qui tombe le 6 février 2027, cette zone piétonne est fermée."
+        ]
+      },
+      {
+        "id": "lac-hoan-kiem",
+        "title": "Autour du lac Hoàn Kiếm : le confort à pied",
+        "paragraphs": [
+          "Autour du lac, Wikivoyage place le terminus du bus 14 et les hôtels de standing : le Sofitel Legend Metropole (250 à 400 $ la chambre, sans date) et le Capella Hanoi (350 $ la chambre standard). Le Mövenpick Hanoi Centre affiche 175 à 300 $. Ce sont des fourchettes de wiki : au 5 étoiles, VOV donne une moyenne de 160 $ pour Hanoï en mars 2026.",
+          "On y gagne le lac, le temple Ngọc Sơn et le théâtre de marionnettes sur l’eau Thăng Long, tous à pied. Le Vieux Quartier est à côté, donc vous profitez de ses restaurants sans dormir dans son bruit.",
+          "Si vous arrivez ou repartez en train, regardez aussi vers la gare : Wikivoyage cite l’Hotel Holidays (60 chambres) et l’Eternity Hotel (30 chambres), à 5 minutes à pied de la gare de Hanoï."
+        ]
+      },
+      {
+        "id": "ba-dinh",
+        "title": "Ba Đình : les grands monuments",
+        "paragraphs": [
+          "Ba Đình est le quartier administratif : le complexe du mausolée de Hồ Chí Minh, la pagode au Pilier unique et le musée Hồ Chí Minh, à environ 1,5 km du Vieux Quartier. Les hôtels de standing s’y trouvent : Wikivoyage cite le Lotte Hotel (175 à 275 $), le Pan Pacific (à partir de 130 $) et le Daewoo (411 chambres).",
+          "À l’ouest du lac, le Temple de la Littérature se visite de 8 h à 17 h tous les jours pour 70 000 VND (site officiel du temple). Il ouvre aussi le soir, de 18 h à 22 h le mercredi, le samedi et le dimanche, avec un billet distinct."
+        ]
+      },
+      {
+        "id": "tay-ho",
+        "title": "Tây Hồ, le lac de l’Ouest : le calme",
+        "paragraphs": [
+          "Le lac de l’Ouest est à environ 2 km du lac Hoàn Kiếm. C’est un quartier résidentiel et plus aisé, avec des hôtels de marque au bord de l’eau : l’InterContinental Westlake (100 à 200 $ selon Wikivoyage) et le Sheraton (à partir de 100 $). La pagode Trấn Quốc, la plus ancienne de Hanoï, est sur une île du lac.",
+          "Dormir ici suppose de prendre un Grab pour chaque sortie au Vieux Quartier. Le bus 86 dessert la zone depuis l’aéroport, ce qui évite le taxi à l’arrivée."
+        ]
+      },
+      {
+        "id": "train",
+        "title": "Dormir près de la gare, et prendre le train",
+        "paragraphs": [
+          "Hanoï a quatre gares utiles, d’après Seat61 (mise à jour du 30 novembre 2026) : la gare principale rue Lê Duẩn, où les trains de nuit pour Lao Cai partent des quais 5 à 10 ; la gare B, côté Trần Quý Cáp ; Long Biên, à environ 3 km au nord-est, pour Haiphong ; et Gia Lâm, à 6 km, pour Nanning.",
+          "Le train de nuit pour Lao Cai, porte d’entrée de Sa Pa, part à 21 h 45 (SP15), 22 h (SP3) ou 22 h 40 (SP5) et arrive entre 5 h 20 et 6 h 27, pour 7 h 35 à 7 h 50 de trajet. La couchette molle à 4 places coûte 460 000 VND en bas et 440 000 VND en haut. Pour le sud, Seat61 compte environ 12 h 30 à 13 h jusqu’à Hué (siège mou à 640 000 VND) et 32 h 45 jusqu’à Saïgon avec le SE1. Le guichet de la gare n’accepte pas les cartes étrangères : payez en dong.",
+          "Notre itinéraire du Vietnam en 15 jours détaille ces trains, et notre guide quand partir au Vietnam donne le bon mois selon les régions."
+        ]
+      },
+      {
+        "id": "metro-train-street",
+        "title": "Métro et Train Street : à ne pas compter dessus",
+        "image": "hanoi-train-street",
+        "paragraphs": [
+          "La ligne 3 du métro relie Nhổn à la gare de Hanoï en aérien depuis le 8 août 2024, mais la section souterraine, qui desservirait le centre, n’a pas de date d’ouverture confirmée : elle était à 79,5 % d’avancement en juin 2026 selon Wikipédia. Pour le centre, comptez sur vos pieds et le Grab.",
+          "Quant à la Train Street, le comité populaire de Hanoï a proposé en janvier 2026 de suspendre les trains de voyageurs entre la gare de Hanoï et Gia Lâm, et le 27 février 2026 le ministère de la Construction et la ville ont convenu de réduire leur fréquence. Aucune source lue ne confirme l’état des cafés en décembre 2026 : ne choisissez pas votre quartier pour elle."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quel est le meilleur quartier où dormir à Hanoï ?",
+        "answer": "Le Vieux Quartier pour une première visite de deux ou trois nuits, à pied du lac Hoàn Kiếm ; le lac de l’Ouest pour un séjour long et calme. Le prix moyen est de 95 $ en 4 étoiles et 160 $ en 5 étoiles (VOV, mars 2026)."
+      },
+      {
+        "question": "Combien coûte un taxi de l’aéroport de Hanoï au centre ?",
+        "answer": "Un Grab coûte 300 000 à 450 000 VND et un taxi au compteur 350 000 à 500 000 VND jusqu’au Vieux Quartier, pour 40 à 60 minutes (vietnamtourism.com, 3 décembre 2026). Le bus 86 coûte 45 000 VND."
+      },
+      {
+        "question": "Peut-on rejoindre le centre de Hanoï en métro depuis l’aéroport ?",
+        "answer": "Non. La ligne 3 ne dessert que Nhổn et la gare de Hanoï en aérien depuis le 8 août 2024 ; la section souterraine n’a pas de date d’ouverture confirmée."
+      },
+      {
+        "question": "Combien coûte le Temple de la Littérature ?",
+        "answer": "70 000 VND, tous les jours de 8 h à 17 h ; le programme du soir, le mercredi, le samedi et le dimanche de 18 h à 22 h, a un billet distinct (site officiel du temple)."
+      },
+      {
+        "question": "Combien coûte le train de nuit de Hanoï à Sa Pa ?",
+        "answer": "460 000 VND la couchette molle basse à 4 places, 440 000 VND en haut, jusqu’à Lao Cai en 7 h 35 à 7 h 50 (Seat61, 30 novembre 2026). Il faut ensuite 50 minutes de bus pour Sa Pa."
+      }
+    ],
+    "sources": [
+      {
+        "label": "vietnamtourism.com — Noi Bai airport taxi fares, Grab and private cars (mise à jour du 3 décembre 2026)",
+        "url": "https://www.vietnamtourism.com/en/noi-bai-airport-taxi-fares-grab-and-private-cars"
+      },
+      {
+        "label": "VOV via DTiNews — prix moyen des hôtels 4 et 5 étoiles à Hanoï (16 mars 2026)",
+        "url": "https://dtinews.dantri.com.vn/print/20260316073209700.htm"
+      },
+      {
+        "label": "Seat61 — Train au Vietnam : gares de Hanoï, Lao Cai, ligne de la Réunification (mise à jour du 30 novembre 2026)",
+        "url": "https://www.seat61.com/Vietnam.htm"
+      },
+      {
+        "label": "Temple de la Littérature — tarifs et horaires (site officiel, lu le 26/12/2026)",
+        "url": "https://vanmieu.gov.vn/en"
+      },
+      {
+        "label": "Wikivoyage — Hanoi (français : quartiers, gares, hôtels)",
+        "url": "https://fr.wikivoyage.org/wiki/Hanoi"
+      },
+      {
+        "label": "Wikivoyage — Hanoi (anglais : hôtels et fourchettes, bruit, taxis, sécurité)",
+        "url": "https://en.wikivoyage.org/wiki/Hanoi"
+      },
+      {
+        "label": "VnExpress — Hoan Kiem walking street, le week-end",
+        "url": "https://e.vnexpress.net/news/places/hoan-kiem-walking-street-where-hanoi-comes-alive-during-weekends-4641597.html"
+      },
+      {
+        "label": "Hanoi Times — la zone piétonne du lac est fermée pendant le Tết",
+        "url": "https://hanoitimes.vn/hoan-kiem-lake-walking-streets-shut-down-during-tet.591922.html"
+      },
+      {
+        "label": "VTV — la ligne 3 Nhon–gare de Hanoï entre en service commercial (août 2024)",
+        "url": "https://english.vtv.vn/news/nhon-hanoi-station-metro-line-begins-commercial-operation-20240811103745945.htm"
+      },
+      {
+        "label": "Wikipedia — Hanoi Metro Line 3 (avancement de la section souterraine, juin 2026)",
+        "url": "https://en.wikipedia.org/wiki/Hanoi_Metro_Line_3"
+      },
+      {
+        "label": "VnExpress — Hanoi proposes ending trains through iconic Train Street (janvier 2026)",
+        "url": "https://e.vnexpress.net/news/news/traffic/hanoi-proposes-ending-trains-through-iconic-train-street-5002535.html"
       }
     ]
   }

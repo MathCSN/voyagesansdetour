@@ -1649,6 +1649,42 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt_fr": "Des immeubles de l’Upper West Side.",
       "credit_fr": "Beyond My Ken / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "hanoi-vieux-quartier",
+      "file": "photos/hanoi-vieux-quartier.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg",
+      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_fr": "Le vieux quartier de Hanoï.",
+      "credit_fr": "Richard Mortel from Riyadh, Saudi Arabia / Wikimedia Commons — CC BY 2.0."
+    },
+    {
+      "id": "hanoi-lac-hoan-kiem",
+      "file": "photos/hanoi-lac-hoan-kiem.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Hoan_Kiem_Lake.jpg",
+      "author": "© Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_fr": "Le lac Hoan Kiem, au cœur de Hanoï.",
+      "credit_fr": "© Vyacheslav Argenberg / Wikimedia Commons — CC BY 4.0."
+    },
+    {
+      "id": "hanoi-train-street",
+      "file": "photos/hanoi-train-street.jpg",
+      "width": 1600,
+      "height": 900,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hanoi_Train_Street_(51955804948).jpg",
+      "author": "Radek Kucharski from Warsaw, Poland",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_fr": "La rue du train, à Hanoï.",
+      "credit_fr": "Radek Kucharski from Warsaw, Poland / Wikimedia Commons — CC BY 2.0."
     }
   ]
 }

@@ -287,8 +287,8 @@ class PublicBuildTest(unittest.TestCase):
         sizes=self.list_pages()
         # Moins de trois guides : la page répète surtout ses guides. Elle reste en ligne et ses liens sont suivis.
         thin=[route for route,count in sizes.items() if count<3]
-        for route in ('/mexique/','/vietnam/','/guides/budget/'):self.assertIn(route,thin)
-        for route in ('/portugal/','/europe/','/asie/','/guides/','/guides/itineraires/'):self.assertNotIn(route,thin)
+        for route in ('/mexique/','/guides/budget/'):self.assertIn(route,thin)
+        for route in ('/portugal/','/vietnam/','/europe/','/asie/','/guides/','/guides/itineraires/'):self.assertNotIn(route,thin)
         blocked=sorted('/'+str(p.parent.relative_to(self.out))+'/' for p in self.out.rglob('index.html') if 'noindex' in p.read_text())
         # /liens/ sert de page de liens aux profils sociaux ; /credits/ et /carnet/ sont des pages utilitaires.
         self.assertEqual(blocked,sorted(thin+['/liens/','/credits/','/carnet/']))

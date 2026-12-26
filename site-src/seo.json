@@ -262,6 +262,10 @@
         {
           "phrase": "la meilleure fenêtre pour un itinéraire nord-sud",
           "slug": "vietnam-quand-partir"
+        },
+        {
+          "phrase": "Posez vos valises dans le Vieux Quartier",
+          "slug": "hanoi-ou-dormir-quartiers"
         }
       ]
     },
@@ -504,6 +508,30 @@
         {
           "question": "Combien coûte le métro de New York en 2026 ?",
           "answer": "3 $ le trajet depuis le 4 janvier 2026, avec un plafond de 35 $ sur 7 jours glissants : après 12 trajets payés, les suivants sont gratuits."
+        }
+      ]
+    },
+    "hanoi-ou-dormir-quartiers": {
+      "title": "Où dormir à Hanoï : quartiers, aéroport et prix 2026",
+      "description": "Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest : l’aéroport à 40-60 min, bus 86 à 45 000 VND, Grab dès 300 000 VND, hôtel 4 étoiles à 95 $.",
+      "faq": [
+        {
+          "question": "Combien coûte un taxi de l’aéroport de Hanoï au centre ?",
+          "answer": "Un Grab coûte 300 000 à 450 000 VND et un taxi au compteur 350 000 à 500 000 VND jusqu’au Vieux Quartier, pour 40 à 60 minutes (vietnamtourism.com, 3 décembre 2026). Le bus 86 coûte 45 000 VND."
+        },
+        {
+          "question": "Combien coûte le Temple de la Littérature à Hanoï ?",
+          "answer": "70 000 VND, tous les jours de 8 h à 17 h ; le programme du soir, le mercredi, le samedi et le dimanche de 18 h à 22 h, a un billet distinct (site officiel du temple)."
+        }
+      ],
+      "links": [
+        {
+          "phrase": "Notre itinéraire du Vietnam en 15 jours",
+          "slug": "vietnam-itineraire-15-jours"
+        },
+        {
+          "phrase": "notre guide quand partir au Vietnam",
+          "slug": "vietnam-quand-partir"
         }
       ]
     }
