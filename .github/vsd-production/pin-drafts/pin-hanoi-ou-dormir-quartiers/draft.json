@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-hanoi-ou-dormir-quartiers",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Où dormir à Hanoï : Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest ?",
+  "pinTitle": "Où dormir à Hanoï : Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest ?",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/vietnam/hanoi-ou-dormir-quartiers/",
+  "articleSha256": "5af074d717cbb990f28e691dc47c8bf42dc16fd4b8cdc3ae3598baaa36ec5712",
+  "imageSha256": "c1f4152e544438a6c6ee96164379a7d2ea046687fa9bf989d01fd1f33c025fef",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "hanoi-vieux-quartier",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt_fr": "Le vieux quartier de Hanoï."
+  }
+}
