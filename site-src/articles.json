@@ -4879,7 +4879,7 @@
       "algarve-sans-voiture-train",
       "cote-amalfitaine-sans-voiture"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-28",
     "publishedOn": "2026-11-05",
     "updatedOn": "2026-11-12",
     "slug": "marrakech-3-jours",
@@ -5651,9 +5651,9 @@
       "costa-rica-itineraire-2-semaines",
       "vietnam-itineraire-15-jours"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-28",
     "publishedOn": "2026-11-11",
-    "updatedOn": "2026-11-12",
+    "updatedOn": "2026-12-28",
     "slug": "yucatan-itineraire-10-jours",
     "title": "Yucatán en 10 jours : Valladolid, Chichén Itzá, Mérida et Tulum, avec le Tren Maya",
     "shortTitle": "Yucatán en 10 jours",
@@ -5668,7 +5668,7 @@
     "keyFacts": [
       {
         "value": "697 pesos",
-        "label": "l’entrée de Chichén Itzá pour un étranger (105 pesos INAH + 592 pesos de l’État), de 8 h à 16 h"
+        "label": "l’entrée de Chichén Itzá pour un étranger (105 pesos INAH + 592 pesos de l’État), de 8 h à 17 h (dernier accès 16 h)"
       },
       {
         "value": "5 h 16",
@@ -5753,7 +5753,7 @@
         "id": "chichen-itza",
         "title": "Jour 3 : Chichén Itzá à l’ouverture, Ik Kil l’après-midi",
         "paragraphs": [
-          "Depuis le 27 mars 2026, un billet unique remplace le double paiement fédéral et d’État : 697 pesos pour un étranger, dont 105 pour l’INAH et 592 pour l’État du Yucatán, et 310 pour un Mexicain, à régler au centre d’accueil des visiteurs. Le site ouvre tous les jours de 8 h à 16 h, dernier accès à 16 h.",
+          "Depuis le 27 mars 2026, un billet unique remplace le double paiement fédéral et d’État : 697 pesos pour un étranger, dont 105 pour l’INAH et 592 pour l’État du Yucatán, et 310 pour un Mexicain, à régler au centre d’accueil des visiteurs. Le site ouvre tous les jours de 8 h à 17 h, dernier accès à 16 h, évacuation à partir de 16 h 30 (INAH, 22/12/2026).",
           "Pour arriver à l’ouverture, il faut un taxi ou un colectivo : le premier Tren Maya de Valladolid part à 8 h 45 et entre en gare de Chichén Itzá à 9 h 07, après 22 minutes et 148 pesos. Le site a déjà fermé cette année, du 19 mai au 1er juin 2026, pendant un conflit avec les artisans et vendeurs, avant de rouvrir aux mêmes horaires.",
           "Gardez l’après-midi pour le cenote Ik Kil, à 3 km : un puits entouré de lianes, ouvert tous les jours de 9 h à 17 h, à 240 pesos l’entrée, gilet de sauvetage obligatoire et casier compris. Le soir, le train repart de Chichén Itzá vers Mérida Teya à 17 h 49, 19 h 39 et 21 h 13 : 1 h 19 de trajet, dès 440,50 pesos."
         ],
@@ -5852,7 +5852,7 @@
     "faq": [
       {
         "question": "Combien coûte l’entrée de Chichén Itzá pour un étranger ?",
-        "answer": "697 pesos depuis le 27 mars 2026, dont 105 pour l’INAH et 592 pour l’État du Yucatán, en billet unique payé au centre d’accueil des visiteurs ; ouvert tous les jours de 8 h à 16 h."
+        "answer": "697 pesos depuis le 27 mars 2026, dont 105 pour l’INAH et 592 pour l’État du Yucatán, en billet unique payé au centre d’accueil des visiteurs ; ouvert tous les jours de 8 h à 17 h, dernier accès à 16 h."
       },
       {
         "question": "Comment aller de l’aéroport de Cancún à Valladolid ?",
@@ -5864,7 +5864,7 @@
       },
       {
         "question": "À quelle heure ouvre Chichén Itzá ?",
-        "answer": "À 8 h, tous les jours, avec un dernier accès à 16 h (CULTUR et INAH, relevé du 12 novembre 2026)."
+        "answer": "À 8 h, tous les jours, jusqu’à 17 h, avec un dernier accès à 16 h (INAH, mise à jour du 22 décembre 2026)."
       },
       {
         "question": "Combien coûte l’entrée des ruines de Tulum ?",
@@ -5960,7 +5960,7 @@
       "vietnam-quand-partir",
       "tenerife-quand-partir"
     ],
-    "sourcesCheckedOn": "2026-11-12",
+    "sourcesCheckedOn": "2026-12-28",
     "publishedOn": "2026-11-12",
     "updatedOn": "2026-11-12",
     "slug": "thailande-quand-partir",
