@@ -288,6 +288,15 @@
           "mediaId": "pin-maroc-itineraire-10-jours",
           "width": 1000,
           "height": 1500
+        },
+        {
+          "id": "pin-hanoi-ou-dormir-quartiers",
+          "title": "Où dormir à Hanoï : Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest ?",
+          "description": "Vieux Quartier, lac Hoàn Kiếm, Ba Đình ou lac de l’Ouest : le bon quartier où dormir à Hanoï, l’aéroport à 40-60 min, le bus 86 à 45 000 VND et les prix de décembre 2026. 📌 Enregistrez ce guide pour préparer votre voyage au Vietnam. Photo : Richard Mortel from Riyadh, Saudi Arabia — CC BY 2.0. Crédits : https://voyagesansdetour.fr/social-media/production/pin-hanoi-ou-dormir-quartiers/credits.txt",
+          "linkPath": "/vietnam/hanoi-ou-dormir-quartiers/",
+          "mediaId": "pin-hanoi-ou-dormir-quartiers",
+          "width": 1000,
+          "height": 1500
         }
       ]
     }

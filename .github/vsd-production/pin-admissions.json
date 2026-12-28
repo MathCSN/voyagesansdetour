@@ -322,6 +322,15 @@
       "publicHtmlSha256": "5dd0e47ab600969ccbb31dff472802ec0651a264fb746c3219b38a33fbacfb06",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-hanoi-ou-dormir-quartiers",
+      "admittedAt": "2026-12-28T14:34:13.417911+00:00",
+      "articleSha256": "b587ce1475713f4912edfe1844b92715b132986aa81d6d1a51bf3643bbef6883",
+      "imageSha256": "c1f4152e544438a6c6ee96164379a7d2ea046687fa9bf989d01fd1f33c025fef",
+      "publicHtmlSha256": "bb508977e94409851a8e2eb6255d1c9a4b020775799f7cd5c38845b340b8f946",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

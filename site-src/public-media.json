@@ -4064,6 +4064,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-hanoi-ou-dormir-quartiers",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 341597,
+          "sha256": "c1f4152e544438a6c6ee96164379a7d2ea046687fa9bf989d01fd1f33c025fef"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 383,
+          "sha256": "5307e29d9652cb4852dded31d6e2caa4f80ab7e943c1f3ffdc2477239140f88c"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }
