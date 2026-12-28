@@ -1592,7 +1592,7 @@
       10,
       11
     ],
-    "priority": 53,
+    "priority": 58,
     "demand": {
       "googleSuggest": 12,
       "googleTrends": 100,
@@ -1884,7 +1884,7 @@
       10,
       11
     ],
-    "priority": 48,
+    "priority": 52,
     "demand": {
       "googleSuggest": 20,
       "googleTrends": 70,
@@ -1950,7 +1950,7 @@
       1,
       2
     ],
-    "priority": 47,
+    "priority": 38,
     "demand": {
       "googleSuggest": 58,
       "googleTrends": 13,
@@ -2022,7 +2022,7 @@
       10,
       11
     ],
-    "priority": 46,
+    "priority": 50,
     "demand": {
       "googleSuggest": 61,
       "googleTrends": 4,
@@ -2238,7 +2238,7 @@
       2,
       3
     ],
-    "priority": 44,
+    "priority": 48,
     "demand": {
       "googleSuggest": 0,
       "googleTrends": 100,
@@ -2443,7 +2443,7 @@
       10,
       11
     ],
-    "priority": 43,
+    "priority": 48,
     "demand": {
       "googleSuggest": 41,
       "googleTrends": 36,
@@ -2868,7 +2868,7 @@
       2,
       3
     ],
-    "priority": 40,
+    "priority": 34,
     "demand": {
       "googleSuggest": 25,
       "googleTrends": 46,
@@ -5351,7 +5351,7 @@
       2,
       3
     ],
-    "priority": 45,
+    "priority": 50,
     "sources": [
       {
         "label": "Wikivoyage — Oman",
@@ -5823,7 +5823,7 @@
       9,
       10
     ],
-    "priority": 47,
+    "priority": 50,
     "sources": [
       {
         "label": "Wikivoyage — Sicile",
@@ -6022,7 +6022,7 @@
       2,
       3
     ],
-    "priority": 50,
+    "priority": 44,
     "sources": [
       {
         "label": "Wikivoyage — Tromsø",
@@ -7271,6 +7271,455 @@
       "tay ho",
       "°c",
       "euros"
+    ]
+  },
+  {
+    "slug": "maroc-quand-partir",
+    "country": "maroc",
+    "continent": "afrique",
+    "type": "quand-partir",
+    "destination": "Maroc",
+    "question": "Quand partir au Maroc : quel est le meilleur mois pour Marrakech, le désert, la côte atlantique et le Rif, avec les températures et les périodes de chaleur ou de pluie à éviter ?",
+    "travelMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "priority": 52,
+    "sources": [
+      {
+        "label": "Wikivoyage — Maroc",
+        "url": "https://fr.wikivoyage.org/wiki/Maroc"
+      },
+      {
+        "label": "Wikipédia — Climat du Maroc",
+        "url": "https://fr.wikipedia.org/wiki/Climat_du_Maroc"
+      },
+      {
+        "label": "Seat61 — Voyager au Maroc",
+        "url": "https://www.seat61.com/Morocco.htm"
+      }
+    ],
+    "photos": [
+      {
+        "id": "maroc-chefchaouen-medina-bleue",
+        "query": "Chefchaouen medina blue walls",
+        "must": [
+          "chefchaouen"
+        ],
+        "alt": "Les murs bleus de la médina de Chefchaouen, dans le Rif."
+      },
+      {
+        "id": "maroc-merzouga-dunes",
+        "query": "Erg Chebbi dunes Merzouga",
+        "must": [
+          "merzouga"
+        ],
+        "alt": "Les dunes de l’erg Chebbi, près de Merzouga."
+      },
+      {
+        "id": "maroc-essaouira-remparts",
+        "query": "Essaouira ramparts",
+        "must": [
+          "essaouira"
+        ],
+        "alt": "Les remparts de la médina d’Essaouira."
+      },
+      {
+        "id": "maroc-fes-cuves-chouara",
+        "query": "Chouara tannery Fez leather",
+        "must": [
+          "tann"
+        ],
+        "alt": "Les cuves de teinture de la tannerie Chouara, à Fès."
+      }
+    ],
+    "keywords": [
+      "mois",
+      "température",
+      "chaleur",
+      "désert",
+      "marrakech",
+      "pluie",
+      "hiver",
+      "été",
+      "saison",
+      "°C"
+    ]
+  },
+  {
+    "slug": "mexico-ville-4-jours",
+    "country": "mexique",
+    "continent": "amerique-du-nord",
+    "type": "itineraire",
+    "destination": "Mexico",
+    "question": "Que faire à Mexico en 4 jours : Zócalo, Coyoacán, Teotihuacán, quartiers où dormir, métro et prix des entrées ?",
+    "travelMonths": [
+      3,
+      4,
+      10,
+      11
+    ],
+    "priority": 47,
+    "sources": [
+      {
+        "label": "Wikivoyage — Mexico",
+        "url": "https://fr.wikivoyage.org/wiki/Mexico"
+      },
+      {
+        "label": "Wikipédia — Teotihuacán",
+        "url": "https://fr.wikipedia.org/wiki/Teotihuac%C3%A1n"
+      },
+      {
+        "label": "Wikipédia — Mexico",
+        "url": "https://fr.wikipedia.org/wiki/Mexico"
+      }
+    ],
+    "photos": [
+      {
+        "id": "mexico-zocalo-cathedrale",
+        "query": "Metropolitan Cathedral Mexico City Zócalo",
+        "must": [
+          "cathedral"
+        ],
+        "alt": "La cathédrale métropolitaine, sur le Zócalo de Mexico."
+      },
+      {
+        "id": "mexico-bellas-artes",
+        "query": "Palacio de Bellas Artes Mexico City",
+        "must": [
+          "bellas artes"
+        ],
+        "alt": "Le palais des Beaux-Arts de Mexico."
+      },
+      {
+        "id": "mexico-teotihuacan-soleil",
+        "query": "Pyramid of the Sun Teotihuacan",
+        "must": [
+          "teotihuac"
+        ],
+        "alt": "La pyramide du Soleil, à Teotihuacán."
+      },
+      {
+        "id": "mexico-coyoacan-casa-azul",
+        "query": "Casa Azul Coyoacán Frida Kahlo",
+        "must": [
+          "casa azul",
+          "coyoac"
+        ],
+        "alt": "La Casa Azul, à Coyoacán."
+      }
+    ],
+    "keywords": [
+      "jours",
+      "pesos",
+      "métro",
+      "coyoacán",
+      "teotihuacán",
+      "zócalo",
+      "quartier",
+      "entrée",
+      "heures",
+      "minutes"
+    ]
+  },
+  {
+    "slug": "rome-3-jours",
+    "country": "italie",
+    "continent": "europe",
+    "type": "itineraire",
+    "destination": "Rome",
+    "question": "Rome en 3 jours : Colisée, Forum, Vatican, Panthéon, Trevi, où dormir, les prix des billets et les trajets en métro ou à pied ?",
+    "travelMonths": [
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "priority": 46,
+    "sources": [
+      {
+        "label": "Parc archéologique du Colisée — Informations",
+        "url": "https://colosseo.it/en/"
+      },
+      {
+        "label": "Seat61 — Voyager en train en Italie",
+        "url": "https://www.seat61.com/Italy.htm"
+      },
+      {
+        "label": "Wikivoyage — Rome",
+        "url": "https://fr.wikivoyage.org/wiki/Rome"
+      }
+    ],
+    "photos": [
+      {
+        "id": "rome-colisee",
+        "query": "Colosseum Rome",
+        "must": [
+          "colosseum"
+        ],
+        "alt": "Le Colisée vu de l’extérieur, au cœur de Rome."
+      },
+      {
+        "id": "rome-fontaine-trevi",
+        "query": "Trevi Fountain Rome",
+        "must": [
+          "trevi"
+        ],
+        "alt": "La fontaine de Trevi et sa place, dans le centre de Rome."
+      },
+      {
+        "id": "rome-pantheon",
+        "query": "Pantheon Rome facade",
+        "must": [
+          "pantheon"
+        ],
+        "alt": "La façade et le portique du Panthéon, à Rome."
+      },
+      {
+        "id": "rome-forum-romain",
+        "query": "Roman Forum Rome",
+        "must": [
+          "forum"
+        ],
+        "alt": "Les colonnes du Forum romain, à Rome."
+      }
+    ],
+    "keywords": [
+      "jours",
+      "euros",
+      "€",
+      "colisée",
+      "forum",
+      "vatican",
+      "métro",
+      "heures",
+      "billet",
+      "minutes"
+    ]
+  },
+  {
+    "slug": "chine-itineraire-2-semaines",
+    "country": "chine",
+    "continent": "asie",
+    "type": "itineraire",
+    "destination": "Chine",
+    "question": "Quel itinéraire de deux semaines en Chine en train à grande vitesse, de Pékin à Xi’an et Shanghai, avec les durées de trajet, les visas et les paiements sur place ?",
+    "travelMonths": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "priority": 43,
+    "sources": [
+      {
+        "label": "Seat61 — Voyager en train en Chine",
+        "url": "https://www.seat61.com/China.htm"
+      },
+      {
+        "label": "Wikivoyage — Chine",
+        "url": "https://fr.wikivoyage.org/wiki/Chine"
+      }
+    ],
+    "photos": [
+      {
+        "id": "chine-grande-muraille-mutianyu",
+        "query": "Great Wall Mutianyu",
+        "must": [
+          "mutianyu"
+        ],
+        "alt": "La Grande Muraille à Mutianyu, près de Pékin."
+      },
+      {
+        "id": "chine-cite-interdite",
+        "query": "Forbidden City Beijing Hall of Supreme Harmony",
+        "must": [
+          "forbidden"
+        ],
+        "alt": "La Cité interdite, à Pékin."
+      },
+      {
+        "id": "chine-armee-terre-cuite",
+        "query": "Terracotta Army Xi'an pit",
+        "must": [
+          "terracotta"
+        ],
+        "alt": "L’armée de terre cuite, près de Xi’an."
+      },
+      {
+        "id": "chine-shanghai-bund",
+        "query": "The Bund Shanghai Pudong skyline",
+        "must": [
+          "bund"
+        ],
+        "alt": "Le Bund et les tours de Pudong, à Shanghai."
+      }
+    ],
+    "keywords": [
+      "jours",
+      "train",
+      "heures",
+      "yuan",
+      "pékin",
+      "xi’an",
+      "shanghai",
+      "visa",
+      "vitesse",
+      "minutes"
+    ]
+  },
+  {
+    "slug": "hawai-itineraire-10-jours",
+    "country": "etats-unis",
+    "continent": "amerique-du-nord",
+    "type": "itineraire",
+    "destination": "Hawaï",
+    "question": "Quel itinéraire de 10 jours à Hawaï entre Oahu, Maui et Big Island, avec les vols entre îles, la voiture de location et le prix d’entrée des parcs nationaux ?",
+    "travelMonths": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "priority": 41,
+    "sources": [
+      {
+        "label": "National Park Service — Hawaiʻi Volcanoes, tarifs",
+        "url": "https://www.nps.gov/havo/planyourvisit/fees.htm"
+      },
+      {
+        "label": "Wikipédia — Hawaï",
+        "url": "https://fr.wikipedia.org/wiki/Hawa%C3%AF"
+      }
+    ],
+    "photos": [
+      {
+        "id": "hawai-diamond-head",
+        "query": "Diamond Head Waikiki Honolulu",
+        "must": [
+          "diamond head"
+        ],
+        "alt": "Le cratère Diamond Head et Waikiki, à Honolulu."
+      },
+      {
+        "id": "hawai-na-pali",
+        "query": "Na Pali Coast Kauai",
+        "must": [
+          "na pali"
+        ],
+        "alt": "La côte de Nā Pali, sur l’île de Kauai."
+      },
+      {
+        "id": "hawai-haleakala",
+        "query": "Haleakala crater Maui",
+        "must": [
+          "haleakala"
+        ],
+        "alt": "Le cratère du Haleakalā, sur l’île de Maui."
+      },
+      {
+        "id": "hawai-kilauea",
+        "query": "Kilauea Halemaumau crater",
+        "must": [
+          "kilauea"
+        ],
+        "alt": "Le cratère du Kīlauea, sur Big Island."
+      }
+    ],
+    "keywords": [
+      "jours",
+      "dollars",
+      "$",
+      "oahu",
+      "maui",
+      "volcan",
+      "voiture",
+      "heures",
+      "île",
+      "minutes"
+    ]
+  },
+  {
+    "slug": "acores-itineraire-7-jours",
+    "country": "portugal",
+    "continent": "europe",
+    "type": "itineraire",
+    "destination": "Açores",
+    "question": "Quel itinéraire de 7 jours aux Açores à São Miguel, avec Sete Cidades, Furnas, les vols depuis la France, la voiture de location et les meilleures périodes ?",
+    "travelMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "priority": 40,
+    "sources": [
+      {
+        "label": "Visit Azores — Le site officiel",
+        "url": "https://www.visitazores.com/fr/"
+      },
+      {
+        "label": "Wikivoyage — Açores",
+        "url": "https://fr.wikivoyage.org/wiki/A%C3%A7ores"
+      },
+      {
+        "label": "Wikipédia — Açores",
+        "url": "https://fr.wikipedia.org/wiki/A%C3%A7ores"
+      }
+    ],
+    "photos": [
+      {
+        "id": "acores-sete-cidades",
+        "query": "Sete Cidades lagoon Sao Miguel",
+        "must": [
+          "sete cidades"
+        ],
+        "alt": "Les lacs de Sete Cidades, sur l’île de São Miguel."
+      },
+      {
+        "id": "acores-furnas",
+        "query": "Furnas lake Sao Miguel",
+        "must": [
+          "furnas"
+        ],
+        "alt": "Le lac de Furnas, sur l’île de São Miguel."
+      },
+      {
+        "id": "acores-ponta-delgada",
+        "query": "Ponta Delgada Azores",
+        "must": [
+          "ponta delgada"
+        ],
+        "alt": "La ville de Ponta Delgada, aux Açores."
+      },
+      {
+        "id": "acores-pico",
+        "query": "Pico mountain Azores",
+        "must": [
+          "pico"
+        ],
+        "alt": "Le volcan Pico, aux Açores."
+      }
+    ],
+    "keywords": [
+      "jours",
+      "euros",
+      "açores",
+      "são miguel",
+      "furnas",
+      "voiture",
+      "vol",
+      "heures",
+      "minutes",
+      "lac"
     ]
   }
 ]
