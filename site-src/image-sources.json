@@ -1685,6 +1685,54 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "alt_fr": "La rue du train, à Hanoï.",
       "credit_fr": "Radek Kucharski from Warsaw, Poland / Wikimedia Commons — CC BY 2.0."
+    },
+    {
+      "id": "lanzarote-timanfaya-montanas-del-fuego",
+      "file": "photos/lanzarote-timanfaya-montanas-del-fuego.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Timanfaya_-_Lanzarote_08.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Un cône volcanique rouge des Montañas del Fuego, dans le parc national de Timanfaya, à Lanzarote.",
+      "credit_fr": "H. Zell / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "lanzarote-la-geria-vignes",
+      "file": "photos/lanzarote-la-geria-vignes.jpg",
+      "width": 1600,
+      "height": 1067,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bodega_Su%C3%A1rez_-_Diama_-_La_Geria_-_Lanzarote_-_BS05.jpg",
+      "author": "Luis Miguel Bugallo Sánchez",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "Les vignes de La Geria dans leurs cuvettes de cendres volcaniques, à Lanzarote.",
+      "credit_fr": "Luis Miguel Bugallo Sánchez / Wikimedia Commons — CC BY-SA 3.0."
+    },
+    {
+      "id": "lanzarote-papagayo-plage",
+      "file": "photos/lanzarote-papagayo-plage.jpg",
+      "width": 1600,
+      "height": 1030,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lanzarote_Playas_de_Papagayo_R15.jpg",
+      "author": "Marc Ryckaert",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_fr": "La plage de Papagayo, au sud de Lanzarote.",
+      "credit_fr": "Marc Ryckaert / Wikimedia Commons — CC BY-SA 4.0."
+    },
+    {
+      "id": "lanzarote-mirador-del-rio-graciosa",
+      "file": "photos/lanzarote-mirador-del-rio-graciosa.jpg",
+      "width": 1600,
+      "height": 1075,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mirador_del_R%C3%ADo_-_Lanzarote_-_02.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_fr": "La Graciosa et le détroit du Río vus depuis le nord de Lanzarote.",
+      "credit_fr": "H. Zell / Wikimedia Commons — CC BY-SA 3.0."
     }
   ]
 }

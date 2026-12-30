@@ -217,7 +217,7 @@
       "sintra-depuis-lisbonne",
       "lisbonne-porto-train"
     ],
-    "sourcesCheckedOn": "2026-11-16",
+    "sourcesCheckedOn": "2026-12-30",
     "updatedOn": "2026-11-16"
   },
   {
@@ -648,7 +648,7 @@
       "ou-dormir-lisbonne-quartiers",
       "lisbonne-ou-porto"
     ],
-    "sourcesCheckedOn": "2026-11-16",
+    "sourcesCheckedOn": "2026-12-30",
     "updatedOn": "2026-11-16"
   },
   {
@@ -1027,7 +1027,7 @@
       "porto-3-jours-sans-voiture",
       "lisbonne-3-jours-sans-voiture"
     ],
-    "sourcesCheckedOn": "2026-11-16",
+    "sourcesCheckedOn": "2026-12-30",
     "updatedOn": "2026-11-16"
   },
   {
@@ -9415,6 +9415,306 @@
       {
         "label": "VnExpress — Hanoi proposes ending trains through iconic Train Street (janvier 2026)",
         "url": "https://e.vnexpress.net/news/news/traffic/hanoi-proposes-ending-trains-through-iconic-train-street-5002535.html"
+      }
+    ]
+  },
+  {
+    "related": [
+      "tenerife-quand-partir",
+      "andalousie-train-seville-cordoue-grenade",
+      "new-york-noel"
+    ],
+    "sourcesCheckedOn": "2026-12-30",
+    "publishedOn": "2026-12-30",
+    "updatedOn": "2026-12-30",
+    "slug": "lanzarote-que-faire",
+    "title": "Que faire à Lanzarote en 7 jours : Timanfaya à 30 €, Jameos del Agua, La Geria et Papagayo",
+    "shortTitle": "Que faire à Lanzarote",
+    "destination": "Lanzarote",
+    "country": "espagne",
+    "continent": "europe",
+    "category": "Que faire",
+    "cover": "lanzarote-timanfaya-montanas-del-fuego",
+    "description": "Une semaine à Lanzarote : Timanfaya 30 €, Cueva de los Verdes et Jameos del Agua 17 €, Mirador del Río 9 €, 17 à 21 °C en janvier et le plan jour par jour.",
+    "readMinutes": 8,
+    "summary": "En une semaine à Lanzarote, on voit les volcans de Timanfaya (30 €), les tunnels de lave de Manrique au nord (Cueva de los Verdes et Jameos del Agua, 17 € chacun), les vignes de La Geria et la plage de Papagayo. L’hiver y est doux : 20,7 °C de maximale moyenne en janvier et 203 heures de soleil. Le piège : les billets de Timanfaya et de la Cueva de los Verdes ne se vendent qu’en ligne, avec un créneau.",
+    "keyFacts": [
+      {
+        "value": "30 €",
+        "label": "Montañas del Fuego (Timanfaya), 9 h à 15 h 45, billet en ligne obligatoire (cactlanzarote.com, déc. 2026)"
+      },
+      {
+        "value": "17 €",
+        "label": "la Cueva de los Verdes (9 h 30 à 16 h 45, 50 min) et les Jameos del Agua (dès 17 €, 10 h à 18 h)"
+      },
+      {
+        "value": "82 €",
+        "label": "les cinq grands sites de César Manrique et de Timanfaya réunis, par adulte (30 + 17 + 17 + 9 + 9)"
+      },
+      {
+        "value": "20,7 °C",
+        "label": "la maximale moyenne de janvier à l’aéroport, 14,0 °C la minimale, 16 mm de pluie (AEMET, 1981-2010)"
+      },
+      {
+        "value": "203 h",
+        "label": "de soleil en janvier, 196 h en décembre, 241 h en mars (AEMET)"
+      },
+      {
+        "value": "3 € par voiture",
+        "label": "l’accès à la plage de Papagayo pour les non-résidents ; gratuit à pied ou à vélo (Wikivoyage, RTVC)"
+      }
+    ],
+    "sections": [
+      {
+        "id": "en-bref",
+        "title": "En bref : une île-volcan de 57 km sur 20, à voir en sept jours",
+        "paragraphs": [
+          "Lanzarote mesure environ 57 km de long et 20 km de large, selon Wikipédia, et son point culminant, les Peñas del Chache, ne dépasse pas 674 m. C’est une île de lave : le 1er septembre 1730, un volcan s’ouvre à Timanfaya, coule pendant six ans et enterre dix villages. L’île est réserve de biosphère de l’UNESCO depuis 1993. Résultat : des paysages noirs et rouges, des vignes plantées dans des cuvettes de cendres, et les cinq centres que l’artiste local César Manrique a creusés dans la roche.",
+          "Une semaine suffit pour tout voir sans courir : l’île se traverse en 40 minutes du nord au sud en voiture (Wikivoyage). Le calcul qui compte est ailleurs, dans les billets. Timanfaya et la Cueva de los Verdes se réservent en ligne, pour un créneau précis, et ne se vendent pas au guichet. Réservez-les avant de poser vos valises."
+        ],
+        "table": {
+          "headers": [
+            "Site",
+            "Prix (adulte)",
+            "Horaires",
+            "Compter"
+          ],
+          "rows": [
+            [
+              "Montañas del Fuego (Timanfaya)",
+              "30 €",
+              "9 h à 15 h 45",
+              "75 à 90 min"
+            ],
+            [
+              "Cueva de los Verdes",
+              "17 €",
+              "9 h 30 à 16 h 45",
+              "50 min"
+            ],
+            [
+              "Jameos del Agua",
+              "dès 17 €",
+              "10 h à 18 h (dernière entrée 17 h 15)",
+              "1 à 2 h"
+            ],
+            [
+              "Jardín de Cactus",
+              "9 €",
+              "10 h à 17 h (dernière entrée 16 h 30)",
+              "60 min"
+            ],
+            [
+              "Mirador del Río",
+              "9 €",
+              "10 h à 17 h (dernière entrée 16 h 40)",
+              "45 min"
+            ],
+            [
+              "Casa Museo del Campesino",
+              "gratuit",
+              "10 h à 18 h",
+              "50 min"
+            ]
+          ]
+        },
+        "tip": "Les 24 et 31 décembre, tous les centres ferment une heure plus tôt (cactlanzarote.com, relevé du 30 décembre 2026). Les enfants de 0 à 6 ans entrent gratuitement partout."
+      },
+      {
+        "id": "arriver",
+        "title": "Arriver et se déplacer : louez une voiture, évitez les motos",
+        "paragraphs": [
+          "L’aéroport d’Arrecife est à 5 km de la capitale. Wikivoyage donne, sans date, 12 à 24 € en taxi jusqu’à Puerto del Carmen et environ 30 € jusqu’à Playa Blanca ; une petite navette dessert le terminal vers Arrecife et Playa Honda environ deux fois par heure, pour environ 1 €. Ce sont des relevés non datés : lisez-les comme un ordre de grandeur.",
+          "Pour la semaine, la voiture est le plan le plus simple : Timanfaya, La Geria, les Jameos et le Mirador del Río sont éparpillés, et les horaires des centres s’arrêtent entre 16 h 45 et 18 h. Wikivoyage relève des locations de 9 à 50 € par jour, assurance comprise, avec des pièges classiques : frais de carburant au retour et assurance imposée au comptoir. Comparez les avis avant de réserver.",
+          "Le vent est le seul vrai danger. Wikivoyage déconseille la moto et le vélo à cause des rafales, et prévient que la côte de Famara reçoit des vents « puissants et continus » : ne vous baignez pas sur sa plage, même si les surfeurs y sont."
+        ]
+      },
+      {
+        "id": "timanfaya",
+        "title": "Timanfaya : les Montañas del Fuego, 30 € et un créneau à réserver",
+        "paragraphs": [
+          "C’est la visite qui justifie le voyage. Le parc national de Timanfaya couvre les terres brûlées par l’éruption de 1730 à 1736 : cratères rouges, champs de lave noire, silence. Le centre des Montañas del Fuego vend un billet unique à 30 € (gratuit de 0 à 6 ans), ouvert tous les jours de 9 h à 15 h 45. Le site officiel compte 90 minutes de visite dans sa grille des tarifs, et 75 minutes sur la page de réservation : prévoyez une heure et demie.",
+          "La règle à retenir : le billet s’achète en ligne, avant d’arriver, pour une heure choisie. « Les billets ne sont pas vendus sur place », précise le site officiel. Présentez-vous au guichet 15 minutes avant votre créneau pour valider le billet. Le dernier créneau part avant la fermeture de 15 h 45 : calez le vôtre tôt, pour ne pas dépendre d’un retard sur la route."
+        ],
+        "tip": "Réservez Timanfaya et la Cueva de los Verdes en premier : leurs créneaux fixent le reste de la semaine, les autres sites s’ouvrent sans réservation."
+      },
+      {
+        "id": "nord-manrique",
+        "title": "Le nord de Manrique : Cueva de los Verdes, Jameos del Agua et Mirador del Río",
+        "image": "lanzarote-mirador-del-rio-graciosa",
+        "paragraphs": [
+          "Une même coulée de lave, celle du volcan de La Corona, a creusé un tube de plus de sept kilomètres. La Cueva de los Verdes en occupe une partie, que l’on parcourt en 50 minutes sur environ un kilomètre, avec un guide en espagnol ou en anglais (17 €, 9 h 30 à 16 h 45). Billet en ligne uniquement, pour un créneau fixe qu’on ne peut pas changer ; présentez-vous 15 minutes avant. Chaussures à semelle antidérapante, et les plus de 1,80 m doivent surveiller leur tête.",
+          "Le même système continue sous la mer, par le tunnel de l’Atlantide, et ressort aux Jameos del Agua, dans le centre voisin. Le site de Manrique est ouvert de 10 h à 18 h, dernière entrée à 17 h 15, à partir de 17 €. On y marche autour d’un lac intérieur dont le niveau suit la marée, où vivent de minuscules crabes aveugles, une espèce endémique qui ressemble à des points blancs sur le fond, puis on longe la piscine blanche et l’auditorium taillé dans la roche. Le vendredi soir, la formule « Noches de Jameos » propose un dîner et un concert au bord du lac (le site ne donne ni heure ni prix : renseignez-vous auprès du centre).",
+          "Plus au nord, le Mirador del Río (9 €, 10 h à 17 h, dernière entrée 16 h 40) a été creusé dans la falaise de Famara : commencé en 1971, ouvert en 1973, il se voit à peine de l’extérieur. Deux grandes fenêtres cadrent le détroit du Río et l’île de La Graciosa. Comptez 45 minutes."
+        ],
+        "tip": "Combinez Cueva de los Verdes (premier créneau) puis Jameos del Agua à 10 h 30 : les deux sites sont voisins, le tube est le même."
+      },
+      {
+        "id": "cactus-et-village",
+        "title": "Jardín de Cactus et villages : un après-midi tranquille",
+        "paragraphs": [
+          "Le Jardín de Cactus (9 €, 10 h à 17 h, dernière entrée 16 h 30) occupe une ancienne carrière de cendres volcaniques : les terrasses suivent la forme de l’excavation, avec près de 500 espèces venues des cinq continents. Il a reçu le prix international Carlo Scarpa en 2017. Comptez une heure.",
+          "La Casa Museo del Campesino est gratuite (10 h à 18 h) ; le château de San José, qui abrite le musée d’art contemporain MIAC, coûte 5,40 € (11 h à 18 h). À Haría, la « vallée des dix mille palmiers », Wikivoyage mentionne un marché d’artisanat le samedi matin sur la plaza León y Castilla, et la maison de César Manrique. À Teguise, le marché du dimanche attire la foule mais, prévient Wikivoyage, mêle beaucoup d’imitations à des produits chers ."
+        ]
+      },
+      {
+        "id": "geria-et-ouest",
+        "title": "La Geria, El Golfo et Los Hervideros : le circuit des volcans du sud-ouest",
+        "image": "lanzarote-la-geria-vignes",
+        "paragraphs": [
+          "La Geria est la plus grande zone viticole de l’île. Les ceps poussent dans des creux creusés dans le sol noir, abrités par de petits murs de pierre en demi-cercle : le paysage est unique. Roulez de San Bartolomé vers Yaiza et arrêtez-vous aux bodegas pour la vue (Wikivoyage cite La Geria et Rubicon). Le musée du vin d’El Grifo, sur la LZ-30 au kilomètre 11, ouvre du lundi au vendredi de 10 h à 17 h 15 (dernière entrée), selon le site de la bodega, dont le pressoir date de 1775 ; le tarif de la visite n’est pas publié en 2026 sur les pages consultées : téléphonez au +34 928 524 036.",
+          "Plus à l’ouest, le circuit est gratuit. À El Golfo, un parking gratuit mène au belvédère sur la lagune verte, le Charco de los Clicos ; Wikivoyage rappelle qu’entrer dans la lagune est en théorie interdit pour protéger le site. Los Hervideros est un cap où la lave des années 1730 a plongé dans la mer : restez sur les sentiers balisés. Les salines de Janubio, en activité depuis 1895, se regardent depuis les points de vue de la route."
+        ]
+      },
+      {
+        "id": "plages",
+        "title": "Papagayo et les plages du sud : 3 € la voiture",
+        "image": "lanzarote-papagayo-plage",
+        "paragraphs": [
+          "Papagayo regroupe plusieurs criques de sable clair au pied de la falaise, dans le monument naturel de Los Ajaches. L’accès en voiture est payant pour les non-résidents : 3 € par voiture, selon Wikivoyage, et RTVC rapportait en août 2025 une taxe de 3 € que la mairie de Yaiza envisageait de relever. Le paiement se fait par carte ou depuis le téléphone, d’après La Maleta Inquieta (guide 2026). À pied ou à vélo, l’accès est gratuit.",
+          "Le sud et l’est restent plus chauds et plus ensoleillés que le nord et l’ouest, selon Wikivoyage, qui note jusqu’à de grandes différences entre deux endroits distants de quelques kilomètres : choisissez la plage le matin même, en regardant le ciel au nord."
+        ]
+      },
+      {
+        "id": "meteo",
+        "title": "La météo de novembre à avril : 21 à 24 °C de maximale et peu de pluie",
+        "paragraphs": [
+          "Les normales de l’AEMET (1981-2010) pour l’aéroport de Lanzarote donnent une maximale moyenne comprise entre 20,7 et 24,2 °C de novembre à avril. Le mois le plus pluvieux est décembre, avec 29 mm sur 3,8 jours de pluie ; sur l’année, il tombe 111 mm. Janvier est le mois le plus frais, avec 20,7 °C de maximale, et le soleil monte à 241 heures en mars, contre 203 en janvier.",
+          "En été, la maximale atteint 29,1 °C en août. L’hiver reste la saison la plus confortable pour marcher sur la lave sans cuire.",
+          "Pour comparer avec l’île voisine, notre guide quand partir à Tenerife donne les mêmes relevés de l’AEMET, côte par côte."
+        ],
+        "table": {
+          "headers": [
+            "Mois",
+            "Maximale",
+            "Minimale",
+            "Pluie",
+            "Soleil"
+          ],
+          "rows": [
+            [
+              "Novembre",
+              "24,2 °C",
+              "17,2 °C",
+              "15 mm",
+              "207 h"
+            ],
+            [
+              "Décembre",
+              "21,8 °C",
+              "15,4 °C",
+              "29 mm",
+              "196 h"
+            ],
+            [
+              "Janvier",
+              "20,7 °C",
+              "14,0 °C",
+              "16 mm",
+              "203 h"
+            ],
+            [
+              "Février",
+              "21,3 °C",
+              "14,3 °C",
+              "18 mm",
+              "201 h"
+            ],
+            [
+              "Mars",
+              "22,9 °C",
+              "15,0 °C",
+              "12 mm",
+              "241 h"
+            ],
+            [
+              "Avril",
+              "23,5 °C",
+              "15,7 °C",
+              "5 mm",
+              "255 h"
+            ]
+          ]
+        },
+        "tip": "Ces chiffres sont ceux de l’aéroport, à 14 m d’altitude : le nord et l’ouest sont plus frais et plus nuageux, et le vent gagne à l’intérieur des terres."
+      },
+      {
+        "id": "itineraire",
+        "title": "Le plan jour par jour sur 7 jours",
+        "paragraphs": [
+          "Jour 1 : arrivée et réservation en ligne de Timanfaya et de la Cueva de los Verdes, puis une promenade à Playa Blanca ou à Puerto del Carmen. Jour 2 : Montañas del Fuego sur un créneau du matin, puis La Geria et El Grifo avant 17 h 15 en semaine. Jour 3 : Cueva de los Verdes, Jameos del Agua, puis le Mirador del Río avant 16 h 40.",
+          "Jour 4 : Jardín de Cactus, Casa Museo del Campesino (gratuite) et le château de San José pour l’art contemporain. Jour 5 : El Golfo, Los Hervideros et les salines de Janubio, gratuits, pour finir la journée sur une plage. Jour 6 : Papagayo (3 € la voiture) ou, au nord, un traversier vers La Graciosa. Jour 7 : Haría le samedi pour le marché, ou Teguise le dimanche, puis l’aéroport.",
+          "Budget d’entrées pour un adulte : 82 € pour Timanfaya (30 €), la Cueva de los Verdes (17 €), les Jameos (17 €), le Jardín de Cactus (9 €) et le Mirador del Río (9 €), soit 87,40 € avec le château de San José (5,40 €). Au-delà des billets, les prix de la location de voiture, du carburant et des repas varient trop pour figurer ici sans date."
+        ],
+        "tip": "Mettez les deux jours de visites payantes à la suite : les billets sont tous en ligne, et un seul compte sur place vous évitera des files."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien coûte l’entrée à Timanfaya ?",
+        "answer": "30 € par adulte pour les Montañas del Fuego, tous les jours de 9 h à 15 h 45, gratuit de 0 à 6 ans. Le billet s’achète en ligne avant l’arrivée : il n’est pas vendu sur place (cactlanzarote.com, relevé du 30 décembre 2026)."
+      },
+      {
+        "question": "Faut-il réserver la Cueva de los Verdes ?",
+        "answer": "Oui. Le billet de 17 € ne se vend qu’en ligne, pour une date et un créneau précis qu’on ne peut pas changer ; présentez-vous 15 minutes avant (cactlanzarote.com, relevé du 30 décembre 2026)."
+      },
+      {
+        "question": "Quel temps fait-il à Lanzarote en janvier ?",
+        "answer": "La maximale moyenne est de 20,7 °C, la minimale de 14,0 °C, avec 16 mm de pluie et 203 heures de soleil (AEMET, normales 1981-2010, aéroport de Lanzarote)."
+      },
+      {
+        "question": "Les centres de Manrique ferment-ils pendant les fêtes ?",
+        "answer": "Ils ouvrent 365 jours par an, mais ferment une heure plus tôt les 24 et 31 décembre (cactlanzarote.com, relevé du 30 décembre 2026)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CACT Lanzarote — Horaires et tarifs des centres",
+        "url": "https://cactlanzarote.com/en/horarios-y-tarifas"
+      },
+      {
+        "label": "CACT Lanzarote — Montañas del Fuego (billets en ligne)",
+        "url": "https://cactlanzarote.com/en/visit-montanas-del-fuego"
+      },
+      {
+        "label": "CACT Lanzarote — Cueva de los Verdes",
+        "url": "https://cactlanzarote.com/en/cueva-de-los-verdes"
+      },
+      {
+        "label": "CACT Lanzarote — Jameos del Agua",
+        "url": "https://cactlanzarote.com/en/visit/jameos-del-agua"
+      },
+      {
+        "label": "CACT Lanzarote — Mirador del Río",
+        "url": "https://cactlanzarote.com/en/visit/mirador-del-rio"
+      },
+      {
+        "label": "CACT Lanzarote — Jardín de Cactus",
+        "url": "https://cactlanzarote.com/en/visit/jardin-de-cactus"
+      },
+      {
+        "label": "AEMET — Valeurs climatologiques, Lanzarote Aeropuerto (1981-2010)",
+        "url": "https://www.aemet.es/fr/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C029O"
+      },
+      {
+        "label": "Wikivoyage — Lanzarote",
+        "url": "https://fr.wikivoyage.org/wiki/Lanzarote"
+      },
+      {
+        "label": "Wikipédia — Lanzarote",
+        "url": "https://fr.wikipedia.org/wiki/Lanzarote"
+      },
+      {
+        "label": "Bodegas El Grifo — Musée du vin",
+        "url": "https://elgrifo.com/en/pages/museo-del-vino-el-grifo"
+      },
+      {
+        "label": "RTVC — Papagayo, afflux de véhicules (14 août 2025)",
+        "url": "https://rtvc.es/aumenta-afluencia-vehiculos-playa-papagayo-14-agosto-2025/"
+      },
+      {
+        "label": "La Maleta Inquieta — Plages de Papagayo (guide 2026)",
+        "url": "https://lamaletainquieta.com/?p=3476"
       }
     ]
   }

@@ -534,6 +534,26 @@
           "slug": "vietnam-quand-partir"
         }
       ]
+    },
+    "lanzarote-que-faire": {
+      "title": "Que faire à Lanzarote en 7 jours : prix et météo 2026",
+      "description": "Timanfaya 30 €, Cueva de los Verdes et Jameos del Agua 17 €, Mirador del Río 9 € : le plan de 7 jours à Lanzarote, avec 20,7 °C en janvier.",
+      "faq": [
+        {
+          "question": "Combien coûte l’entrée à Timanfaya ?",
+          "answer": "30 € par adulte pour les Montañas del Fuego, tous les jours de 9 h à 15 h 45, gratuit de 0 à 6 ans. Le billet s’achète en ligne avant l’arrivée : il n’est pas vendu sur place (cactlanzarote.com, relevé du 30 décembre 2026)."
+        },
+        {
+          "question": "Faut-il réserver la Cueva de los Verdes ?",
+          "answer": "Oui. Le billet de 17 € ne se vend qu’en ligne, pour une date et un créneau précis qu’on ne peut pas changer ; présentez-vous 15 minutes avant (cactlanzarote.com, relevé du 30 décembre 2026)."
+        }
+      ],
+      "links": [
+        {
+          "phrase": "notre guide quand partir à Tenerife",
+          "slug": "tenerife-quand-partir"
+        }
+      ]
     }
   }
 }
