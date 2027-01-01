@@ -4091,6 +4091,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-lanzarote-que-faire",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 575483,
+          "sha256": "020204e5f9186230163d3a7723d8299f9c3e21d299837541c2f16302f9255989"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 331,
+          "sha256": "a13ff02214d60a87dcf46680894371e0fdde20f66795ffd6cc8dea556d898a56"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

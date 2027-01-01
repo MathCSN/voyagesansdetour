@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-lanzarote-que-faire",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Que faire à Lanzarote en 7 jours : Timanfaya à 30 €, Jameos del Agua, La Geria et Papagayo",
+  "pinTitle": "Que faire à Lanzarote en 7 jours : Timanfaya à 30 €, Jameos del Agua, La Geria et Papagayo",
+  "variant": "a",
+  "targetUrl": "https://voyagesansdetour.fr/espagne/lanzarote-que-faire/",
+  "articleSha256": "f2bfad7e53859db98278e2a61592d79723f71d81a100d8f33fc4dee63cd0e94c",
+  "imageSha256": "020204e5f9186230163d3a7723d8299f9c3e21d299837541c2f16302f9255989",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "lanzarote-timanfaya-montanas-del-fuego",
+    "author": "H. Zell",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Timanfaya_-_Lanzarote_08.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt_fr": "Un cône volcanique rouge des Montañas del Fuego, dans le parc national de Timanfaya, à Lanzarote."
+  }
+}

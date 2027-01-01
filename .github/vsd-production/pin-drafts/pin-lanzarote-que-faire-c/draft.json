@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "pin-lanzarote-que-faire-c",
+  "status": "draft_requires_review",
+  "publicationApproved": false,
+  "title": "Que faire à Lanzarote en 7 jours : Timanfaya à 30 €, Jameos del Agua, La Geria et Papagayo",
+  "pinTitle": "Que faire à Lanzarote : les vignes de La Geria dans leurs cuvettes de cendres volcaniques",
+  "variant": "c",
+  "targetUrl": "https://voyagesansdetour.fr/espagne/lanzarote-que-faire/",
+  "articleSha256": "f2bfad7e53859db98278e2a61592d79723f71d81a100d8f33fc4dee63cd0e94c",
+  "imageSha256": "183c66b6cd2ace16dc6b89cffdd7679c5e83c89bd5bd64af4b7575c9286ec5ad",
+  "width": 1000,
+  "height": 1500,
+  "templateVersion": 2,
+  "rendererSha256": "3a4397aab03be6d6cf764ab6d64b65bad2bb527586711f656ecf633b6bcd48f7",
+  "originalComposition": true,
+  "externalPhotographs": true,
+  "limitations": [
+    "Draft only; target publication, board, caption, duplicate registry and rendered layout require review."
+  ],
+  "photo": {
+    "id": "lanzarote-la-geria-vignes",
+    "author": "Luis Miguel Bugallo Sánchez",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bodega_Su%C3%A1rez_-_Diama_-_La_Geria_-_Lanzarote_-_BS05.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt_fr": "Les vignes de La Geria dans leurs cuvettes de cendres volcaniques, à Lanzarote."
+  }
+}

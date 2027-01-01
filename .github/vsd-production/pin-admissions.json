@@ -331,6 +331,15 @@
       "publicHtmlSha256": "bb508977e94409851a8e2eb6255d1c9a4b020775799f7cd5c38845b340b8f946",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-lanzarote-que-faire",
+      "admittedAt": "2027-01-01T13:51:19.148522+00:00",
+      "articleSha256": "f2bfad7e53859db98278e2a61592d79723f71d81a100d8f33fc4dee63cd0e94c",
+      "imageSha256": "020204e5f9186230163d3a7723d8299f9c3e21d299837541c2f16302f9255989",
+      "publicHtmlSha256": "8b4d9de92c745e132ddf2bfe7661608d04a1606385f61b534e7c0f892df31306",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }
