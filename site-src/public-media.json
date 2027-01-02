@@ -4118,6 +4118,33 @@
           "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
         }
       ]
+    },
+    {
+      "contentId": "pin-new-york-ou-dormir",
+      "kind": "pin",
+      "approved": true,
+      "files": [
+        {
+          "name": "pin.jpg",
+          "bytes": 453435,
+          "sha256": "3f80f2437ffb1992f00b6fbcd81e2bb0c8a95f2b49035fa91c603a396628d421"
+        },
+        {
+          "name": "credits.txt",
+          "bytes": 371,
+          "sha256": "2110bb85e39730a6f5436199a7b91b24e71d8ca17e4813851c9b9f195d7c0304"
+        },
+        {
+          "name": "dmsans-OFL.txt",
+          "bytes": 4482,
+          "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+        },
+        {
+          "name": "playfairdisplay-OFL.txt",
+          "bytes": 4449,
+          "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+        }
+      ]
     }
   ]
 }

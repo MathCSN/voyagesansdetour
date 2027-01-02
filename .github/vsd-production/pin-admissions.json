@@ -340,6 +340,15 @@
       "publicHtmlSha256": "8b4d9de92c745e132ddf2bfe7661608d04a1606385f61b534e7c0f892df31306",
       "method": "published_guide_photo_template_v3",
       "publicationConfirmed": false
+    },
+    {
+      "id": "pin-new-york-ou-dormir",
+      "admittedAt": "2027-01-02T12:28:12.849445+00:00",
+      "articleSha256": "8763e3b4a18a9b608b5c86755bd44815634113b86d66f0c9e291b566e3bd0658",
+      "imageSha256": "3f80f2437ffb1992f00b6fbcd81e2bb0c8a95f2b49035fa91c603a396628d421",
+      "publicHtmlSha256": "9be89e0a705574d3e1297f85ba92a367075553cf7ba8a49bed639ced09f613cb",
+      "method": "published_guide_photo_template_v3",
+      "publicationConfirmed": false
     }
   ]
 }

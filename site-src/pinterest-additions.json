@@ -306,6 +306,15 @@
           "mediaId": "pin-hanoi-ou-dormir-quartiers",
           "width": 1000,
           "height": 1500
+        },
+        {
+          "id": "pin-new-york-ou-dormir",
+          "title": "Où dormir à New York : Midtown, Upper West Side, Lower Manhattan, Brooklyn ou Long Island City ?",
+          "description": "Midtown, Upper West Side, Lower Manhattan, DUMBO ou Long Island City : le quartier où dormir à New York selon vos priorités, avec le métro à 3 $ et les prix relevés en décembre 2026. 📌 Enregistrez ce guide pour préparer votre voyage aux États-Unis. Photo : Axel Tschentscher — CC BY-SA 4.0. Crédits : https://voyagesansdetour.fr/social-media/production/pin-new-york-ou-dormir/credits.txt",
+          "linkPath": "/etats-unis/new-york-ou-dormir/",
+          "mediaId": "pin-new-york-ou-dormir",
+          "width": 1000,
+          "height": 1500
         }
       ]
     }
